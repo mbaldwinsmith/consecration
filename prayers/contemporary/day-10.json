@@ -1,0 +1,33 @@
+{
+  "day": 10,
+  "title": "Mary's Assumption: Our Hope",
+  "theme": "Where Mary is, we are going — the Assumption as promise",
+  "catchupSummary": "The Assumption of Mary — defined as dogma by Pope Pius XII in 1950 — teaches that Mary was taken body and soul into heavenly glory. This is not just a statement about Mary's past; it is a statement about our future. Mary's Assumption is a preview of the resurrection God promises to all who love him. Today we let this truth become a source of real hope.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "Lord of life and resurrection, you did not let Mary's body see decay. You drew her completely into the fullness of life with you — body and soul. As we reflect on this mystery today, remind us that what happened to Mary is a preview of your promise to us. The resurrection is not an abstraction — it is a destiny. And Mary, already fully alive in you, is there waiting for us, praying for us, calling us forward. Give us the hope we need to live faithfully today with our eyes on eternity. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Romans 8:28",
+      "text": "We know that in everything God works for good with those who love him, who are called according to his purpose.",
+      "note": "Paul's confidence about the ultimate good God works flows from the same resurrection hope that the Assumption embodies in Mary."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Reflection: A Foretaste of Our Future",
+      "text": "The dogma of the Assumption, proclaimed by Pius XII in 1950, states that 'the Immaculate Mother of God, the ever Virgin Mary, having completed the course of her earthly life, was assumed body and soul into heavenly glory.' Notice what it doesn't resolve: it doesn't say whether Mary died before being assumed or whether she was taken up while still alive. The Church left that question open. What it insists on is the destination: she is with God, completely and forever, body and soul.\n\nWhy does the body matter? Because Christianity is not a religion that escapes the physical world — it redeems it. Jesus rose from the dead in a glorified body. Mary was assumed with her body. The resurrection of the dead that we profess every Sunday in the Creed is not about souls floating in a spiritual realm — it is about the complete transformation and renewal of all that we are, including our embodied, physical selves.\n\nMary's Assumption is God's statement about human dignity. The same body that carried Jesus, that nursed him, that held him as he took his first breath and as he took his last — that body is not abandoned to dust. God does not abandon what he has made. He transforms it.\n\nFor those who grieve, who are sick, who watch their bodies age and fail — this is a word of hope that cuts to the bone. The life we have now is not the end of the story. Mary has gone ahead to show us where we are going. And because of Jesus' resurrection, the road she walked is the same road we are on.\n\nIn the words of the Second Vatican Council, Mary 'already reflects the glory of the new creation awaiting the end of history' (LG 68). She is our sign that the promise is real."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "Mary, you have arrived at the destination we are all traveling toward. You are fully alive in God — body and soul — in a way we can barely imagine. Thank you for being our hope. When I am discouraged about the state of the world, when I am worn down by the weight of daily life, remind me of where you are. Remind me that God does not abandon what he loves, that death is not the end, that the resurrection is real and waiting. Pray for us who are still on the road. Amen."
+    }
+  ]
+}

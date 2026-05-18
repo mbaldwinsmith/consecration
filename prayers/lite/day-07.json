@@ -1,0 +1,27 @@
+{
+  "day": 7,
+  "title": "Mary's Faith",
+  "theme": "Trusting without seeing",
+  "catchupSummary": "Mary believed before she understood. She said yes to an angel's message that defied all logic, and she held onto that yes through decades of uncertainty. Her faith was not the absence of questions — it was trust stronger than questions.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Lord, I believe — help my unbelief. When I cannot see the path ahead, give me the faith of Mary, who trusted your word even when the way seemed impossible. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 1:45",
+      "text": "And blessed is she who believed that there would be a fulfillment of what was spoken to her from the Lord.",
+      "note": "Elizabeth's words point to the heart of Mary's greatness: she believed God would keep his promise."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "Faith does not require certainty — it requires trust. Mary did not have all the answers when she said yes to God; she simply trusted the one who was asking. Where in your life are you being asked to trust without a clear map?"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "day": 32,
+  "title": "Vigil",
+  "theme": "Waiting in hope",
+  "catchupSummary": "Tonight is the vigil — the eve of your consecration. The Church has a beautiful tradition of vigils: nights of prayer before great feasts, before baptisms, before ordinations. This is your vigil. Hold it gently, with hope and with joy.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Tonight's Prayer",
+      "text": "Mary, I am almost there. Keep watch with me tonight as I prepare to give myself to God through you tomorrow. Fill my sleep with peace, and greet me in the morning ready to make this gift. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Psalm 130:5",
+      "text": "I wait for the Lord, my soul waits, and in his word I hope; my soul waits for the Lord more than watchmen wait for the morning.",
+      "note": "Waiting in hope is itself a form of prayer — the posture of the soul that expects God to act."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "Tomorrow you will make your consecration. Tonight, let the anticipation be prayer. You are not giving up anything by consecrating yourself to God through Mary — you are receiving everything. Go to sleep in peace. Tomorrow is a great day."
+    }
+  ]
+}

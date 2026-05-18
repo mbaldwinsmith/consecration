@@ -1,0 +1,33 @@
+{
+  "day": 23,
+  "title": "St. Joseph, Patron of Workers and Fathers",
+  "theme": "The saint who elevates the dignity of every man who works and fathers",
+  "catchupSummary": "Yesterday we contemplated Joseph's universal patronage over the Church. Today we focus on two more particular patronages that reveal the breadth of his intercession: his patronage of workers and his patronage of fathers. In both of these roles, Joseph is not a distant ideal but a practical companion — a man who worked hard, provided for his family, and fathered the Son of God with all the love and attention a good father brings to a worthy task.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O St. Joseph, model of all who labor and patron of all who father — I bring before thee today the burdens and blessings of work and family. I ask for thy intercession for every working man and woman who struggles to find meaning in their labor, and for every father who wrestles with the weight and the privilege of his vocation. Help them to see in their daily work and in their fathering a participation in thy own holy mission. And help me to honor the dignity of both callings in my own life. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Psalm 128:1-3",
+      "text": "Blessed is every one who fears the LORD, who walks in his ways! You shall eat the fruit of the labor of your hands; you shall be happy, and it shall be well with you. Your wife will be like a fruitful vine within your house; your children will be like olive shoots around your table.",
+      "note": "This psalm of blessing for the man who labors and fears God is the Church's portrait of the ideal father and worker. It describes, with remarkable precision, the life that Joseph lived in Nazareth."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "The Double Vocation",
+      "text": "Work and fatherhood are among the most ancient and most universal of human vocations. Almost every man who has ever lived has been called to one or both. And yet both of these callings are frequently experienced today as sources of anxiety, inadequacy, and confusion — rather than as the ennobling and sanctifying missions they are designed to be.\n\nJoseph speaks to this confusion with unusual authority, because he lived both callings at their absolute highest. He worked as a craftsman and he fathered as only one man in history has ever fathered. And in both cases, he did it without fanfare, without self-pity, and without the constant reassurance that modern men sometimes seem to require.\n\nTo the working man who wonders if his labor matters, Joseph says: the Son of God watched you and learned from you, and what you do with your hands is a participation in the divine act of creation. To the father who feels inadequate to the task, Joseph says: I was given the most demanding fathering assignment in history, and I was not prepared for it either — but God does not call the equipped, he equips the called.\n\nPope Francis, who has made St. Joseph a central figure of his pontificate, writes in *Patris Corde*: 'Every father who loses his own father must, in some sense, relive the experience of having to become a father all over again, to reinvent fatherhood.' Joseph had no earthly model for what it meant to be the father of the Son of God. He had to invent his fatherhood from scratch, guided only by grace and his own profound interior life.\n\nThis is the encouragement Joseph offers to every man who has ever felt out of his depth as a father: join the company. The patron of fathers was himself a father without a template, and he gave the world its greatest child."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "St. Joseph, patron of workers and of fathers, let thy intercession reach into the workshops, offices, and homes of men today. For those who are unemployed, find them work that matches their dignity. For those who are burned out, restore their sense of vocation. For fathers who are absent, draw them back. For fathers who are present but distant, open their hearts. And for all fathers — give them something of thy patient, faithful, tender love. Amen."
+    }
+  ]
+}

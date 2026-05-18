@@ -1,0 +1,33 @@
+{
+  "day": 19,
+  "title": "Marian Apparitions: Lourdes, Fatima, Guadalupe",
+  "theme": "Mary's messages for the modern world",
+  "catchupSummary": "Throughout history, the Church has recognized certain apparitions of Mary as credible and worthy of belief — not required for faith, but offered as gifts. Lourdes, Fatima, and Guadalupe are among the most significant. Today we reflect on what Mary's messages in these apparitions have in common and what they say to us about the Christian life.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "Lord Jesus, you are the source and summit of all revelation — nothing Mary has said in any apparition adds to the Gospel or supersedes it. But you have allowed your mother to appear and speak to specific people at specific times in history, and through their testimonies she has pointed millions toward repentance, prayer, and greater trust in you. Thank you for these gifts. As we reflect on them today, help us to hear not just historical accounts but an invitation that still speaks to us now. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Isaiah 7:14",
+      "text": "Therefore the Lord himself will give you a sign. Behold, a virgin shall conceive and bear a son, and shall call his name Immanuel.",
+      "note": "God has always used signs and messengers to awaken his people to what is essential. The apparitions continue this ancient pattern."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Reflection: A Consistent Message Across the Centuries",
+      "text": "Though separated by centuries and continents, the major Marian apparitions share a remarkably consistent message. It is worth listening to what Mary keeps saying.\n\nAt Guadalupe (1531), she appeared to Juan Diego, an indigenous Mexican man, and identified herself as the mother of the true God. She asked that a church be built — a place of encounter. Her image on Juan Diego's tilma bears iconography drawn from both Aztec and Christian symbolism, speaking to two worlds at once. Her central message: you are known and loved, come to me.\n\nAt Lourdes (1858), she appeared to Bernadette Soubirous, an illiterate peasant girl who was poor and often ill. She identified herself as 'the Immaculate Conception' — a title that had been defined by the Church just four years earlier. She asked for a chapel and a procession, and she blessed a spring. Her central message: pray, do penance, come to the sacraments.\n\nAt Fatima (1917), she appeared to three shepherd children during the darkest period of the First World War and on the eve of the Bolshevik Revolution. She asked for prayer — specifically the Rosary — for conversion, and she made specific prophecies. Her central message: pray, make reparation, the world needs intercession.\n\nAcross these apparitions, the pattern is clear: Mary consistently points away from herself toward Jesus, toward the sacraments, toward prayer. She comes to the small and overlooked. She asks for simplicity — not grand programs but humble practices: prayer, penance, presence.\n\nThese are not exotic spiritual demands. They are the basic structure of Christian life, offered again and again by a mother who knows what her children need."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "Mary, you have spoken in many times and places, always pointing toward the same things: prayer, conversion, trust in God. I want to hear your message today — not as history, but as a word for my life right now. What are you saying to me? What practice are you inviting me into? Help me to respond as Juan Diego responded, as Bernadette responded, as the children of Fatima responded — with simplicity, with trust, with yes. Amen."
+    }
+  ]
+}

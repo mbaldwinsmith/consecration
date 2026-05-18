@@ -1,0 +1,27 @@
+{
+  "day": 4,
+  "title": "The World and Its Distractions",
+  "theme": "Keeping our eyes on what matters",
+  "catchupSummary": "We live in a noisy world that constantly pulls our attention away from what is deepest and truest. This is not new — every generation has faced its own distractions. Mary shows us how to move through the world with a heart fixed on God.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Lord, quiet the noise inside me. Help me to put down what is distracting me from you, even for these few minutes, and to remember what truly lasts. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 10:42",
+      "text": "But one thing is necessary. Mary has chosen the good portion, which will not be taken away from her.",
+      "note": "Jesus gently calls us, as he called Martha, to choose the one thing that matters most."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "The world offers many good things, but not all of them are the best thing. Today, notice what pulls your attention most — and ask whether it is drawing you toward God or away from him. You can always return."
+    }
+  ]
+}

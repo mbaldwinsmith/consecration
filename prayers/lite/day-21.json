@@ -1,0 +1,27 @@
+{
+  "day": 21,
+  "title": "Mary and the Holy Spirit",
+  "theme": "Open to the Spirit's movement",
+  "catchupSummary": "The Holy Spirit overshadowed Mary at the Annunciation and descended upon her again at Pentecost. Mary is the spouse of the Holy Spirit, perfectly attuned to his movements. When we draw near to Mary, we draw near to the Spirit who formed Christ within her.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Come, Holy Spirit, fill the hearts of your faithful. Through Mary's intercession, open me to your gifts — especially the gifts of wisdom, courage, and love that I need today. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 1:35",
+      "text": "And the angel answered her, 'The Holy Spirit will come upon you, and the power of the Most High will overshadow you.'",
+      "note": "Mary's fruitfulness flows from her openness to the Holy Spirit — a model for how the Spirit works in every soul."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "The same Spirit who formed Christ in Mary desires to form Christ in you. This is not a distant theological idea — it is a daily, personal work of grace. Ask Mary to teach you how she remained open to the Spirit, and invite that same openness into your own heart today."
+    }
+  ]
+}

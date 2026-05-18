@@ -1,0 +1,27 @@
+{
+  "day": 11,
+  "title": "Jesus, the Way",
+  "theme": "The way, the truth, and the life",
+  "catchupSummary": "Mary's entire mission points beyond herself to her Son. Every Marian devotion worthy of the name leads us deeper into the life of Jesus. Consecration to Mary is never an end in itself — it is a path to Christ.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Lord Jesus, you are the way when I am lost, the truth when I am confused, and the life when I feel empty. Lead me through Mary to your own Sacred Heart. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "John 14:6",
+      "text": "Jesus said to him, 'I am the way, and the truth, and the life. No one comes to the Father except through me.'",
+      "note": "Mary herself points us toward these words. Her constant message: 'Do whatever he tells you.'"
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "Following Mary always means following Jesus. If your devotion to Mary is drawing you deeper into the Gospels, into the sacraments, and into love for your neighbor — it is bearing good fruit. Let Jesus be the destination of this whole journey."
+    }
+  ]
+}

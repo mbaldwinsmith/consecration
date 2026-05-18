@@ -1,0 +1,33 @@
+{
+  "day": 32,
+  "title": "The Vigil: Eve of Consecration",
+  "theme": "Keeping watch with Mary on the night before the great gift",
+  "catchupSummary": "Tonight is a vigil — the ancient Christian practice of keeping prayerful watch before a great feast or event. Tomorrow the soul will make the Act of Total Consecration. Tonight is for silence, for the heart's final preparation, for the kind of prayer that goes beyond words. De Montfort recommended making one's consecration on a feast of Our Lady; this vigil meditation prepares the soul for that dawn.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Vigil Prayer",
+      "text": "O Lord of the night watch, You who neither slumber nor sleep, keep vigil with me tonight. Tomorrow I will make the most complete act of love and surrender I have ever made, and I want to arrive at it wakeful and recollected, not dragged there by habit or pushed by obligation but drawn by love. In these silent hours before the great gift, I ask You to do in my soul what I cannot do for myself: quieten the restlessness, settle the fears, resolve the last hesitations, and fill me with a simple, childlike readiness. Let this night be like the night before Bethlehem — full of a pregnant silence in which something is about to happen that will change everything. Mary, who kept vigil all her life before the mystery she bore, keep vigil with me tonight. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Proverbs 8:17-21",
+      "text": "I love those who love me, and those who seek me diligently find me. Riches and honor are with me, enduring wealth and prosperity. My fruit is better than gold, even fine gold, and my yield than choice silver. I walk in the way of righteousness, in the paths of justice, endowing with wealth those who love me, and filling their treasuries.",
+      "note": "Wisdom speaking: the soul that perseveres in seeking wisdom — a figure for Mary in the tradition — finds riches beyond all earthly measure."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "On the Threshold",
+      "text": "St. Louis de Montfort compared the soul on the eve of consecration to the disciples in the Upper Room between the Ascension and Pentecost, gathered with Mary in prayer, waiting for the Promise. They did not know exactly what was coming, but they knew who had promised and they trusted. Their prayer was not anxious petition but faithful expectation — an openness to receive whatever God would send. This is the posture de Montfort recommends for the vigil: not straining forward with spiritual ambition, not reviewing one's preparation to see if it was adequate, not manufacturing feelings of devotion. Simply: waiting, trusting, opening. The soul that arrives at the Act of Consecration tomorrow will not be perfect — no soul is. But it will have spent thirty-two days growing in self-knowledge, in love of Mary, in understanding of Christ, and in desire for the gift being offered. That is enough. The rest is grace, and grace has been promised. Tomorrow you will stand at an altar — whether visible or invisible — and give your whole self to God through the hands of His Mother. Tonight, simply be grateful. You were called here. You persevered. Thirty-two days ago you began this journey, and whatever has happened in your soul since then — however imperceptible — is the work of God. He does not call and then withhold the grace to answer."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Night Prayer Before Consecration",
+      "text": "O Mary, the night before the Incarnation you slept in Nazareth unaware of what the morning would bring. The morning brought the archangel, and you said yes, and the world changed forever. Tonight I cannot sleep without some awareness of what tomorrow brings. Tomorrow I say yes — yes to God, through you, with you, in the spirit of your own eternal fiat. Let my 'yes' tomorrow be as total as yours was then. Let it be spoken not in fear but in love, not under compulsion but in freedom, not as a duty but as a gift. Until then, keep watch with me. Let your Immaculate Heart be the vigil lamp that burns through the darkness of my imperfections and lights the way to the morning of my consecration. I love you, Mother. I will see you at dawn. Amen."
+    }
+  ]
+}

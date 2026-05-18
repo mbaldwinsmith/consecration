@@ -1,0 +1,27 @@
+{
+  "day": 10,
+  "title": "The Incarnation",
+  "theme": "God with us",
+  "catchupSummary": "The Incarnation is the hinge of all history: God became flesh and dwelt among us. This was not a distant transaction but an intimate entrance — God taking on a human body, a human childhood, a human life. Mary made this possible by her yes.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Lord Jesus, you are not a distant God but Emmanuel — God with us. Thank you for entering our world, our flesh, our struggles. Help me to find you in the ordinary moments of this day. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "John 1:14",
+      "text": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.",
+      "note": "The Word who made all things became small enough to be held in Mary's arms."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "God did not send a message from a safe distance — he came himself, as one of us. Nothing in your life is too ordinary or too difficult for him to understand. He has already lived it. Let that closeness comfort you today."
+    }
+  ]
+}

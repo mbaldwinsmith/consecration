@@ -1,0 +1,27 @@
+{
+  "day": 8,
+  "title": "Mary's Love",
+  "theme": "Love that moves to action",
+  "catchupSummary": "Mary's love was never passive or sentimental — it moved her body as well as her heart. She hurried across the hill country to help Elizabeth. She intervened at Cana when the wine ran out. Love, for Mary, always meant showing up.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Mary, teach me to love as you loved — actively, generously, without counting the cost. Help me to notice the needs around me today and respond with a willing heart. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 1:39-40",
+      "text": "In those days Mary arose and went with haste into the hill country, to a town in Judah, and she entered the house of Zechariah and greeted Elizabeth.",
+      "note": "Mary's first act after the Annunciation was not to stay still and marvel — it was to go and serve."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "True love is not a feeling — it is a decision that becomes a habit. Mary did not wait to feel ready before she went to Elizabeth; she simply went. Is there someone in your life who needs you to simply show up today?"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "day": 25,
+  "title": "Mary's Protection Over Our Families",
+  "theme": "Entrusting those we love to a mother's care",
+  "catchupSummary": "One of the most natural expressions of Marian consecration is entrusting our families to Mary's care. This is not magical thinking — it is an act of prayer that acknowledges our limits as parents, spouses, children, and siblings, and invites Mary's intercession into the relationships we love most. Today we place our families under her protection.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "Lord, I love my family more than almost anything, and I am deeply aware of how little control I have over the people I love most. I cannot protect them from every harm. I cannot guarantee their faith, their health, their choices. But you can. And you gave me a mother who prays without ceasing, who loves without limit, and who carries our needs before your throne. Today I bring the people I love and place them in her hands. Not out of magical thinking, but out of trust that your love for them is greater even than mine. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Micah 5:2-3",
+      "text": "But you, O Bethlehem Ephrathah, who are little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose origin is from of old, from ancient days. Therefore he shall give them up until the time when she who is in labor has brought forth.",
+      "note": "The mother in this prophecy brings forth the one who will shepherd his people — a foreshadowing of Mary whose motherhood extends to all of Christ's family."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Reflection and Journaling: Placing Your Family in Mary's Hands",
+      "text": "Every parent knows the particular agony of powerlessness. You can do your best — you can pray, you can teach, you can love, you can model faith — and still watch a child wander away. You can work hard at a marriage and still find it straining under pressures you didn't anticipate. You can show up for your siblings and parents and still feel like it's not enough.\n\nMarian consecration, in this family dimension, is not a strategy to force good outcomes. It is an honest acknowledgment that we are not sufficient to love the people in our lives as they deserve to be loved, and an invitation to a mother who is.\n\nThere is a beautiful prayer tradition of 'entrusting' specific people to Mary — not just praying for them, but placing them, deliberately and formally, under her maternal care. It is a prayer of release as much as a prayer of petition: 'I am doing what I can, and I am acknowledging that it is not enough, and I am asking you to do what only you can do.'\n\nJohn Paul II, after the assassination attempt in 1981, went to Fatima to consecrate himself to Mary and to thank her for, he believed, deflecting the bullet. His trust in Mary's maternal protection was not naive — it was rooted in a lifetime of relationship and a theology of intercession that takes both prayer and providence seriously.\n\nTake a few moments to write in your journal: Who in your family do you most need to place in Mary's care today? What are you carrying about them that you need to give to her? Can you trust that a mother who loves them completely is interceding for them right now?"
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "Mary, you know what it is to have a child you love completely and to watch circumstances threaten them. You know what it is to be powerless to protect someone precious. Take my family — each one by name — into your care. Love them with the love that goes beyond what I am capable of. Protect them from what I cannot see coming. And in the seasons when they wander, keep calling them back. Amen."
+    }
+  ]
+}

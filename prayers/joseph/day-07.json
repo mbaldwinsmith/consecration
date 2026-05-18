@@ -1,0 +1,65 @@
+{
+  "day": 7,
+  "title": "The Titles of St. Joseph — A Litany of Praise",
+  "theme": "Venerating the many faces of Joseph's greatness through the Church's prayer",
+  "catchupSummary": "This week we have pondered Joseph's justice, silence, obedience, courage, and humility — virtues that together reveal a saint of extraordinary depth. Today we conclude Week 1 by praying the traditional Litany of Saint Joseph, approved by Pope Pius X in 1909, which gathers all his titles and offices into one sustained act of praise and petition. In the litany we find the full measure of who Joseph is in the mind of the Church.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O glorious St. Joseph, thou art known by many names in the Church's treasury of prayer — foster-father and guardian, protector and patron, just man and faithful servant. Today I bring all these titles before God in gratitude, marveling that one human soul could bear so many offices with such fidelity. As I pray this litany, let each invocation deepen my love for thee and my desire to imitate thy virtues. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Sirach 44:7",
+      "text": "All these were honored in their generations, and were the glory of their times.",
+      "note": "The Church applies these words of Ben Sira to the saints — and none more fittingly than to Joseph, whose hidden glory was not recognized in his own time but shines with ever greater splendor as the centuries pass."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "The Church's Portrait of Joseph",
+      "text": "The Litany of Saint Joseph offers us something no single portrait can: a multifaceted icon, each title a different facet of the same jewel. The Church did not compose this litany haphazardly. Every invocation reflects a truth about Joseph that has been pondered, prayed over, and confirmed by generations of saints.\n\nHe is 'Renowned Offspring of David' — placing him in the royal lineage that made Jesus legally of the house of David. He is 'Light of Patriarchs' — the fulfillment of the old covenant figures who prefigured him: the patriarch Joseph who saved his family from famine, Moses who led God's people through the wilderness. He is 'Spouse of the Mother of God' — a title that astonishes, for it means that the Creator of the universe entrusted His own mother to the care of this man.\n\nHe is 'Foster-Father of the Son of God' — perhaps the most staggering title ever given to a human being. Not the biological father, but the true earthly father in every meaningful sense: provider, protector, teacher, companion. And he is 'Terror of Demons' — a title that reminds us that the quiet holiness of Joseph is a power that darkness fears, for where Joseph is, the Holy Family is present.\n\nPray the litany slowly today. Let each title rest in your heart for a moment before moving on. These are not just names; they are windows into a soul."
+    },
+    {
+      "id": "litany-joseph",
+      "type": "litany",
+      "title": "Litany of Saint Joseph",
+      "items": [
+        "Saint Joseph, pray for us.",
+        "Renowned offspring of David, pray for us.",
+        "Light of Patriarchs, pray for us.",
+        "Spouse of the Mother of God, pray for us.",
+        "Chaste guardian of the Virgin, pray for us.",
+        "Foster-father of the Son of God, pray for us.",
+        "Diligent protector of Christ, pray for us.",
+        "Head of the Holy Family, pray for us.",
+        "Joseph most just, pray for us.",
+        "Joseph most chaste, pray for us.",
+        "Joseph most prudent, pray for us.",
+        "Joseph most strong, pray for us.",
+        "Joseph most obedient, pray for us.",
+        "Joseph most faithful, pray for us.",
+        "Mirror of patience, pray for us.",
+        "Lover of poverty, pray for us.",
+        "Model of artisans, pray for us.",
+        "Glory of home life, pray for us.",
+        "Guardian of virgins, pray for us.",
+        "Pillar of families, pray for us.",
+        "Solace of the wretched, pray for us.",
+        "Hope of the sick, pray for us.",
+        "Patron of the dying, pray for us.",
+        "Terror of demons, pray for us.",
+        "Protector of Holy Church, pray for us.",
+        "That through thy intercession we may grow in holiness, hear our prayer.",
+        "That through thy intercession our families may be consecrated to God, hear our prayer.",
+        "Lamb of God, who takest away the sins of the world, spare us, O Lord.",
+        "Lamb of God, who takest away the sins of the world, graciously hear us, O Lord.",
+        "Lamb of God, who takest away the sins of the world, have mercy on us.",
+        "He made him lord of his household and ruler of all his possessions."
+      ]
+    }
+  ]
+}

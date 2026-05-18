@@ -1,0 +1,33 @@
+{
+  "day": 22,
+  "title": "St. Joseph, Patron of the Universal Church",
+  "theme": "The man whose hidden mission now extends to the whole Body of Christ",
+  "catchupSummary": "We begin the fourth and final full week of our journey by contemplating St. Joseph in his ecclesial role — as Patron of the Universal Church. In 1870, at a moment when the Church faced severe external pressure and internal trial, Pope Pius IX declared St. Joseph Patron of the Universal Church. This declaration did not create a new relationship; it recognized one that had always existed. The man who protected the Body of Christ in its first incarnation now protects it in its mystical form.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O glorious Patron of the Universal Church, St. Joseph — thou didst guard the physical Body of Christ in Nazareth, in Bethlehem, in Egypt, and in every ordinary day of the hidden life. Now thou art called to guard the mystical Body of Christ throughout the world and across every age. I come to thee today as a member of that Body, asking for thy protection over the Church I love — over its leaders, its teachers, its faithful, and its poor. Let thy powerful intercession strengthen what is weak and preserve what is threatened. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Isaiah 22:22",
+      "text": "And I will place on his shoulder the key of the house of David; he shall open, and none shall shut; and he shall shut, and none shall open.",
+      "note": "The Church's liturgy applies this verse from Isaiah — originally spoken of Eliakim, the steward of David's house — to St. Joseph, who was himself the steward of the house of the Son of David. The one entrusted with the household of God bears a key that opens what no adversary can close."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "The Steward of God's House",
+      "text": "In 1870, the Papal States were being absorbed by the newly unified Italian state. The pope had been stripped of his temporal territories. The Church appeared, to many observers, to be on the verge of institutional collapse. In this context, Pius IX's declaration of St. Joseph as Patron of the Universal Church was not merely a devotional act — it was a confession of faith in divine protection over a Church that could no longer protect itself by political means.\n\nThe declaration drew on a long theological tradition. St. Bernard of Clairvaux had written that Joseph was 'the true and faithful steward of the divine household.' If Joseph guarded the house of Nazareth, which held the Holy Family, how much more should he guard the universal household of faith, which holds the same Christ in the form of his mystical Body?\n\nThis patronage is not merely theoretical. The Church's history is full of moments when, in the darkest hours, the intercession of St. Joseph has been invoked and has produced fruit. The Carmelite tradition, which has a special devotion to St. Joseph through St. Teresa of Ávila, credits him with numerous interventions in the life of the Order. St. Teresa wrote that she had never sought anything from St. Joseph that he had not obtained for her — and she recommended him to everyone she knew.\n\nThe Church today, like the Church of 1870, faces challenges from without and struggles from within. The patronage of St. Joseph — the guardian, the protector, the steward of God's house — remains as relevant and as powerful as ever. We do well to invoke him not only for our personal needs but for the needs of the whole Body of Christ, which is also his charge."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "St. Joseph, Patron of the Universal Church, I entrust to thy care the whole Church today — every diocese and parish, every bishop and priest, every religious and layperson, every struggling family and lonely soul. Guard the mystical Body of Christ as thou didst guard his physical body. And let thy powerful intercession be felt especially where the Church is most threatened, most persecuted, and most in need of the Father's protection. Amen."
+    }
+  ]
+}

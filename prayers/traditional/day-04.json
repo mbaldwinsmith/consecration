@@ -1,0 +1,33 @@
+{
+  "day": 4,
+  "title": "The Vanity of the World",
+  "theme": "Knowledge of the world's emptiness and deceptions",
+  "catchupSummary": "On the fourth day we examine the world — not creation itself, which is good, but the spirit of the world that seduces souls away from God. De Montfort identifies the world as one of the three great enemies of salvation, corrupting by its values, its distractions, and its empty promises. The soul preparing for Total Consecration must see through these illusions.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "Lord Jesus, You warned Your disciples that they were in the world but not of it, and You prayed for them that they would be kept from the evil one. I ask You today to grant me the grace of holy disenchantment — to see the world as it truly is: a passing scene, full of beauty that points to You but also full of seductions that would draw me away from You. Let nothing in this world hold my heart so tightly that I cannot offer it back to You. Give me the eyes of a pilgrim who uses the road without mistaking it for the destination. Through the intercession of Mary, who was entirely in the world yet entirely unmoved by its spirit, guard my heart this day. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "1 John 2:15-17",
+      "text": "Do not love the world or the things in the world. If any one loves the world, love for the Father is not in him. For all that is in the world, the lust of the flesh and the lust of the eyes and the pride of life, is not of the Father but is of the world. And the world passes away, and the lust of it; but he who does the will of God abides for ever.",
+      "note": "John distinguishes the passing world from the eternal will of God."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "The Three Seductions",
+      "text": "St. Louis de Montfort, drawing on the letter of St. John, identifies three chief seductions of the worldly spirit: the lust of the flesh, the lust of the eyes, and the pride of life. The lust of the flesh whispers that pleasure is the highest good and that the body's desires must be satisfied at all costs. The lust of the eyes is the restless wanting that always desires more — more possessions, more entertainment, more novelty — never resting in gratitude for what is given. The pride of life is the deepest seduction: the desire to be seen, admired, and regarded as great by other men, which corrupts every virtue it touches. De Montfort is not condemning creation, which is beautiful, or legitimate joy, which is a gift; he is identifying the spirit that uses created things to turn the soul away from God. The worldly person has inverted the proper order: instead of using the world to rise to God, he uses God — if he thinks of God at all — as a means of securing worldly comfort. The soul preparing for consecration must honestly ask: in what areas has the world's spirit taken up residence in my heart? Where do I find myself more anxious about worldly reputation than divine approval? The answer to these questions is the beginning of freedom."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Prayer of Detachment",
+      "text": "O God, You are the only good that truly satisfies. I confess that I have let the world's pleasures, possessions, and praises occupy space in my heart that belongs to You alone. I renounce the spirit of the world — its ambitions, its vanity, its ceaseless noise that drowns out Your voice. I do not ask to leave the world, for You have placed me here for a purpose, but I ask for a heart that is in the world as a stranger and pilgrim, using its goods wisely and holding them loosely. Mary, who pondered all things in her heart and was never enslaved by any of them, pray for me that I may grow in this holy freedom. Amen."
+    }
+  ]
+}

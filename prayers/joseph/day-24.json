@@ -1,0 +1,33 @@
+{
+  "day": 24,
+  "title": "St. Joseph and Patris Corde — The Year of St. Joseph",
+  "theme": "Pope Francis's gift of Joseph to the contemporary Church",
+  "catchupSummary": "On December 8, 2020 — the Solemnity of the Immaculate Conception and the 150th anniversary of Pius IX's declaration of Joseph as Patron of the Universal Church — Pope Francis issued the apostolic exhortation *Patris Corde* (With a Father's Heart). The document opened a Year of St. Joseph and offered seven meditations on the dimensions of Joseph's fatherhood. Today we receive this gift of the Church's teaching on Joseph and allow it to deepen our consecration.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O St. Joseph, whose glory the Church continues to discover in every age — I thank God for the gift of *Patris Corde* and for the Year of St. Joseph that invited the whole Church to know thee more deeply. In an age of absent and confused fatherhood, thy example has never been more urgently needed. Let the meditations of Pope Francis on thy seven dimensions of fatherhood sink into my heart and bear fruit in the way I love, serve, and lead. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Romans 4:18",
+      "text": "In hope he believed against hope, that he should become the father of many nations; as he had been told, 'So shall your descendants be.'",
+      "note": "Pope Francis invokes Abraham's faith in *Patris Corde* as a model for Joseph's faith. Both men believed what seemed impossible — Abraham that he would be the father of nations; Joseph that the Child born of the Holy Spirit was the Son of God — and both fathered beyond any natural expectation."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Seven Faces of a Father's Heart",
+      "text": "In *Patris Corde*, Pope Francis identifies seven dimensions of Joseph's fatherhood that speak to the contemporary world. It is worth pausing on each of them in turn.\n\nFirst: A beloved father — Joseph's love for Jesus and Mary was total and unconditional, and this love transformed everything he touched. Second: A tender and loving father — Francis observes that tenderness is not weakness but a form of strength that requires great courage. Third: An obedient father — Joseph received God's commands in dreams and acted on them immediately, modeling the obedience of faith. Fourth: An accepting father — he accepted what he could not understand, holding mystery with love rather than demanding explanation. Fifth: A creatively courageous father — he found creative solutions to impossible situations, as when he devised the flight to Egypt. Sixth: A working father — he sanctified human labor by practicing it alongside the Son of God. Seventh: A father in the shadows — his greatness consisted precisely in his willingness to remain hidden, to give the stage to Mary and Jesus, to be the foundation that no one notices until it is gone.\n\nThese seven dimensions together compose a portrait of what Pope Francis calls 'a father's heart' — a heart capable of love, tenderness, courage, creativity, faithfulness, work, and sacrificial hiddenness. Every one of these dimensions is needed in the world today, and every one is available to us through the intercession and example of the silent man of Nazareth.\n\nThe Year of St. Joseph gave the whole Church an invitation that remains open: to know Joseph, to love him, and to be changed by his example. Our consecration is our personal response to that invitation."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "St. Joseph, gift of the Father to the whole Church — let the seven dimensions of thy fatherly heart become the dimensions of my own love. Make me tender and courageous, accepting and creative, faithful in hiddenness and joyful in service. And may the Year of St. Joseph bear fruit not just in one calendar year but in all the years of my life, as I learn more deeply what it means to have a father's heart. Amen."
+    }
+  ]
+}

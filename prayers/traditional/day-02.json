@@ -1,0 +1,33 @@
+{
+  "day": 2,
+  "title": "The Misery of Man Without God",
+  "theme": "Human nothingness and total dependence on divine grace",
+  "catchupSummary": "The second day confronts us with the radical poverty of our nature apart from God. St. Louis de Montfort insists we acknowledge that of ourselves we are nothing, we have nothing, and we can do nothing worthy of eternal life. This recognition is not despair but the beginning of wisdom.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O my God, I come before You today without pretense, acknowledging that every good thing I possess has come from You and belongs to You. Left to myself, I am capable only of sin and misery; it is Your grace alone that holds me in existence and draws me toward eternal life. Like the Prodigal Son who came to his senses in the far country, I recognize today that my Father's house holds every abundance while I have squandered my inheritance on vanity. Grant me the humility to stand before You exactly as I am — poor, needy, and entirely dependent — so that You may fill me with the riches of Your grace. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Romans 7:24",
+      "text": "Wretched man that I am! Who will deliver me from this body of death?",
+      "note": "St. Paul's cry of the soul that has seen its own helplessness apart from Christ."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "The Nothing That God Fills",
+      "text": "St. Louis de Montfort writes in the True Devotion that before we can be filled with God, we must first be emptied of self. He teaches that man, by himself, is nothing but nothingness and sin — not because God made him poorly, but because sin has disordered what was good. The soul that does not acknowledge this poverty will always seek to bring something of its own to God, some achievement or virtue to lay at His feet. But God does not need our achievements; He desires our emptiness, because emptiness can be filled. St. Paul understood this anguish well. His cry in the letter to the Romans is not the cry of a man who has given up, but the cry of a man who has finally seen the truth: he cannot save himself. This is not weakness; it is the beginning of strength. When we stop pretending to be sufficient, we become available to the One who is all-sufficient. Today, let your prayer be the honest acknowledgment of your need — not a laundry list of sins alone, but a deep recognition that without God sustaining you in every moment, you would fall back into the nothingness from which He drew you."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Act of Humility",
+      "text": "O Lord, I confess before You and before all the court of heaven that I am miserable beyond words when left to myself. I have nothing of my own but sin; every grace, every virtue, every good impulse is Your gift. I have no power to persist in good without You, no wisdom to find the right path without Your light, no strength to resist evil without Your armor. In this poverty I find my truest wealth, for the soul that knows its need clings to You who are all things. O Mary, who knew your own lowliness and were thereby exalted by the Almighty, teach me to rest in my nothingness so that God may be my everything. Amen."
+    }
+  ]
+}

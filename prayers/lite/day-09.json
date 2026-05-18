@@ -1,0 +1,27 @@
+{
+  "day": 9,
+  "title": "Mary as Our Mother",
+  "theme": "A mother's care for her children",
+  "catchupSummary": "From the Cross, Jesus gave Mary to all of us as mother. This was not a final gesture of comfort for a grieving woman — it was a gift to the whole Church. Mary's motherhood is real, active, and personal.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Mary, my mother, I come to you as a child comes to a parent — needing guidance, comfort, and love. Bring me closer to your Son, and hold me in your prayer today. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "John 19:27",
+      "text": "Then he said to the disciple, 'Behold, your mother!' And from that hour the disciple took her to his own home.",
+      "note": "The beloved disciple at the Cross stands for every believer. Mary is given to each of us."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "A good mother intercedes, encourages, and never stops loving. Mary brings our prayers to Jesus with the confidence of a mother who knows her Son's heart. Bring her one prayer today — she will carry it for you."
+    }
+  ]
+}

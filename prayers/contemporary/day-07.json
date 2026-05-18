@@ -1,0 +1,33 @@
+{
+  "day": 7,
+  "title": "Mary at the Foot of the Cross",
+  "theme": "Standing with us in suffering — a mother who does not flee",
+  "catchupSummary": "While most of the disciples had fled, Mary stood at the foot of the cross and watched her son die. Her presence there was not passive — it was an act of solidarity and love. Today we reflect on how Mary accompanies us in our own suffering and how her faithfulness can steady our own faith in the darkest moments.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "Lord Jesus, in your moment of greatest agony, your mother was there. She did not run. She did not look away. She stood beside you through every terrible hour until it was finished. Thank you for giving us a mother who knows what suffering looks like from the inside. As we reflect on her faithfulness today, let it speak into whatever we are carrying. You endured the cross. She endured the cross with you. They both know the cost — and they both know the resurrection that follows. Help us to trust that. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "John 19:25-27",
+      "text": "But standing by the cross of Jesus were his mother, and his mother's sister, Mary the wife of Clopas, and Mary Magdalene. When Jesus saw his mother, and the disciple whom he loved standing near, he said to his mother, 'Woman, behold, your son!' Then he said to the disciple, 'Behold, your mother!' And from that hour the disciple took her to his own home.",
+      "note": "Among his last acts, Jesus entrusted his mother to his beloved disciple — and his beloved disciple to his mother."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Reflection: She Stood",
+      "text": "The Greek word in John 19:25 is 'histemi' — she was standing. Not collapsing. Not turned away. Standing. The posture of Mary at Calvary is one of the most striking images in all of Scripture. When the crowds had jeered and dispersed, when soldiers cast lots for clothes, when friends had fled in fear, the mother of Jesus was standing.\n\nThis is not a description of superhuman stoicism. It is a description of love that will not leave. Anyone who has sat beside a dying loved one understands something of this — the pure act of presence, of refusing to let someone face the worst alone.\n\nSimeon had warned her that a sword would pierce her soul (Lk 2:35). She had carried that prophecy for thirty years. And now it was being fulfilled in the most literal and terrible way. Yet she stood.\n\nPope John Paul II, in his apostolic letter on the Rosary, wrote that at Calvary, Mary 'kept watch' over the mystery of God's love being played out on the wood of the cross. She was not simply enduring — she was witnessing, with all the faith she had, to a truth she could not yet fully see: that this was not the end.\n\nWhen Jesus looks down from the cross and gives his mother to the beloved disciple — and gives the beloved disciple to his mother — he is doing something profound. He is extending the family. The disciple represents all of us who follow Jesus. We, too, are entrusted to this woman who knows how to stand in the darkness without running.\n\nWhatever cross you are carrying today, you are not carrying it alone. Mary is standing with you, as she stood at Calvary — present, faithful, refusing to look away."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "Mary, you were given to me from the cross — a mother for the moments I cannot bear alone. When suffering comes to me, remind me of your standing. You did not flee. You did not pretend the pain was not real. You stayed, and through your faithfulness, you modeled for all of us what love looks like when it costs everything. Stand with me today. And help me, in my own small way, to stand with others who are suffering. Amen."
+    }
+  ]
+}

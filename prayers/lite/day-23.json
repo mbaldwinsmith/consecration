@@ -1,0 +1,27 @@
+{
+  "day": 23,
+  "title": "Preparing to Consecrate",
+  "theme": "What is at stake",
+  "catchupSummary": "We are entering the final stretch of this journey. Consecration is not merely a ritual — it is a decision to reorganize your life around God, with Mary as guide and companion. These last days are a time to prepare our hearts to mean what we will say on Day 33.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Lord, as I approach the day of consecration, prepare my heart to truly mean every word. Let this not be a formula spoken with my lips while my heart is elsewhere, but a genuine gift of myself to you through Mary. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Deuteronomy 30:19",
+      "text": "I have set before you life and death, blessing and curse. Therefore choose life, that you and your offspring may live.",
+      "note": "Every consecration is a renewal of the fundamental choice: to orient our whole life toward God."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "Consecration is a choice to belong entirely to God. It does not require perfection — it requires sincerity. As you prepare for Day 33, ask yourself: What am I holding back? What would it look like to truly give everything to God through Mary's hands?"
+    }
+  ]
+}

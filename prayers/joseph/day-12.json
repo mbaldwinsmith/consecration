@@ -1,0 +1,33 @@
+{
+  "day": 12,
+  "title": "The Birth of Jesus — Joseph's Awe and Joy",
+  "theme": "The wonder of the man who first received the Son of God into his arms",
+  "catchupSummary": "No Gospel account describes Joseph's interior experience at the birth of Jesus — and yet he was there. He was the first man to see the face of God incarnate. Today we contemplate the awe and joy that must have filled this just and holy man as the infant Jesus was born in Bethlehem, and we ask him to lead us into the same wonder before the mystery of the Incarnation.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O awe-struck St. Joseph, who knelt in adoration before the newborn Savior in the cave of Bethlehem — share thy wonder with me today. I have heard the story of Christ's birth so many times that it has become familiar, and familiarity has dulled my capacity for amazement. Help me to see the manger again as for the first time: God in swaddling clothes, the Word made flesh, the Eternal born into time. Let the sight that filled thy heart with speechless joy fill mine as well. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 2:6-7",
+      "text": "And while they were there, the time came for her to be delivered. And she gave birth to her first-born son and wrapped him in swaddling cloths and laid him in a manger, because there was no place for them in the inn.",
+      "note": "Luke's account is stripped to its essentials. No description of Joseph's response — only the bare facts. And yet 'they were there' includes Joseph. He was present at the most important birth in history."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "The First Adoration",
+      "text": "There is a tradition in Christian art and iconography of depicting Joseph in the Nativity scene at a slight remove — kneeling, head bowed, a lantern in his hand, gazing at the Child with an expression that blends profound reverence with profound love. Artists across the centuries have intuited something the Gospels leave unstated: that Joseph's response to the birth of Jesus was the response of a saint, which is to say, pure adoration.\n\nHe had known the secret for nine months. He had protected the mystery, provided for the mother, endured the journey and the rejection of the innkeepers. And now, in this cave that smelled of animals and was lit by starlight and lamplight, the moment arrived. God was born.\n\nWhat does a man say when he first sees the face of God? Joseph said nothing that was recorded. Perhaps he was beyond speech. The Fathers of the Church suggest that Joseph's silence at this moment was the most eloquent response possible — the silence of a soul so full that words would have been an intrusion.\n\nPope Benedict XVI, in his book on the infancy narratives, observes that the shepherds came after the birth and were 'in haste' to see the Child. They came from outside, drawn by the angel's announcement. Joseph was already there. He had been there from the beginning. He had, in a sense, been present to the mystery of the Incarnation since the angel first spoke to him in the dream.\n\nFor us, the Nativity is an invitation to be present — not as spectators but as participants in the mystery. Joseph shows us how: on our knees, in adoration, asking nothing, simply beholding."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "Blessed Joseph, first adorer of the God made man, lead me to the manger where Jesus still waits to be received. In every Eucharist, in every tabernacle, the same Child who lay in Bethlehem makes Himself present for those who will come with thy purity of heart and thy spirit of adoration. Help me never to approach the mystery of Christ's presence with indifference or routine. Amen."
+    }
+  ]
+}

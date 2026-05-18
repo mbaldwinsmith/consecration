@@ -1,0 +1,27 @@
+{
+  "day": 31,
+  "title": "Final Preparation",
+  "theme": "A quiet heart before the gift",
+  "catchupSummary": "Two days remain before your consecration. This is a time to slow down, to let the journey settle, and to prepare in stillness. Great gifts are best received in quiet. Like the night before a wedding or an ordination, the eve of consecration calls for a still and expectant heart.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Lord, quiet everything in me that is still noisy and distracted. Prepare my heart to make this gift sincerely and completely. I do not want to rush through Day 33 — I want to mean every word. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Psalm 46:10",
+      "text": "Be still, and know that I am God.",
+      "note": "Stillness is not the absence of prayer — it is a form of it. In quiet, we hear what we miss in the noise."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "You have prayed, reflected, and walked thirty-one days toward this moment. The preparation is nearly complete. Today, rest in what God has been doing in you. You do not need to do anything more — just be still, and let him finish the work he has begun."
+    }
+  ]
+}

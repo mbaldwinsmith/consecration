@@ -1,0 +1,33 @@
+{
+  "day": 25,
+  "title": "Christ the King",
+  "theme": "The universal Lordship of Jesus Christ over all creation",
+  "catchupSummary": "Today we contemplate the kingship of Jesus Christ — not a kingship of power and domination but of love and service, yet a kingship that is absolute and demands total allegiance. De Montfort's Total Consecration is ultimately an act of surrendering the entire kingdom of one's soul to its rightful King. We who have examined our misery now offer the territories of our inner life to the sovereign rule of Christ.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O Christ the King, King of kings and Lord of lords, I acknowledge Your sovereignty over all creation — over the heavens and the earth, over nations and individuals, over time and eternity. And I acknowledge in particular Your sovereignty over me: over my body, my soul, my will, my intelligence, my past, my present, and my future. I have not always honored this sovereignty. I have at times governed my life as if I were its own king, making my own laws, pursuing my own ends, taking back what I had offered to You. Today I renounce that usurpation. You are my King; let Your Kingdom come and Your will be done in me as it is in Heaven. Through Mary, the perfect subject of Your Kingdom, establish Your reign in my heart. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Philippians 2:9-11",
+      "text": "Therefore God has highly exalted him and bestowed on him the name which is above every name, that at the name of Jesus every knee should bow, in heaven and on earth and under the earth, and every tongue confess that Jesus Christ is Lord, to the glory of God the Father.",
+      "note": "The exaltation of Christ as universal Lord follows the kenosis of the Incarnation: the one who emptied Himself is now Lord of all."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "The Kingdom Within",
+      "text": "St. Louis de Montfort was deeply convinced that the Social Kingship of Christ must begin with His kingship in individual souls. Before Christ can reign in families, in nations, in cultures, He must reign in the hearts of those who compose them. Total Consecration is, at its deepest level, a formal act of recognizing and receiving Christ's kingship over the whole interior kingdom of the soul. What are the territories of this interior kingdom? The intellect: will it be governed by truth as Christ reveals it, or by the shifting opinions of the age? The will: will it be ordered toward God's will, or will it carve out autonomous zones of self-determination? The imagination: will it be a realm of prayer and beauty, or a garbage dump of the world's images? The memory: will it treasure what is holy, or rehearse resentments and regrets? The emotions: will they serve love, or tyrannize the soul? De Montfort's great teaching is that Mary is the one who can most effectively establish Christ's reign over all these territories, because she herself is the first and most perfect subject of that reign. To hand the keys of one's interior kingdom to Mary is to invite the most faithful of all stewards to prepare it for the King. She will sweep and order and sanctify every room of the house so that when Christ enters, He finds it fit for His dwelling."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Act of Royal Submission",
+      "text": "O Christ my King, I surrender to You today every territory of my soul that I have withheld or reclaimed from Your governance. I give You my intellect — rule my thoughts. I give You my will — redirect my desires. I give You my imagination — guard its gates. I give You my memory — heal what is wounded and purify what is soiled. I give You my emotions — let them serve love rather than enslave me. Let no corner of my interior life remain a no-man's-land outside Your sovereignty. Mary, Queen-Mother of the Kingdom of Christ, prepare my soul as a worthy dwelling for your Son. Arrange it, purify it, furnish it with the virtues that will make Him pleased to enter and to stay. Amen."
+    }
+  ]
+}

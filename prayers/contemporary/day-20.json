@@ -1,0 +1,33 @@
+{
+  "day": 20,
+  "title": "The Rosary as a Tool of Consecration",
+  "theme": "Contemplating Christ with Mary — a school of prayer",
+  "catchupSummary": "The Rosary is sometimes misunderstood as repetitive prayer addressed to Mary. In fact, it is a contemplative prayer that uses Mary's eyes to look at Jesus — meditating on the key events of his life while holding the beads. Pope John Paul II called it a 'compendium of the Gospel' and introduced the Luminous Mysteries to make this Christ-centeredness even clearer.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "Lord Jesus, the Rosary is a school in which your mother teaches us to see you clearly. In each mystery, we slow down to gaze at a moment in your life — your birth, your ministry, your death, your resurrection. We do this while Mary prays alongside us, because she was present for so many of these mysteries and knows them from the inside. Help us today to understand the Rosary not as a duty but as a gift — a contemplative practice that can transform our lives if we let it. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 2:19",
+      "text": "But Mary kept all these things, pondering them in her heart.",
+      "note": "The Rosary is the prayer of pondering — holding the mysteries of Christ in the heart as Mary did."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Reflection: Contemplation with a Mother's Eyes",
+      "text": "In his 2002 apostolic letter Rosarium Virginis Mariae, Pope John Paul II wrote that the Rosary is 'a contemplative prayer with Mary.' This distinction matters. It is not addressed to Mary in the way that the Our Father is addressed to God. It is prayed with Mary, alongside her, in her company.\n\nThink about what it would mean to look at Jesus through his mother's eyes. Mary saw him as an infant in Bethlehem. She watched him grow. She was at his first miracle and his last moment on the cross. She knew his face, his voice, his hands. When we pray the Rosary and meditate on the Joyful Mysteries, we are contemplating Jesus in the way his mother contemplated him — with intimacy, with love, with wonder.\n\nJohn Paul II added the Luminous Mysteries partly to address the objection that the Rosary skips Jesus' public ministry. He chose five moments: the Baptism in the Jordan, the Wedding at Cana, the Proclamation of the Kingdom, the Transfiguration, and the Institution of the Eucharist. Taken together with the Joyful, Sorrowful, and Glorious Mysteries, the Rosary now covers the entire arc of Jesus' life, death, and resurrection.\n\nFor those who find the Rosary difficult, or who have never learned to pray it meaningfully, the key is this: let the Hail Marys become a kind of background rhythm, like breathing, while the real work is the meditation. You are not repeating words as a magical incantation — you are creating space, with each bead, to look at a moment of Jesus' life.\n\nAnd Mary is there, pointing. As at Cana: 'Do whatever he tells you.'"
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "Mary, contemplative woman, you held the mysteries of your Son in your heart and pondered them across a lifetime. Teach me to pray the Rosary the way you pondered — not rushing through the words to reach the end, but slowing down to actually look at Jesus. Take my hand as we walk through each mystery. Help me see what you saw. Help me love what you love. Help the Rosary become for me what it was for you: a school of encounter with the Living God. Amen."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "day": 25,
+  "title": "Mary's Protection",
+  "theme": "Her care over daily life",
+  "catchupSummary": "Marian consecration is not only for the dramatic moments of life — it covers the ordinary ones too. Mary's protection extends over our commutes, our meals, our conversations, and our rest. She accompanies us through the whole texture of daily living.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Mary, cover this day with your protection. Guard my words, my decisions, and my steps. Let nothing happen today that you and I do not face together. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Psalm 91:11",
+      "text": "For he will command his angels concerning you to guard you in all your ways.",
+      "note": "God's protection is not occasional — it is continuous, surrounding us in ways we rarely see."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "Think of the small moments in your day that feel beyond your control — the difficult meeting, the traffic, the unexpected news. Mary's protection does not remove every difficulty, but it means you face nothing alone. Practice handing each moment to her as it comes."
+    }
+  ]
+}

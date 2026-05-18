@@ -1,0 +1,27 @@
+{
+  "day": 1,
+  "title": "Beginning the Journey",
+  "theme": "Mary's yes and ours",
+  "catchupSummary": "Today we begin the 33-day journey with a simple act of openness to God's grace. Like Mary at the Annunciation, we say yes to God's invitation. Even a few minutes of prayer each day can transform our lives.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Heavenly Father, I come before you today to begin this journey of consecration. Open my heart to receive your grace and help me to follow Mary's example of faithful love. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 1:38",
+      "text": "And Mary said, 'Behold, I am the handmaid of the Lord; let it be to me according to your word.'",
+      "note": "Mary's fiat — her complete surrender to God — is the model for our own yes."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "Mary's yes to God changed history. Today we are invited to say our own yes — not to something grand, but to the small graces God places in our path. What might you be holding back from God today?"
+    }
+  ]
+}

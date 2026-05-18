@@ -1,0 +1,33 @@
+{
+  "day": 9,
+  "title": "Mary, Mother of the Church",
+  "theme": "Vatican II's gift — Mary as our spiritual mother",
+  "catchupSummary": "The Second Vatican Council made a bold move when it chose to include its teaching on Mary within the document on the Church itself, rather than as a separate document. This decision expressed a vital truth: Mary is not above the Church or separate from it — she is its most perfect member and its mother. Today we explore what it means to receive her as our mother.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "Loving God, you gave us Mary not just as the mother of Jesus but as the mother of all who follow him. Thank you for this gift, which we so often receive without fully understanding its richness. Today, as we reflect on what the Church teaches about Mary's motherhood, open our hearts to receive what you are offering. Help us to come to her not as strangers, but as children — confident in her love and grateful for her care. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Revelation 12:1",
+      "text": "And a great portent appeared in heaven, a woman clothed with the sun, with the moon under her feet, and on her head a crown of twelve stars.",
+      "note": "The Church has long read this vision as referring both to the people of God and to Mary — the mother whose children are all who follow Christ."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Reflection: The Council's Great Decision",
+      "text": "When the bishops of the Second Vatican Council debated where to place their teaching on Mary, there were two proposals. One was to write a separate document, elevating her as a kind of separate topic. The other was to include the teaching on Mary within the constitution on the Church. The second option won — by a narrow vote — and the choice transformed how modern Catholics understand Mary's role.\n\nBy placing Mary in chapter 8 of Lumen Gentium — the document on the Church — the Council was saying something profound: you cannot understand Mary apart from the Church, and you cannot fully understand the Church apart from Mary. She is the first and most perfect disciple. She is the one who received Christ before anyone else, who said yes on behalf of all humanity, who models for every believer what faithful discipleship looks like.\n\nThe Council declared that Mary 'is acknowledged and honored as being truly the Mother of God and of the redeemer... she is also truly the mother of the members of Christ' (LG 53). This is not a pious sentiment — it is a claim about our spiritual reality. We have a mother. Not metaphorically, but in a real spiritual sense.\n\nWhy does this matter? Because a mother is not an acquaintance. A mother is someone who knows you from before you could speak, who carries you even when you can't carry yourself, who advocates for you, who prays for you, who does not stop loving you even when you make a mess of things.\n\nPope Francis has spoken of Mary's motherhood in deeply warm terms, encouraging Catholics to come to her with the directness and simplicity of a child coming to a mother. Not with elaborate formulas or theological precision, but with trust.\n\nToday, you are invited to receive this gift more fully. Mary is your mother. She is the mother of the Church — and you are the Church."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "Mary, Mother of the Church and my spiritual mother — I want to receive you more fully as my own. I confess that sometimes I hold you at a distance, unsure of how to relate to you, uncertain whether your motherhood is real or just a title. Help me to trust what Jesus gave me from the cross when he said, 'Behold your mother.' You are mine. And I am yours. Let me live in that reality today. Amen."
+    }
+  ]
+}

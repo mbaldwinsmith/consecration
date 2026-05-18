@@ -1,0 +1,33 @@
+{
+  "day": 32,
+  "title": "Vigil — The Eve of Consecration to St. Joseph",
+  "theme": "Watching and waiting in preparation for the great act of love",
+  "catchupSummary": "Tomorrow we will make the Act of Consecration to St. Joseph. Tonight is the vigil — the eve of the great act. The tradition of vigil prayer is ancient in the Church: we watch before feasts as we watch before important moments in life, acknowledging that what is about to happen is too significant for sleep. Tonight we spend time in the prayerful silence of anticipation, preparing our hearts for the gift we are about to make and the grace we are about to receive.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O St. Joseph, I am at the threshold. Tomorrow I will make the Act of Consecration that will place my life formally under thy patronage and care. Tonight I come before thee simply — not with eloquent prayer or carefully composed petitions, but with the quiet presence of a person who has prepared as well as they can and now waits for the gift of God's grace to complete what human effort began. Be with me tonight, dear Joseph. Let the vigil be an act of love. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Matthew 25:1-4",
+      "text": "Then the kingdom of heaven shall be compared to ten maidens who took their lamps and went to meet the bridegroom. Five of them were foolish, and five were wise. For when the foolish took their lamps, they took no oil with them; but the wise took flasks of oil with their lamps.",
+      "note": "The wise virgins kept their lamps burning through the night of waiting — an image of the soul that perseveres in prayer and preparation until the Lord arrives. Tonight we keep our lamps burning in anticipation of tomorrow's great act."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "The Night Before the Gift",
+      "text": "In the Christian tradition, vigils have always been sacred. The night before Easter is the mother of all vigils — the church waiting in darkness for the light of the Resurrection. Brides and grooms in many traditions keep vigils before their wedding day. Soldiers kept vigil before great battles. The night before an important act of dedication has always been understood as a time of final preparation, of gathering grace.\n\nFor us, tonight is such a night. The thirty-two days of preparation are complete. We have done what we could — the reading, the meditation, the prayer, the examination of conscience, the naming of graces. We have come to know Joseph in a new way: not merely as a face in the Nativity scene or a title in the litany, but as a real person with real virtues and a real love for those who seek his intercession.\n\nNow the preparation passes into waiting. And in the waiting, there is a particular kind of grace available: the grace of pure expectation, of the heart opened wide for something that is about to come. This is the grace of the bride, the grace of the watchman, the grace of the one who has done the work and now trusts the coming of the gift.\n\nSt. Joseph himself was a man of vigil. He kept watch over Mary through the night of her travail in Bethlehem. He rose in the night to flee Egypt. He searched for three days when Jesus was lost. His entire life was, in a sense, a vigil — the watchful, faithful presence of a guardian who never entirely slept.\n\nTonight, be with him in his vigil. Let tonight's prayer be simple: Lord, I am ready. Joseph, receive me. Tomorrow I will say it formally. Tonight I say it quietly, in the darkness before the dawn."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "St. Joseph, keeper of the night vigil — be with me as I prepare for sleep and as I prepare for tomorrow. Let my rest tonight be peaceful, free from anxiety about whether I have done enough or prepared adequately. I have done what I can. Thou wilt do the rest. I give thee my weariness and my anticipation, my inadequacy and my desire, and I trust thee to make tomorrow's Act of Consecration something worthy of the God who receives it. Amen."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "day": 14,
+  "title": "Mary as the New Eve",
+  "theme": "Where Eve said no, Mary said yes — the reversal of the Fall",
+  "catchupSummary": "From the earliest centuries of Christianity, theologians drew a parallel between Eve and Mary. Eve's disobedience brought death; Mary's obedience brought life. This 'New Eve' theme, found in the writings of Justin Martyr and Irenaeus of Lyon in the second century, illuminates how the Incarnation was God's direct answer to the original act of human disobedience.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "God of new beginnings, every act of disobedience in human history you have met with an offer of redemption. Where sin increased, grace increased all the more. At the Annunciation, you reversed what happened in the garden — not by erasing the past, but by planting a new 'yes' in its place. Thank you for Mary's willingness to speak that yes on behalf of all of us. Thank you that nothing we have broken is beyond your power to restore. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Romans 5:18-19",
+      "text": "Then as one man's trespass led to condemnation for all men, so one man's act of righteousness leads to acquittal and life for all men. For as by one man's disobedience many were made sinners, so by one man's obedience many will be made righteous.",
+      "note": "Paul's Adam-Christ parallel is mirrored in the early Church's Eve-Mary parallel. Both pairings show how God works through human cooperation with — or resistance to — his grace."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Reflection: The Annunciation as Counter-Eden",
+      "text": "Saint Irenaeus, writing in the late second century, was one of the first to develop the Eve-Mary parallel in detail: 'As Eve was seduced by the word of an angel and so fled from God after disobeying his word, Mary in her turn was given the good news by the word of an angel, and bore God in obedience to his word... the knot of Eve's disobedience was untied by Mary's obedience.'\n\nThis is not just a clever theological observation. It reveals something deep about how God works in history. God does not simply override human choices — he redeems them through new human choices. The damage done by Eve's refusal of trust is not corrected by a divine decree but by a human being freely choosing to trust. That human being is Mary.\n\nConsider the parallels: Eve was addressed by a supernatural messenger (the serpent); Mary was addressed by a supernatural messenger (Gabriel). Eve was asked to trust God's word; Mary was asked to trust God's word. Eve doubted and chose her own wisdom; Mary did not understand but chose to trust. Eve's choice brought death into the world; Mary's choice brought Life into the world — the Life that conquers death.\n\nFor us, the Eve-Mary parallel is not just historical theology — it is an invitation to see our own choices in light of this dynamic. Every day we face our own small Annunciations: moments where God invites us to trust, to obey, to say yes without fully understanding the plan. And in each of those moments, we are free to respond as Eve did or as Mary did.\n\nWe will not always get it right. But the good news embedded in this story is that God is patient, that he meets our disobedience with a new invitation, and that a single courageous yes can begin to untie a very old and tangled knot."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "Mary, New Eve, your yes untied what Eve's no had knotted. I bring before you the places in my own life where I have said no to God — where I have chosen my own way over his, where fear or pride or comfort has kept me from trusting. Ask your Son to untie those knots in me. And teach me to say yes more readily, more completely, more joyfully — the way you said yes at the Annunciation. Amen."
+    }
+  ]
+}

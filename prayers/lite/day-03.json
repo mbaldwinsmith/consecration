@@ -1,0 +1,27 @@
+{
+  "day": 3,
+  "title": "God's Love",
+  "theme": "Foundation of all devotion",
+  "catchupSummary": "Everything in the spiritual life flows from one source: God's unconditional love for us. We do not earn his love by being good — he loves us first, freely, before we do a thing. This journey of consecration is a response to a love already given.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Father, help me to truly believe that you love me — not because I am worthy, but because you are Love itself. Let that truth sink into my heart today and change how I see everything. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "1 John 4:19",
+      "text": "We love because he first loved us.",
+      "note": "Our love for God, for Mary, and for others is always a response — never the starting point."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "God's love is not a reward for good behavior — it is the ground beneath your feet. No matter what you have done or left undone, you are loved. Rest in that truth for one quiet moment today."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "day": 19,
+  "title": "Joseph and the Finding in the Temple",
+  "theme": "The three days of anguish and the discovery that reshapes a life",
+  "catchupSummary": "When Jesus was twelve years old, the Holy Family made their annual pilgrimage to Jerusalem for the Passover. On the return journey, Jesus was missing — and for three agonizing days, Joseph and Mary searched for him. They found him in the Temple, sitting among the teachers and astonishing all who heard him. Joseph's experience of those three days — the grief, the search, the incomprehension when Jesus spoke of his Father's house — is one of the most humanly resonant episodes in the Gospels.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O sorrowful and faithful Joseph, who endured three days of anguished searching for the boy Jesus — give me the grace to continue seeking Christ even when he seems absent. There are times in every spiritual life when God feels hidden, when prayer seems to find no response, when the familiar consolations of faith have disappeared. In those times, let me imitate thy perseverance: searching without ceasing, and trusting that what is lost will be found again. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 2:48-49",
+      "text": "And when they saw him they were astonished; and his mother said to him, 'Son, why have you treated us so? Behold, your father and I have been looking for you anxiously.' And he said to them, 'How is it that you sought me? Did you not know that I must be in my Father's house?'",
+      "note": "Jesus' response — 'my Father's house' — reveals his divine identity and his awareness of a mission that supersedes even the claims of his human family. Joseph and Mary did not understand this at the time. Their incomprehension is not a failure of faith; it is a mark of the genuine humanity of their experience."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Three Days of Seeking",
+      "text": "Three days. In Christian symbolism, three days is never incidental — it is the time between death and resurrection. Joseph and Mary searched for three days, and found the boy Jesus alive and radiant in the Temple. The structure of this story, we may believe, was divinely arranged.\n\nBut for Joseph and Mary living it, there was no symbolic consolation. There was only the searcher's raw anxiety: retracing their steps through Jerusalem's streets, questioning travelers, scanning faces in the crowd, asking at every stopping point whether anyone had seen a twelve-year-old boy from Nazareth.\n\nFor Joseph, the father and protector, these three days must have been particularly agonizing. His entire vocation was the safety of the Child. He had fled Egypt to protect him from Herod. He had watched over him through years of the hidden life. And now — on the one occasion when the family was not at home in Nazareth but in the great and dangerous city of Jerusalem — the Child was gone.\n\nWhen they found him, Mary spoke — the only instance in the Gospels where Mary's emotion is recorded as something close to reproach. 'Your father and I have been looking for you anxiously.' Joseph stands beside her, not speaking; but the inclusion of 'your father' is significant. Mary is speaking for them both. His grief was real; his relief was real; his incomprehension at Jesus' answer was real.\n\nThe Gospels tell us that 'they did not understand what he said to them.' This is the honest record of genuine human parenthood in the face of a child who exceeds what parents can comprehend. Every parent eventually faces this: the moment when the child's inner life has grown beyond what the parent can map or manage. Joseph faced it in the most dramatic possible form — and responded, as always, with faithful silence."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "St. Joseph, who searched for three days and did not give up — be with all who are searching today. Those who have lost the sense of God's presence. Those who are seeking a loved one who has strayed. Those who search for meaning in the midst of suffering. Let thy perseverance be their encouragement, and let the finding that follows three days of searching be a promise that no sincere seeking is ultimately in vain. Amen."
+    }
+  ]
+}

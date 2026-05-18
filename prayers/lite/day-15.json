@@ -1,0 +1,27 @@
+{
+  "day": 15,
+  "title": "Serving Others",
+  "theme": "Mary's example of humble service",
+  "catchupSummary": "Mary did not seek status or recognition — she sought to serve. At Cana she interceded quietly. At the Visitation she helped practically. In all of it she asked nothing for herself. Service modeled on Mary always points others toward Jesus.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Lord, free me from the need to be noticed or applauded in my service. Let me give today for love alone — as Mary did — asking nothing in return. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "John 2:5",
+      "text": "His mother said to the servants, 'Do whatever he tells you.'",
+      "note": "Mary's role at Cana was not to solve the problem herself but to direct others to the one who could."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "The best service quietly points people toward Jesus rather than toward ourselves. Mary's entire life was this kind of service. Today, look for one small, unnoticed way to help someone — and do it for love, not recognition."
+    }
+  ]
+}

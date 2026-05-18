@@ -1,0 +1,33 @@
+{
+  "day": 1,
+  "title": "Beginning the Journey",
+  "theme": "Self-knowledge and the call to consecration",
+  "catchupSummary": "On the first day we take stock of our souls, acknowledging our need for God's grace and Mary's guidance. St. Louis de Montfort teaches that true knowledge of self is the foundation of all holiness. We begin with humility, opening our hearts to the transforming grace of Total Consecration.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O Lord my God, I come before You at the beginning of this sacred journey, knowing that I am nothing without Your grace. You have called me out of darkness into Your marvelous light, and now I dare to answer that call by seeking to give myself wholly to You through the hands of Your most holy Mother. Grant me the grace to persevere through these thirty-three days of preparation, that I may arrive at the altar of consecration with a heart truly emptied of self and filled with You. Through the intercession of the Blessed Virgin Mary, whom You gave as a mother to all who seek You, strengthen my resolve and enlighten my understanding. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Psalm 139:1-3, 23-24",
+      "text": "O Lord, thou hast searched me and known me! Thou knowest when I sit down and when I rise up; thou discernest my thoughts from afar. Thou searchest out my path and my lying down, and art acquainted with all my ways. Search me, O God, and know my heart! Try me and know my thoughts! And see if there be any wicked way in me, and lead me in the way everlasting!",
+      "note": "God's complete knowledge of the soul is the starting point of self-examination."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "The Soul Before Its Maker",
+      "text": "St. Louis de Montfort opens his True Devotion to Mary with a profound truth: that the greatest grace God can bestow upon a soul is to bring it to true knowledge of itself. Before we can know Mary, before we can know Jesus as we ought, we must first stand before the mirror of truth and see ourselves as God sees us. This is not a journey into despair, but into honesty — the honesty that sets the soul free. The soul that has never truly examined its miseries is like a sick man who has never consulted a physician; he cannot be healed because he does not know his disease. God, who searched the soul of the Psalmist with love rather than condemnation, invites each of us to this same searching gaze. Let us not shrink from it. In the days ahead we will look into the depths of our own poverty, not to be crushed, but to be made ready for the abundance of grace that God desires to pour through Mary's hands. Begin today simply by being present before God — honest, open, and willing."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "Gracious God, You know me better than I know myself. As I begin these thirty-three days of preparation for Total Consecration to Jesus through Mary, I ask only for the grace to see myself clearly and to surrender completely. Take from me every illusion about my own goodness; give me instead the blessed poverty of spirit that opens wide the door of my soul to Your divine life. Mary, gentle Mother and sure guide, take my hand on this journey. Lead me where I cannot lead myself, that when these days are complete I may give to your Son what He desires most: a soul truly abandoned to His love. Amen."
+    }
+  ]
+}

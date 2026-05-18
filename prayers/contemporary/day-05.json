@@ -1,0 +1,33 @@
+{
+  "day": 5,
+  "title": "The Holy Family — A Model for Daily Life",
+  "theme": "Holiness found in the ordinary rhythms of family and work",
+  "catchupSummary": "The Holy Family of Nazareth was not a picture of perfection — it was a family that faced displacement, poverty, misunderstanding, and loss. Today we reflect on how Mary and Joseph raised Jesus in an environment of love and faith, and what their hidden life together says about finding God in everyday moments.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "Lord, you chose to spend thirty years of your earthly life in the hidden rhythms of a family home — eating meals, learning a trade, going to synagogue, growing up. You were not in a hurry to begin your public ministry. You sanctified the ordinary. Help me to find you in the ordinary details of my own life today: in the people I live with, in the work I do, in the quiet moments and the busy ones. Like Mary and Joseph, may I learn to love you in the everday. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 2:51-52",
+      "text": "And he went down with them and came to Nazareth, and was obedient to them; and his mother kept all these things in her heart. And Jesus increased in wisdom and in stature, and in favor with God and man.",
+      "note": "This brief verse summarizes nearly three decades. Mary 'kept all these things in her heart' — a portrait of contemplative motherhood, pondering God's presence in daily life."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Reflection: The Hidden Life of Nazareth",
+      "text": "We know almost nothing about the thirty years Jesus spent in Nazareth. The Gospels give us two glimpses — the birth narratives and the finding in the Temple at age twelve — and then nothing until Jesus emerges for his baptism as an adult. Thirty years of silence.\n\nThis silence is itself a teaching. God chose to spend the majority of his earthly life not in miracles or proclamations, but in the hidden, unremarkable life of a family. He worked at a carpenter's bench. He ate meals. He grew up. He grieved when Joseph died. And all of this was holy.\n\nFor Mary, this period was one of 'keeping things in her heart.' She was a contemplative in the midst of ordinary life — not withdrawn from the world, but present to it with a depth of inner attention that allowed her to perceive the sacred in the everyday. She stored up moments, pondered them, held them tenderly in prayer.\n\nThe Holy Family faced real hardship: a flight into Egypt as refugees, poverty, the loss of Joseph, the years of not fully understanding what Jesus was about. This was not a trouble-free life. But it was a holy one — holy because it was lived in faithfulness, in love, and in constant attentiveness to God.\n\nWhatever your family looks like — traditional, blended, broken, small, complicated — the same grace that was present in Nazareth is available to you. Holiness is not found by escaping the ordinary. It is found by bringing God into it."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "Mary and Joseph, you raised the Son of God with love, patience, and faithfulness in the middle of very ordinary days. You did not always understand everything that was happening, but you kept showing up. Help me to bring that same faithful presence to my own family and daily life. May I learn to 'keep things in my heart' as Mary did — to ponder God's presence in the quiet moments, and to trust that the hidden life I live before God is not wasted. Amen."
+    }
+  ]
+}

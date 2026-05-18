@@ -1,0 +1,33 @@
+{
+  "day": 3,
+  "title": "Mary's Magnificat — The Heart of Discipleship",
+  "theme": "Praise, justice, and the revolution of humble hearts",
+  "catchupSummary": "Mary's Magnificat is one of the most powerful prayers in Scripture — a song of praise that is also a manifesto of God's justice. Today we sit with Mary's own words and discover what it looks like to live as a true disciple: grateful, humble, and committed to the world God is bringing into being.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "God of mercy and might, you scatter the proud and lift up the lowly. You fill the hungry and send away those who trust only in themselves. Mary sang about this reality with joy and certainty, even before your promises were fulfilled. Give me her vision today — eyes to see your work in the world, a heart full of gratitude, and the humility to know that everything good in my life is your gift. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 1:46-55",
+      "text": "And Mary said, 'My soul magnifies the Lord, and my spirit rejoices in God my Savior, for he has regarded the low estate of his handmaiden. For behold, henceforth all generations will call me blessed; for he who is mighty has done great things for me, and holy is his name. And his mercy is on those who fear him from generation to generation. He has shown strength with his arm, he has scattered the proud in the imagination of their hearts, he has put down the mighty from their thrones, and exalted those of low degree; he has filled the hungry with good things, and the rich he has sent empty away. He has helped his servant Israel, in remembrance of his mercy, as he spoke to our fathers, to Abraham and to his posterity for ever.'",
+      "note": "The Magnificat is Mary's great hymn of praise, drawing on the prayer of Hannah in 1 Samuel 2. It is prayed each evening in the Liturgy of the Hours."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Reflection: The Upside-Down Kingdom",
+      "text": "Mary sings the Magnificat not from a palace or a place of power, but from her cousin Elizabeth's home — a young, unmarried, pregnant woman with no social standing. And yet her song is not timid. It proclaims a world turned upside down: the proud scattered, the mighty dethroned, the hungry fed, the lowly raised up.\n\nThis is not wishful thinking. Mary sings in the past tense — 'he has done,' 'he has shown,' 'he has scattered' — because she understands something profound: God's promises are as good as done. What God says, God accomplishes.\n\nThe Magnificat tells us something essential about what it means to follow Jesus. Discipleship is not just personal piety — it is alignment with God's vision for the world. A world where the vulnerable matter. Where the overlooked are seen. Where generosity overcomes hoarding and service overcomes pride.\n\nMary 'magnifies' the Lord — she makes him visible in her life the way a magnifying glass makes small things large. As disciples, this is our calling too. Not to make ourselves large, but to make God visible. Not to seek honor, but to reflect his mercy.\n\nThe heart of discipleship, as Mary shows us, is this: to know deeply that everything we have is gift, to be astonished by God's goodness, and to respond with a life of praise and service."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "Mary, you were not afraid to praise God boldly, and you were not afraid to name the justice his kingdom demands. Teach me to pray the Magnificat from the inside — not just as words, but as a way of seeing. Help me to recognize my own low estate, to be filled with gratitude for the great things God has done for me, and to live in a way that makes his mercy visible to the people around me. Let my life, like yours, be a song of praise. Amen."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "day": 26,
+  "title": "Living Consecrated",
+  "theme": "Monday through Saturday",
+  "catchupSummary": "Consecration is not only a spiritual exercise for Sunday mornings — it must be lived in the working week. The consecrated person brings Mary's spirit of service and trust into the office, the kitchen, the commute, and every encounter. This is where the rubber meets the road.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Lord, let my consecration shape the way I work, speak, and treat others this week. Help me to carry Mary's spirit of humble service into every ordinary moment of daily life. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Colossians 3:17",
+      "text": "And whatever you do, in word or deed, do everything in the name of the Lord Jesus, giving thanks to God the Father through him.",
+      "note": "Every task, however small, can be an act of consecration when offered to God."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "Brother Lawrence, a seventeenth-century monk, practiced the presence of God while washing pots. Consecration is precisely this: bringing God into the ordinary. Today, pick one routine task and offer it consciously to God through Mary. Notice how that changes it."
+    }
+  ]
+}

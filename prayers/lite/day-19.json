@@ -1,0 +1,27 @@
+{
+  "day": 19,
+  "title": "Prayer and Perseverance",
+  "theme": "Continuing when it is hard",
+  "catchupSummary": "Prayer can feel dry, distracted, or pointless at times — yet the saints and mystics tell us these are precisely the moments when perseverance matters most. Mary prayed faithfully for decades, through joys and sorrows alike. Faithful prayer, even when difficult, is an act of deep trust.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Father, on the days when prayer feels empty and my mind wanders, help me to keep showing up. The very act of returning to you is a prayer. Thank you that you hear every effort, however imperfect. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 18:1",
+      "text": "And he told them a parable to the effect that they ought always to pray and not lose heart.",
+      "note": "Jesus did not say prayer would always feel meaningful — he said to keep praying anyway."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "Perseverance in prayer is less about spiritual intensity and more about showing up day after day — like bread baked fresh each morning. The consistency of small daily prayer shapes us more deeply than occasional moments of spiritual feeling. Today counts, even if it feels ordinary."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "day": 33,
+  "title": "The Act of Consecration to St. Joseph",
+  "theme": "The total gift of self to the foster-father of Jesus and spouse of Mary",
+  "catchupSummary": "Thirty-three days of preparation have led to this moment: the Act of Consecration to St. Joseph. Today we formally place ourselves under his fatherly protection, asking him to receive us as his children, to intercede for us before Jesus and Mary, and to lead us by his example toward the holiness God is calling us to live. This act is not the end of the journey but its beginning — the first day of a life formally consecrated to the hidden, faithful father of the Holy Family.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O most glorious St. Joseph, chosen by God to be the foster-father of Jesus and the chaste spouse of the Blessed Virgin Mary — I come before thee today with a heart full of gratitude and trust. For thirty-three days I have meditated on thy virtues, thy vocation, thy patronages, and thy powerful intercession. Now, at last, I am ready to make the act for which all this preparation was designed. Receive me, dear Joseph, as thy child. Accept the gift I am about to make with a father's generous love, and return it to me enriched by thy blessing and transformed by thy example. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Matthew 1:24-25",
+      "text": "When Joseph woke from sleep, he did as the angel of the Lord commanded him; he took his wife, but knew her not until she had borne a son; and he called his name Jesus.",
+      "note": "The last act of Scripture that introduces Joseph is also the defining act of his life: total, immediate obedience to the word of God, expressed in the simplest and most complete form — 'he did as the angel of the Lord commanded him.' This is the man we are entrusting ourselves to. This is the model we are embracing."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "The Gift and the Beginning",
+      "text": "Consecration is a beginning, not an ending. The thirty-three days of preparation are complete, but what they have prepared us for is a lifetime of relationship with St. Joseph — a relationship that will deepen year by year as we return to him in prayer, invoke him in difficulty, imitate his virtues in our daily lives, and discover new dimensions of his personality and mission.\n\nThe Act of Consecration you are about to pray is the formal beginning of this relationship. It is an act of the will, not merely of the emotions. You may feel moved or you may feel dry; you may be in a church or at your kitchen table; you may be praying with many others or entirely alone. None of this matters as much as the sincere intention with which you make the act and the sustained fidelity with which you live it afterward.\n\nFr. Calloway recommends renewing the Act of Consecration on the feast of St. Joseph (March 19) each year — or at minimum, on the anniversary of one's original consecration. This annual renewal ensures that what began as a formal act does not fade into a forgotten formula but remains a living relationship at the center of one's spiritual life.\n\nAfter today, the marks of a Josephine soul are simple: daily prayer to St. Joseph (however brief), imitation of his virtues (however imperfect), confidence in his intercession (however tested by apparent silence), and gratitude for his patronage (however taken for granted in the ordinary days). These four habits will, over time, make Joseph's soul your own.\n\nNow — pray the Act of Consecration with your whole heart."
+    },
+    {
+      "id": "litany-consecration",
+      "type": "litany",
+      "title": "Act of Consecration to St. Joseph",
+      "items": [
+        "O most holy St. Joseph, I choose thee today as my patron and protector.",
+        "I consecrate to thee my soul and body, my thoughts and actions, my life and death.",
+        "I acknowledge thee as my father in the order of grace, and I ask thee to receive me as thy child.",
+        "Thou wert chosen by God to be the guardian of Jesus and the spouse of Mary; now I ask thee to guard and guide me also.",
+        "Through thy powerful intercession, obtain for me the grace to know God's will and the courage to follow it.",
+        "Obtain for me thy virtues: thy justice, thy silence, thy obedience, thy courage, thy humility, thy purity of heart.",
+        "As thou didst provide for the material needs of the Holy Family, provide for my needs — both spiritual and temporal — according to God's will.",
+        "As thou didst protect the Child Jesus from the dangers of the world, protect me from the spiritual enemies that threaten my soul.",
+        "As thou didst lead the Holy Family through trial and exile with patient trust, lead me through the trials of my own life with the same confidence in God's providence.",
+        "Take me under thy fatherly mantle and let me experience the warmth of thy protection in all the seasons of my life.",
+        "I entrust to thee my family, my work, my prayer, and my death — every dimension of my life from this day forward.",
+        "Lead me always closer to Jesus and Mary, and let me never be separated from the love of the Holy Trinity.",
+        "St. Joseph, most just, pray for me.",
+        "St. Joseph, most chaste, pray for me.",
+        "St. Joseph, most obedient, pray for me.",
+        "St. Joseph, patron of the Universal Church, pray for the whole Church.",
+        "St. Joseph, guardian of families, pray for my family.",
+        "St. Joseph, patron of a happy death, pray for me at the hour of my death.",
+        "I am thine, dear Joseph. Keep me under thy protection, now and always. Amen."
+      ]
+    }
+  ]
+}

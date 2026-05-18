@@ -1,0 +1,27 @@
+{
+  "day": 14,
+  "title": "Trust in God's Providence",
+  "theme": "He holds it all together",
+  "catchupSummary": "Providence means that God is not absent from the details of our lives — he is present, guiding, and working all things toward good. This does not mean life will be easy, but it means we are never abandoned. Mary trusted this completely.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Father, I confess that I often try to control what only you can hold. Today I surrender my worries to your providence, trusting that you see what I cannot see and that your plan for me is good. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Romans 8:28",
+      "text": "And we know that for those who love God all things work together for good, for those who are called according to his purpose.",
+      "note": "This promise does not explain suffering — it transcends it. God works even in the broken places."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "Providence does not mean everything goes according to our plan — it means everything goes according to God's. Trusting providence is not resignation; it is confidence in a Father who loves us and who never drops what he holds. What are you gripping too tightly today?"
+    }
+  ]
+}

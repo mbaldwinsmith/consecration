@@ -1,0 +1,27 @@
+{
+  "day": 29,
+  "title": "Trusting Mary in Trials",
+  "theme": "Her steady presence when life is hard",
+  "catchupSummary": "Life does not become free of difficulty after consecration — but the manner in which we face difficulty can be transformed. Mary accompanies us through trials the way she accompanied Jesus through his passion: faithfully, silently, without abandoning us. She knows how to stand in dark places.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Mary, you know what it is to suffer and not understand. Stand with me in my own trials today. Help me not to lose heart, and remind me that suffering faced with Jesus is never wasted. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Isaiah 41:10",
+      "text": "Fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will help you, I will uphold you with my righteous right hand.",
+      "note": "God's promise is not that we will avoid the valley — but that we will not walk through it alone."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "Mary was present at every great mystery of her Son's life — including the darkest ones. She is present at the great mysteries of our lives too, including the painful ones. Whatever trial you are facing, you are not facing it without her. Let her stand with you today."
+    }
+  ]
+}

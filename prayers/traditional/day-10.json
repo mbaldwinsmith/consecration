@@ -1,0 +1,33 @@
+{
+  "day": 10,
+  "title": "Death and Judgment",
+  "theme": "The four last things: meditating on death and the particular judgment",
+  "catchupSummary": "Today we meditate on death — not with morbid fear but with the sober clarity that the Church has always recommended. De Montfort, following the great tradition of memento mori, teaches that keeping death before our eyes is a powerful safeguard against sin and an incentive to live well. We also consider the particular judgment: the moment when the soul stands before God alone.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O Lord of life and death, I acknowledge today that my life on this earth is brief and uncertain, that the hour of my death is unknown to me, and that I must give an account of my stewardship to You. I do not ask to be paralyzed by this truth but liberated by it. May the reality of my mortality strip away every pretension and every small ambition, leaving only what truly matters: that I know You, love You, and serve You with all that I am. Grant me the grace to live each day as if it might be my last, not in frantic fear but in loving readiness. Through the intercession of Our Lady of the Good Death, be with me in my last hour and lead me safely home. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Hebrews 9:27",
+      "text": "And just as it is appointed for men to die once, and after that comes judgment.",
+      "note": "Scripture's terse statement of the most certain and most sobering of all truths."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "The Appointment We Keep Alone",
+      "text": "Death is the great leveler. The rich man and the poor man, the powerful and the powerless, the learned and the ignorant — all keep this one appointment. St. Louis de Montfort, in his meditations on the four last things, urges the soul preparing for consecration to think honestly about its own death. Not the deaths of others, which we can observe from a distance, but our own death — the moment when everything we have built, accumulated, and protected will be set aside, and the soul will stand before God with nothing but what it has done with the grace it was given. The particular judgment that follows death is not a scene of terror for the soul that has lived in sincere repentance and love. It is a scene of truth — the full, clear, merciful truth. The soul will see itself exactly as God sees it. For those who have lived in Mary's school, that moment holds special hope: she who is our advocate before the throne of God does not abandon those she has guided through life. The tradition of praying to Mary 'now and at the hour of our death' is precisely this: we ask that she who was present at the hour of Christ's death be present at our own, and that through her intercession we may pass from this life into eternal life."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Prayer for a Holy Death",
+      "text": "O Jesus, who conquered death by Your own death and opened the gates of eternal life, I beg You to be present with me at my last hour. Let me not die in my sins but in Your grace. Let me not die unprepared but always ready. Let me not die alone but surrounded by Your mercy and the intercession of Your Mother. I surrender the hour, the manner, and the circumstances of my death entirely to Your wise and loving providence. Mary, Our Lady of the Good Death, you who closed the eyes of Your Son and commended His spirit to the Father, close my eyes in death and commend my spirit to the same Father, that I may see His face forever. Amen."
+    }
+  ]
+}

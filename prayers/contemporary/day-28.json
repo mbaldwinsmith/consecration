@@ -1,0 +1,33 @@
+{
+  "day": 28,
+  "title": "Renewing Our Baptismal Promises Through Mary",
+  "theme": "Returning to the source — consecration as baptismal renewal",
+  "catchupSummary": "Marian consecration is not something separate from baptism — it is a way of living out more fully what baptism began. At baptism, our parents and godparents made promises on our behalf. Consecration is our adult, free, personal renewal of those promises, offered through Mary's hands. Today we reflect on what those promises mean and what it means to renew them.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "Lord, you claimed me at my baptism. Whatever I had done or would do, you put your name on me and called me your own. I did not earn it and I cannot lose it — it is the free gift of a love that chose me before I could choose. Today I want to come back to that gift consciously, freely, as an adult who understands at least a little of what it means. I renew my baptismal promises through Mary, who lived out her own baptismal identity — her belonging to God — more completely than any other human person. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Romans 6:3-4",
+      "text": "Do you not know that all of us who have been baptized into Christ Jesus were baptized into his death? We were buried therefore with him by baptism into death, so that as Christ was raised from the dead by the glory of the Father, we too might walk in newness of life.",
+      "note": "Baptism is a death and resurrection — a total transformation of identity. Consecration is the deliberate renewal of that transformed identity."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Reflection and Journaling: Who Are You in Your Baptism?",
+      "text": "Many Catholics received baptism as infants and have little personal memory of it. The promises were made by proxy — parents and godparents speaking on behalf of a child who couldn't yet speak. This is entirely appropriate: we come into the family before we can understand what family means. But there comes a time when we need to make those promises our own.\n\nConfirmation is one such moment. Reconciliation is another. And for many Catholics, Marian consecration becomes a particularly powerful moment of baptismal renewal — a conscious, adult choosing of everything baptism already gave and promised.\n\nAt baptism, we were:\n- Made children of God, not by nature but by grace\n- Joined to the Body of Christ\n- Given the indwelling of the Holy Spirit\n- Set on the road toward eternal life\n- Given a share in Jesus' priesthood, prophetic mission, and kingship\n\nThese are not small things. They define who we are at the most fundamental level. And yet most of us move through our days largely unaware of this identity, operating from smaller, more anxious self-definitions: our job, our social standing, our successes and failures.\n\nMarian consecration, understood as a renewal of baptism, is a way of coming back to the truth: I am a child of God. I have the Holy Spirit. I am part of a communion that spans time and eternity. I am going somewhere, and Mary knows the way.\n\nTake a few moments to write in your journal: What does it mean to you that you are baptized? If your baptismal identity were the most important thing about you, what would change in how you live, work, and relate to others?"
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "Mary, you lived your baptismal identity fully — you were a child of God and you knew it, and you let that truth organize everything else in your life. Help me to live from my own baptism more consciously. The world tells me I am defined by what I produce and what people think of me. God says I am defined by what he did for me at the font. I choose to believe God. Walk with me as I try to live like someone who has been claimed, loved, and sent. Amen."
+    }
+  ]
+}

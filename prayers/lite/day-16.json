@@ -1,0 +1,27 @@
+{
+  "day": 16,
+  "title": "Peace in Difficult Moments",
+  "theme": "The peace that passes understanding",
+  "catchupSummary": "There is a peace that God gives which is completely unlike the peace the world offers. It does not depend on circumstances going well — it comes from knowing you are held by someone greater than any problem. Mary carried this peace even through the darkest hours.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Lord, I bring you the anxiety and stress I am carrying today. Replace my worry with your peace — the peace that passes all understanding. Guard my heart and mind in Christ Jesus. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Philippians 4:6-7",
+      "text": "Do not be anxious about anything, but in everything by prayer and supplication with thanksgiving let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus.",
+      "note": "This peace is not the absence of problems — it is the presence of God in the midst of them."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "Anxiety often comes from trying to carry tomorrow's burdens today. Mary did not know how the story would end when she said yes — she simply trusted. Just for today, can you put down one worry and let God hold it?"
+    }
+  ]
+}

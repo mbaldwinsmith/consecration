@@ -1,0 +1,33 @@
+{
+  "day": 18,
+  "title": "Mary's Role in Our Salvation",
+  "theme": "Mary at the Cross: her compassion in the work of redemption",
+  "catchupSummary": "Today we contemplate Mary standing at the foot of the Cross, where her role in our salvation reached its apex. De Montfort meditates on how she who gave Christ His human nature for the sacrifice also suffered with Him in His offering, uniting her maternal grief to His redeeming love. The Church calls her the New Eve who, where the first Eve disobeyed, cooperated fully with the New Adam in restoring what was lost.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O Lord Jesus, from the Cross You gave us Your Mother: 'Behold your mother.' In that hour of supreme sacrifice, even as You gave Yourself for the sins of the world, You thought of us who would come after and provided for our need. You gave us the most precious gift You possessed on earth — Your own Mother — to be our Mother in the order of grace. I receive that gift today with gratitude and love. Mary, who stood when all had fled, who did not flinch from the sword that pierced her soul, I stand with you today at the foot of the Cross. Let your compassion teach me to value what was purchased there at so great a cost. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "John 19:25-27",
+      "text": "But standing by the cross of Jesus were his mother, and his mother's sister, Mary the wife of Clopas, and Mary Magdalene. When Jesus saw his mother, and the disciple whom he loved standing near, he said to his mother, 'Woman, behold, your son!' Then he said to the disciple, 'Behold, your mother!' And from that hour the disciple took her to his own home.",
+      "note": "The Beloved Disciple stands for all who love Jesus; Mary becomes mother of all such disciples. This is the founding moment of Marian spiritual motherhood."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "The Sword and the Crown",
+      "text": "When Simeon prophesied in the Temple that a sword would pierce Mary's soul, he was foretelling Calvary. St. Louis de Montfort meditates intensely on what it cost Mary to stand at the foot of the Cross — not to collapse, not to curse God's plan, not to flee, but to stand in full, conscious, loving submission to the will that was offering her Son for the sins of the world. The Fathers of the Church saw in Mary's suffering at Calvary a spiritual martyrdom more terrible than any physical death, because she suffered not in her own flesh but in the flesh of the One she loved most perfectly. Yet she stood. She did not merely endure; she cooperated. She offered her Son, as she had always offered Him to the Father's will, even when that will led to the wood of the Cross. De Montfort teaches that this cooperative suffering is the deepest expression of Mary's unique role in our redemption. We were redeemed by Christ alone — His merits, His blood, His sacrifice are the only adequate reparation for sin. But Mary's compassion was part of the drama God planned: the New Eve standing with the New Adam, undoing by obedience what the first pair had done by disobedience. When Jesus from the Cross said 'Behold your mother,' He was completing this mystery: the Mother who cooperated in the sacrifice now becomes Mother of all who benefit from it."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Stabat Mater",
+      "text": "O Mary, who stood at the foot of the Cross and did not flinch, teach me your steadfastness when my own crosses seem too heavy to bear. You who watched your Son suffer every indignity, every wound, every hour of agony — and still loved, still trusted, still surrendered — become for me the model of how to carry whatever God permits. I thank you for standing, for the standing was a gift to all of us: it showed us that suffering united to love is not meaningless but redemptive, not the end but the doorway. Take me by the hand and stand with me at whatever Cross God asks me to embrace, that united to yours, my small sufferings might be gathered into the great sacrifice of your Son. Amen."
+    }
+  ]
+}
