@@ -1,3 +1,5 @@
+import { register } from './registry.js';
+
 export const name = 'mode:joseph';
 export const label = 'St. Joseph';
 export const totalDays = 33;
@@ -7,6 +9,7 @@ export function prayerPath(day) {
 }
 
 export async function init(state, events) {
+  register({ name, label, totalDays, prayerPath });
   events.emit('mode:registered', { name });
   console.log(`[${name}] registered`);
 }
