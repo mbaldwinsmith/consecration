@@ -1,0 +1,27 @@
+{
+  "day": 5,
+  "title": "Sin and God's Mercy",
+  "theme": "Returning to the Father",
+  "catchupSummary": "Honest acknowledgment of sin is not meant to crush us — it is meant to free us. God's mercy is greater than any failure. The path of consecration passes through the valley of honest self-knowledge and emerges into the wide plain of divine forgiveness.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Lord Jesus, you came not for the righteous but for sinners. I bring you my failures today, trusting in your mercy rather than my own worthiness. Heal what is broken in me, and help me to begin again. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Romans 8:1",
+      "text": "There is therefore now no condemnation for those who are in Christ Jesus.",
+      "note": "God's mercy is not a one-time offer — it is always available, always sufficient, always new."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "God does not keep a list of your failures to use against you — he keeps your name written on the palms of his hands. Whatever weighs on you today, you can lay it down. His mercy is fresh every morning."
+    }
+  ]
+}

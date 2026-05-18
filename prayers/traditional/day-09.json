@@ -1,0 +1,33 @@
+{
+  "day": 9,
+  "title": "Contrition and Repentance",
+  "theme": "True sorrow for sin and the turning of the heart to God",
+  "catchupSummary": "Having confronted the gravity of sin, today we dwell in the grace of contrition — the turning of the heart away from sin and back to God. De Montfort teaches that genuine repentance is not mere regret but a transformation: a metanoia, a change of mind and heart that reorients the whole person toward God. This is not our work alone but a grace we must beg from the Holy Spirit.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Prayer for the Grace of Compunction",
+      "text": "Come, Holy Spirit, and pierce my heart with holy compunction. Do not let me remain comfortable with my sins, nor let me be so accustomed to my faults that I have ceased to grieve over them. Give me the tears of repentance that the saints knew — not a servile fear that merely dreads punishment, but a filial sorrow that is born of love and longing to please You. You are the Spirit of holiness; I am a soul that has many times chosen less than holiness. Come and change what I cannot change myself. Come as You came upon the disciples of Jesus and transform what fear had made timid into what love makes bold. Through the Immaculate Heart of Mary, whose sorrow at the Cross was the purest act of reparation ever offered by a human creature, grant me a heart truly converted. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 15:17-20",
+      "text": "But when he came to himself he said, 'How many of my father's hired servants have bread enough and to spare, but I perish here with hunger! I will arise and go to my father, and I will say to him, "Father, I have sinned against heaven and before you; I am no more worthy to be called your son; treat me as one of your hired servants."' And he arose and came to his father. But while he was yet at a distance, his father saw him and had compassion, and ran and embraced him and kissed him.",
+      "note": "The Prodigal Son's 'coming to himself' is the moment of true repentance: the return to reality and the movement toward the Father."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "The Turn of the Heart",
+      "text": "The Greek word for repentance is metanoia — a change of mind, a turning around. St. Louis de Montfort understood repentance not as a single act but as a posture of the soul that must be renewed daily. The Prodigal Son's moment of grace came when he 'came to himself' — when he stopped running from reality and faced the truth of his condition. This is the beginning of every genuine conversion: the willingness to see things as they are. But the parable shows us something even more beautiful: the father was watching and ran to meet the son while he was still a long way off. Our repentance does not produce God's mercy; it simply opens us to receive what was already waiting. De Montfort's great insight is that Mary is the one who, more than any other creature, holds open the door of God's mercy for repentant sinners. She whose title is Refuge of Sinners is not merely a comforting image but a theological reality: her intercession is powerful precisely because she stands closest to the Heart of Christ. To turn toward God through Mary is to take the shortest, most direct path home. Like the prodigal, we need only arise and begin the journey. The rest is grace."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Prayer of Return",
+      "text": "Father, I have sinned against heaven and before You, and I am not worthy to be called Your son or daughter. Yet Your mercy is from age to age upon those who fear You, and so I dare to arise and return to You. Receive me not as a servant but as a child — wounded, poor, and ashamed, yet loved with an everlasting love. I renounce my sins not merely in word but in desire, asking for the grace to hate what separates me from You and to love what draws me closer. Mary, Refuge of Sinners, place my repentance in the hands of your Son, and do not let me stop halfway on the road home. Amen."
+    }
+  ]
+}

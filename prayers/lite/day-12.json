@@ -1,0 +1,27 @@
+{
+  "day": 12,
+  "title": "Mary at the Cross",
+  "theme": "Her gift to us",
+  "catchupSummary": "Mary stood at the foot of the Cross — she did not run. In that moment of deepest suffering, she remained, united with her Son's sacrifice. Her presence there was not passive; it was an act of radical love and fidelity that encompasses all of us.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Mary, you stood when standing was the hardest thing. Stand with me in my own difficulties today, and help me to remain faithful even when I want to flee. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "John 19:25",
+      "text": "But standing by the cross of Jesus were his mother and his mother's sister, Mary the wife of Clopas, and Mary Magdalene.",
+      "note": "One word tells us everything about Mary's love: she was standing — present, faithful, unfailing."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "When suffering comes, we often look for a way around it. Mary shows us another way: to stand beside it, united with Christ. Whatever cross you carry today, you do not carry it alone — she stands with you."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "day": 8,
+  "title": "The Gravity of Sin",
+  "theme": "Understanding sin as an offense against infinite Love",
+  "catchupSummary": "Having examined the three enemies of the soul — world, flesh, and devil — we now look directly at the fruit they produce: sin. De Montfort calls us not to wallow in guilt but to see sin with theological clarity: as a rejection of infinite Love, a wound to the soul, and an offense whose gravity can only be measured against the goodness of God who is offended. This sorrow leads us toward repentance, not despair.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O my God, I stand before You today with the weight of my sins upon me, and I ask for the grace to feel that weight rightly — not with the corrosive weight of despair, but with the purifying weight of true contrition. You are infinite goodness, and every sin is a turning away from that goodness toward something far less. Every sin I have committed has been committed against a God who loves me with an everlasting love. Let that truth penetrate my heart today. Let me grieve not merely because sin damages me, but because it offends You who deserve nothing but love and praise. In Your mercy, which is greater than all sin, receive my sorrow and change my heart. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Psalm 51:1-4",
+      "text": "Have mercy on me, O God, according to thy steadfast love; according to thy abundant mercy blot out my transgressions. Wash me thoroughly from my iniquity, and cleanse me from my sin! For I know my transgressions, and my sin is ever before me. Against thee, thee only, have I sinned, and done that which is evil in thy sight.",
+      "note": "David's Miserere: the model of contrition that unites personal accountability with trust in God's mercy."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "The Measure of Sin",
+      "text": "St. Louis de Montfort teaches that to understand sin, we must first understand God. An insult is grave in proportion to the dignity of the one insulted; a sin is grave in proportion to the goodness of God who is offended. Since God is infinite goodness, infinite beauty, infinite love — every sin, however small it may seem to us, is an offense against an infinite dignity. This is not meant to crush us but to illumine us. When we grasp this, we understand why the Incarnation was necessary: only someone of infinite dignity could make adequate reparation to an infinite God. No amount of our own penance could balance the scales. Only the sacrifice of the Son of God, offered on Calvary, could restore the order sin destroyed. De Montfort's meditation on sin always leads immediately to the Cross, and from the Cross to Mary standing beneath it. She who was present at the great reparation becomes the one through whom we unite our imperfect sorrow to Christ's perfect sacrifice. To make your act of contrition through Mary is not to diminish it but to ennoble it — to offer it as part of the great act of love that redeemed the world. Bring your sins to her; she will lay them at the feet of her Son."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Act of Contrition",
+      "text": "O my God, I am heartily sorry for having offended You, and I detest all my sins not only because I dread the loss of Heaven and the pains of Hell, but most of all because they offend You, my God, who are all-good and deserving of all my love. I firmly resolve, with the help of Your grace, to confess my sins, to do penance, and to amend my life. Mary, Mother of Sorrows, you stood at the Cross and felt in your maternal heart the full weight of humanity's sin. Offer to your Son my imperfect contrition, and obtain for me the grace of a deeper sorrow that will move me to sin no more. Amen."
+    }
+  ]
+}

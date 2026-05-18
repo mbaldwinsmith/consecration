@@ -1,0 +1,27 @@
+{
+  "day": 2,
+  "title": "Knowing Ourselves",
+  "theme": "Humility before God",
+  "catchupSummary": "Before we can grow closer to God, we must see ourselves honestly — not with shame, but with the gentle clarity of a loving Father's gaze. Humility is simply truth: knowing we are loved sinners in need of grace. Mary, full of grace, was also the most humble of souls.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Lord, give me the grace to see myself as you see me — loved, finite, and in need of your mercy. Strip away pride and help me walk humbly before you this day. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Micah 6:8",
+      "text": "He has told you, O man, what is good; and what does the Lord require of you but to do justice, and to love kindness, and to walk humbly with your God?",
+      "note": "Humility is not weakness — it is the posture of a soul that knows its true greatness comes from God."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "Humility opens the door to grace. When we stop pretending to have it all together, we make room for God to work. Today, name one area of your life where you need to rely more on God and less on yourself."
+    }
+  ]
+}

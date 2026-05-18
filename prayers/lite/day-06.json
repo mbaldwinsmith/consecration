@@ -1,0 +1,27 @@
+{
+  "day": 6,
+  "title": "Mary's Holiness",
+  "theme": "A model for us",
+  "catchupSummary": "Mary's holiness was not given to intimidate us but to inspire us. She was human, just as we are, yet she cooperated perfectly with grace. Her life shows us that ordinary faithfulness — day after day — is the path to sanctity.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Mary, you walked before us as a living example of what grace can do in a willing heart. Intercede for me today, that I might be open to the same grace that filled your life. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 1:28",
+      "text": "And he came to her and said, 'Hail, full of grace, the Lord is with you!'",
+      "note": "To be 'full of grace' is to be utterly available to God — Mary's life was the fruit of that availability."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "Holiness is not perfection — it is persistent return. Mary's greatest gift to us is not that she was different from us, but that she shows what God's grace can do when welcomed. You are invited into the same journey."
+    }
+  ]
+}

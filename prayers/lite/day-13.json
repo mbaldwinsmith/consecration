@@ -1,0 +1,27 @@
+{
+  "day": 13,
+  "title": "The Rosary as Daily Prayer",
+  "theme": "A simple path through the Gospels",
+  "catchupSummary": "The Rosary is not magic beads or mere repetition — it is a way of walking through the life of Jesus with Mary as our guide. Even a single decade prayed with attention is a gift. The Rosary meets us wherever we are.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Mary, take my scattered mind and lead it gently through the mysteries of your Son's life. Help me to find in the Rosary not a burden but a rest — a quiet place to be with Jesus. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 2:19",
+      "text": "But Mary treasured up all these things, pondering them in her heart.",
+      "note": "Every Rosary is an invitation to do what Mary did — to ponder the mystery of Christ in our own hearts."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "The Rosary is not about saying words perfectly — it is about being present with Jesus through the eyes of his mother. Today, even one Our Father and one Hail Mary, prayed slowly, is enough. Small faithfulness builds great love."
+    }
+  ]
+}

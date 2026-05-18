@@ -1,0 +1,27 @@
+{
+  "day": 17,
+  "title": "Gratitude",
+  "theme": "Counting God's blessings",
+  "catchupSummary": "Gratitude is one of the most powerful spiritual practices available to us. It does not deny difficulty — it insists on noticing the good that is also present. Mary's Magnificat is the greatest prayer of gratitude in Scripture, and it was sung in the middle of an uncertain situation.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Lord, open my eyes today to the gifts I so easily overlook. Thank you for life, for breath, for those who love me, and for the grace you pour out each morning. My soul magnifies you. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 1:46-47",
+      "text": "And Mary said, 'My soul magnifies the Lord, and my spirit rejoices in God my Savior.'",
+      "note": "The Magnificat begins not with a request but with praise — a soul overflowing with thankfulness."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "A grateful heart is a resilient heart. When we practice noticing the good, we build a reserve of joy that sustains us through harder times. Today, name three things — however small — for which you are genuinely thankful."
+    }
+  ]
+}
