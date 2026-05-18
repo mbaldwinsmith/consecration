@@ -1,0 +1,12 @@
+export const name = 'mode:traditional';
+export const label = 'Traditional (St. Louis de Montfort)';
+export const totalDays = 33;
+
+export function prayerPath(day) {
+  return `prayers/traditional/day-${String(day).padStart(2, '0')}.json`;
+}
+
+export async function init(state, events) {
+  events.emit('mode:registered', { name });
+  console.log(`[${name}] registered`);
+}

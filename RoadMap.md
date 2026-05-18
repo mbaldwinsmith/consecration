@@ -32,54 +32,54 @@ Build the four foundational modules that every plugin depends on. Each must be a
 
 ### 1.1 `js/core/events.js` — Pub/Sub Event Bus
 
-- [ ] Export `on(event, handler)` — registers a handler; same handler registered twice is only called once
-- [ ] Export `off(event, handler)` — removes a specific handler
-- [ ] Export `emit(event, payload)` — calls all handlers registered for `event` with `payload`
-- [ ] Guard `emit` so a missing event name throws a descriptive error rather than silently failing
-- [ ] Verify: import events, call `on('test', fn)`, `emit('test', 42)`, confirm `fn` receives `42`, then `off` and re-emit confirms silence
+- [x] Export `on(event, handler)` — registers a handler; same handler registered twice is only called once
+- [x] Export `off(event, handler)` — removes a specific handler
+- [x] Export `emit(event, payload)` — calls all handlers registered for `event` with `payload`
+- [x] Guard `emit` so a missing event name throws a descriptive error rather than silently failing
+- [x] Verify: import events, call `on('test', fn)`, `emit('test', 42)`, confirm `fn` receives `42`, then `off` and re-emit confirms silence
 
 ### 1.2 `js/core/state.js` — localStorage State Manager
 
-- [ ] Namespace all keys under `consecration.*` — hard-code the prefix, never let callers pass raw keys
-- [ ] Export `get(key)` — reads from localStorage, JSON-parses, returns `null` if missing or unparseable
-- [ ] Export `set(key, value)` — JSON-serialises value, writes to localStorage, notifies subscribers
-- [ ] Export `subscribe(key, callback)` — stores handler; fires immediately with current value on registration, then on every subsequent `set`
-- [ ] Export `unsubscribe(key, callback)` — removes a subscription
-- [ ] Export `reset()` — removes every key whose name starts with `consecration.` (leaves other localStorage keys untouched)
-- [ ] Define and export a `KEYS` constant object mapping logical names to their full `consecration.*` strings: `MODE`, `START_DATE`, `COMPLETED_DAYS`, `STREAK`, `THEME`, `REMINDERS`, `REMINDER_TIME`
-- [ ] Verify: set a value, get it back, subscribe and observe the callback fires on the next set, reset and confirm key is gone
+- [x] Namespace all keys under `consecration.*` — hard-code the prefix, never let callers pass raw keys
+- [x] Export `get(key)` — reads from localStorage, JSON-parses, returns `null` if missing or unparseable
+- [x] Export `set(key, value)` — JSON-serialises value, writes to localStorage, notifies subscribers
+- [x] Export `subscribe(key, callback)` — stores handler; fires immediately with current value on registration, then on every subsequent `set`
+- [x] Export `unsubscribe(key, callback)` — removes a subscription
+- [x] Export `reset()` — removes every key whose name starts with `consecration.` (leaves other localStorage keys untouched)
+- [x] Define and export a `KEYS` constant object mapping logical names to their full `consecration.*` strings: `MODE`, `START_DATE`, `COMPLETED_DAYS`, `STREAK`, `THEME`, `REMINDERS`, `REMINDER_TIME`
+- [x] Verify: set a value, get it back, subscribe and observe the callback fires on the next set, reset and confirm key is gone
 
 ### 1.3 `js/core/plugin.js` — Plugin Registry & Lifecycle
 
-- [ ] Export `register(pluginModule)` — accepts an object with at minimum `{ name, init }` and adds it to an internal ordered list
-- [ ] Export `init(state, events)` — iterates the registered list in order, calls `await plugin.init(state, events)` on each, collects and surfaces any initialisation errors without aborting the rest
-- [ ] Export `destroy()` — iterates registered plugins in reverse, calls `await plugin.destroy()` if the method exists
-- [ ] Export `get(name)` — returns a registered plugin object by name, or `undefined`
-- [ ] Guard against double-registering the same plugin name (warn in console, skip duplicate)
-- [ ] Verify: register two stub plugins, call `init`, confirm both inits fire in order
+- [x] Export `register(pluginModule)` — accepts an object with at minimum `{ name, init }` and adds it to an internal ordered list
+- [x] Export `init(state, events)` — iterates the registered list in order, calls `await plugin.init(state, events)` on each, collects and surfaces any initialisation errors without aborting the rest
+- [x] Export `destroy()` — iterates registered plugins in reverse, calls `await plugin.destroy()` if the method exists
+- [x] Export `get(name)` — returns a registered plugin object by name, or `undefined`
+- [x] Guard against double-registering the same plugin name (warn in console, skip duplicate)
+- [x] Verify: register two stub plugins, call `init`, confirm both inits fire in order
 
 ### 1.4 `js/core/router.js` — Hash-Based Client-Side Router
 
-- [ ] Export `on(pattern, handler)` — registers a route handler; `pattern` is a string like `'/day/:n'` or `'/calendar'`
-- [ ] Export `navigate(hash)` — sets `window.location.hash` and fires matching route handler(s)
-- [ ] Parse named params from pattern (`:n` → `params.n`) and pass them to the handler
-- [ ] Listen to `window`'s `hashchange` event and resolve the new hash against registered patterns on every change
-- [ ] Resolve the initial hash on first call to `router.init()` so deep links work on page load
-- [ ] Export `init()` — attaches the hashchange listener and resolves the current hash
-- [ ] Routes to implement: `#/` (or empty hash) → today's reading; `#/day/:n` → specific day; `#/calendar` → calendar view; `#/settings` → settings; `#/catchup` → catch-up view
-- [ ] Verify: register a `/day/:n` route, navigate to `#/day/7`, confirm handler receives `{ n: '7' }`
+- [x] Export `on(pattern, handler)` — registers a route handler; `pattern` is a string like `'/day/:n'` or `'/calendar'`
+- [x] Export `navigate(hash)` — sets `window.location.hash` and fires matching route handler(s)
+- [x] Parse named params from pattern (`:n` → `params.n`) and pass them to the handler
+- [x] Listen to `window`'s `hashchange` event and resolve the new hash against registered patterns on every change
+- [x] Resolve the initial hash on first call to `router.init()` so deep links work on page load
+- [x] Export `init()` — attaches the hashchange listener and resolves the current hash
+- [x] Routes to implement: `#/` (or empty hash) → today's reading; `#/day/:n` → specific day; `#/calendar` → calendar view; `#/settings` → settings; `#/catchup` → catch-up view
+- [x] Verify: register a `/day/:n` route, navigate to `#/day/7`, confirm handler receives `{ n: '7' }`
 
 ### 1.5 `js/app.js` — Entry Point
 
-- [ ] Import `state`, `events` from core modules
-- [ ] Import `plugin` registry
-- [ ] Import `router`
-- [ ] Import all plugin modules (reader, theme, audio, streaks, catchup, reminders, install, liturgical, reftagger)
-- [ ] Import all mode modules (traditional, contemporary, lite, joseph)
-- [ ] Register all plugins and modes with `plugin.register()`
-- [ ] Call `plugin.init(state, events)` to boot the system
-- [ ] Call `router.init()` after plugins are initialised
-- [ ] Verify: load `index.html` in a browser, open DevTools console, confirm no import errors and all plugins log their init
+- [x] Import `state`, `events` from core modules
+- [x] Import `plugin` registry
+- [x] Import `router`
+- [x] Import all plugin modules (reader, theme, audio, streaks, catchup, reminders, install, liturgical, reftagger)
+- [x] Import all mode modules (traditional, contemporary, lite, joseph)
+- [x] Register all plugins and modes with `plugin.register()`
+- [x] Call `plugin.init(state, events)` to boot the system
+- [x] Call `router.init()` after plugins are initialised
+- [x] Verify: load `index.html` in a browser, open DevTools console, confirm no import errors and all plugins log their init
 
 ---
 
