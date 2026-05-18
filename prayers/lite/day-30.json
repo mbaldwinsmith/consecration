@@ -1,0 +1,27 @@
+{
+  "day": 30,
+  "title": "The Beauty of Marian Devotion",
+  "theme": "A gift that keeps giving",
+  "catchupSummary": "Marian devotion has accompanied the Church through twenty centuries of history. Saints, mystics, missionaries, and ordinary believers have found in Mary a constant companion and intercessor. This devotion is not a relic of the past — it is a living tradition that renews itself in every generation.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Thank you, Lord, for the gift of Mary in my life. What began as a new practice has become a genuine relationship. Deepen it further, I pray, and let it bear fruit for your kingdom. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 11:28",
+      "text": "But he said, 'Blessed rather are those who hear the word of God and keep it!'",
+      "note": "Mary is the perfect example of this beatitude — she heard, she kept, she lived the Word."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "Look back over these thirty days and notice what has been planted in you. New habits of prayer, a softer heart, a greater awareness of God's presence — these are the fruits of walking this road. What gift of this journey are you most grateful for?"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "day": 20,
+  "title": "The Communion of Saints",
+  "theme": "We are not alone on this journey",
+  "catchupSummary": "The Church is not only those alive on earth today — it stretches across time and into eternity. The saints who have gone before us are alive in God, and they pray for us. We travel this road surrounded by an unseen cloud of witnesses who cheer us on.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Lord, thank you that we do not walk this road alone. May I sense today the great company of saints who have gone before me, especially Mary, who intercedes for all of us without ceasing. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Hebrews 12:1",
+      "text": "Therefore, since we are surrounded by so great a cloud of witnesses, let us also lay aside every weight, and sin which clings so closely, and let us run with endurance the race that is set before us.",
+      "note": "We are the living members of a Body that spans heaven and earth."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "You have spiritual allies you cannot see. Mary, the angels, and all the saints in heaven are cheering for your perseverance. Today, ask for the intercession of a saint you admire — and run your race knowing you are not running it alone."
+    }
+  ]
+}

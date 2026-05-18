@@ -1,0 +1,33 @@
+{
+  "day": 16,
+  "title": "Mary's Purity and Charity",
+  "theme": "Virginal purity and the burning love that defines Mary's heart",
+  "catchupSummary": "Two virtues today: purity and charity, which de Montfort treats as deeply related. Mary's purity was not merely bodily but the total orientation of her whole person toward God — and this total orientation produced a love of God and neighbor that burned without reserve. Her heart is the Heart of Charity, and it is from this heart that she pours her graces upon her children.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O most pure and loving Virgin Mary, your heart was never divided — it loved God wholly, and in God it loved every human person with a love that surpassed even natural maternal love. I come before you today with a heart that is divided many times over: divided between God and the world, between love of neighbor and love of self, between the good I intend and the lesser thing I pursue. Ask your Son to pour upon me the fire of the Holy Spirit, who formed you and who will, if I let Him, form me. Let that fire purify what is divided and inflame what is cold, until my heart too burns with something of your charity. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Song of Solomon 4:7",
+      "text": "You are all fair, my love; there is no flaw in you.",
+      "note": "The Church has long read this as a description of Mary's immaculate beauty — the total integrity of a soul without sin."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Heart Undivided",
+      "text": "St. Louis de Montfort meditates on Mary's purity not merely as an absence — the absence of sin — but as a positive fullness: a total orientation of every faculty, every thought, every desire toward God. Virginal purity is often understood only in bodily terms, but de Montfort sees it as a spiritual condition of the whole person: a heart that has never said 'no' to God and 'yes' to any contrary inclination. This total purity is the condition that made Mary the perfect tabernacle of the Incarnate God. But purity and charity are not two separate virtues in Mary — they are the same virtue seen from different angles. Purity is the undivided heart that loves only God as God; charity is that same undivided love as it flows outward to every human person made in God's image. Mary's charity was shown in her haste to Elizabeth, her intercession at Cana, her steadfast presence at Calvary, and her maternal care for the infant Church at Pentecost. She has never ceased in this charity. Every grace that reaches us passes through her loving hands. De Montfort's great metaphor is the aqueduct: Mary is the channel through which the water of grace flows from the spring of Christ's merits to the dry earth of our souls. She does not create the water — Christ does — but the aqueduct ensures that it reaches us without loss."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Prayer to the Immaculate Heart",
+      "text": "O Immaculate Heart of Mary, burning with love for God and for souls, receive my heart today as an offering. It is not pure as yours is pure; it is not whole as yours is whole. But I desire purity, and that desire is itself a grace from you. Purify what I cannot purify myself. Gather into the unity of love what sin has scattered. Let your charity be contagious — let me catch from you something of your burning care for God's glory and your tender concern for every soul. I consecrate my heart to your Immaculate Heart today, asking that it be held in you until the day it is pure enough to be offered worthily to the Sacred Heart of your Son. Amen."
+    }
+  ]
+}

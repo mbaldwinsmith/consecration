@@ -1,0 +1,33 @@
+{
+  "day": 20,
+  "title": "The Incarnation: God Becomes Man",
+  "theme": "The mystery of the Word made flesh in Mary's womb",
+  "catchupSummary": "We now begin seven days contemplating Jesus Christ Himself — the ultimate object of our consecration. Total Consecration to Mary is never an end in itself but always a means to Christ. Today we enter the foundational mystery: the Eternal Word, through whom all things were made, becomes a tiny embryo in the womb of the Virgin of Nazareth. This is the greatest event in the history of the universe.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O Eternal Word of the Father, coequal and coeternal with the Father and the Holy Spirit, who in the fullness of time stooped down from heaven's infinite heights and took to Yourself a human nature in the womb of the Virgin — I adore You in this incomprehensible mystery. You who sustain the universe in existence became dependent on a mother's heartbeat. You who are light from light lay hidden in the darkness of the womb. You who fill all things were contained in nine months by the walls of flesh. This mystery is too great for my mind, but my heart bows before it. Let me receive the grace today of dwelling in Bethlehem's awe, forever undone by the love that drove God to become so small. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "John 1:14",
+      "text": "And the Word became flesh and dwelt among us, full of grace and truth; we have beheld his glory, glory as of the only Son from the Father.",
+      "note": "John's proclamation of the Incarnation in four Greek words — 'the Word became flesh' — is the theological center of the whole Gospel and of de Montfort's spirituality."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "The Descent of Eternal Wisdom",
+      "text": "St. Louis de Montfort wrote a treatise called The Love of Eternal Wisdom, in which he meditates at length on why the Second Person of the Trinity chose to become human. His answer is deceptively simple: love. Divine Wisdom, seeing the misery and lostness of the humanity He had made and loved, could not remain at a distance. Love always moves toward the beloved. The Incarnation is God's movement toward us — not the tentative movement of a cautious suitor but the total, irrevocable, permanent self-giving of One who knew exactly what He was doing. De Montfort is particularly struck by the role Mary plays in this mystery. God did not descend from Heaven directly; He came through a woman. He spent nine months forming His human body and soul in her body and soul. He was nursed by her, taught to walk by her, listened to her voice before any other human voice. This was not an accident of history but a theological choice: God chose to enter the world through dependence, through relationship, through the mediation of a mother. De Montfort draws a direct line from this original choice to his doctrine of Total Consecration: if Christ chose to come to us through Mary, we most fittingly go to Christ through Mary. The Incarnation is not just a past event — it is the pattern of the whole spiritual life."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Act of Adoration",
+      "text": "O Word Incarnate, I adore You in this mystery beyond all mysteries: God made man, eternity entered time, the Infinite contained in the finite. I worship You in the manger, in the arms of Your Mother, in the ordinariness of a stable in a tiny town in occupied Judea. I worship You because You chose this: not the throne of Caesar but a feeding trough, not the robes of a king but the swaddling bands of poverty. In this choice You revealed the nature of God's love — a love that empties itself, a love that does not grasp but gives, a love that makes itself small to make room for us. Let me learn from Your Incarnation how to love. And through Mary, who first pondered these things in her heart, let me never cease to be amazed by them. Amen."
+    }
+  ]
+}

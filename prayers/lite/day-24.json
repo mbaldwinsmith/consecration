@@ -1,0 +1,27 @@
+{
+  "day": 24,
+  "title": "Offering Everything",
+  "theme": "Through Mary's hands to God",
+  "catchupSummary": "To consecrate ourselves through Mary means to place everything — our joys, worries, gifts, and failures — into her hands, so that she may offer them to God perfectly. We give what we have; she purifies and presents it. The offering becomes more beautiful for passing through her.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Mary, I place in your hands everything I am and everything I have. Take what is broken and offer it to God; take what is good and let it shine for his glory. I trust your motherly care with all of it. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Romans 12:1",
+      "text": "I appeal to you therefore, brothers, by the mercies of God, to present your bodies as a living sacrifice, holy and acceptable to God, which is your spiritual worship.",
+      "note": "Consecration is this total offering made concrete — the whole self given as a living gift."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "The act of consecration is not a loss — it is a liberation. When we stop clinging to ourselves and place everything in God's hands through Mary, we become more free, not less. What would it feel like to truly give God your whole day today, holding nothing back?"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "day": 18,
+  "title": "Forgiveness",
+  "theme": "Letting go",
+  "catchupSummary": "Unforgiveness is a weight we carry that injures us far more than the person who wronged us. God does not ask us to pretend the hurt was not real — he asks us to release the debt and let him handle what we cannot. This is a daily practice, not a one-time event.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Lord, you forgave us when forgiveness cost you everything. Give me the grace to let go of what I am holding against others today, and free me from the bitterness that keeps me from you. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Matthew 6:14",
+      "text": "For if you forgive others their trespasses, your heavenly Father will also forgive you.",
+      "note": "Forgiveness is the doorway through which we receive and extend the same mercy God shows to us."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "Forgiveness is not the same as saying what happened was acceptable — it is choosing not to let that wound define your future. Ask Mary to help you bring one unresolved hurt to God today, and ask for the grace to begin releasing it."
+    }
+  ]
+}

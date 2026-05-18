@@ -1,0 +1,33 @@
+{
+  "day": 25,
+  "title": "St. Joseph in the Liturgy — Feasts and Prayers",
+  "theme": "How the Church has sung of Joseph across the centuries of worship",
+  "catchupSummary": "One of the most telling measures of how the Church values a saint is the prayers and feasts she assigns to him in the liturgy. For St. Joseph, the liturgical tradition reveals a devotion that has grown steadily over the centuries: from his earliest commemoration in the East, through his Western feast established in the fifteenth century, to his two feast days in the modern calendar, to the recent addition of his name to all four Eucharistic Prayers. Today we contemplate what the Church's prayer life teaches us about Joseph.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O St. Joseph, praised by the Church in every age and in every rite — I unite my voice today with the great chorus of saints, popes, martyrs, and ordinary faithful who have invoked thy name across the centuries. The Church's liturgy is a school of love, and in that school thy name is spoken with special reverence. Teach me to pray with the Church, to honor what the Church honors, and to love thee as the saints have loved thee — simply, confidently, and with the expectation of a child who knows that a faithful father always answers. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Psalm 105:17-21",
+      "text": "He had sent a man ahead of them, Joseph, who was sold as a slave. His feet were hurt with fetters; his neck was put in a collar of iron; until what he had said came to pass the word of the LORD tested him. The king sent and released him, the ruler of the peoples set him free; he made him lord of his house, and ruler of all his possessions.",
+      "note": "The Church's liturgy applies this psalm — about the patriarch Joseph — to St. Joseph in the Office of Readings for his feast day, drawing an explicit liturgical connection between the two Josephs across the testament."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "The Church's Song of Joseph",
+      "text": "The history of the Church's devotion to St. Joseph is a story of gradual but persistent growth. In the early centuries, Joseph was honored in the East; his feast appears in the Coptic and Byzantine calendars from early times. In the Western Church, public liturgical celebration developed later, reaching a watershed in 1479 when Pope Sixtus IV extended the Solemnity of St. Joseph to the universal Church. Pope Gregory XV made it a holy day of obligation in 1621. Pope Pius IX declared him Patron of the Universal Church in 1870. Pope Pius XII added the feast of St. Joseph the Worker on May 1st, 1955. And in 2021, Pope Francis added Joseph's name to all four Eucharistic Prayers of the Roman Rite — meaning that his name is now spoken at every Mass celebrated in the Roman liturgy.\n\nThis liturgical history is significant because it shows how the Spirit leads the Church into progressively deeper appropriation of the mystery of Joseph. Each addition to the liturgical calendar or text was a response to the Church's growing awareness of Joseph's importance — not a theological novelty but a recognition of what had always been true.\n\nThe prayers the Church puts on our lips are themselves a catechesis. The collect for the Solemnity of St. Joseph asks that we may 'have his patronage and example as our unfailing help in this life.' The collect for St. Joseph the Worker asks that we may 'imitate his example in laboring for others.' Every liturgical prayer for Joseph is also a prayer to become more like him.\n\nWhen we pray the Mass and hear Joseph's name in the Eucharistic Prayer, we are joining a tradition that stretches back centuries and forward into eternity — the Church's ongoing song of praise for the silent man who gave the world its greatest gift."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "St. Joseph, ever praised in the Church's liturgy — receive my personal praise today alongside the Church's. I thank God for giving thee to us as a father and patron, and I thank thee for the fidelity that made thee worthy of the honor the Church has bestowed. May my own small life of prayer become a part of the great hymn of praise that the saints and the Church raise to God for the gift of thy holy example. Amen."
+    }
+  ]
+}

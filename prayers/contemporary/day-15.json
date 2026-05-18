@@ -1,0 +1,33 @@
+{
+  "day": 15,
+  "title": "Mary's Virtues for Modern Life: Faith",
+  "theme": "Believing without seeing — Mary's example of deep faith",
+  "catchupSummary": "Mary's faith was not the easy faith of someone who had all the answers — it was the faith of someone who trusted God even when the plan made no sense. From the Annunciation to Calvary, she believed without always understanding. Today we look at Mary's faith as a model for our own, especially in moments of uncertainty and confusion.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "Lord, you call us to believe in things we cannot yet see, to trust a love that sometimes seems hidden, to keep going when the road disappears into fog. Mary did this, consistently, through everything. She did not have a complete picture — she had a promise, and a God who had always kept his promises. Strengthen our faith today. Where we are doubting, speak. Where we are afraid, reassure. Where we are losing our grip, hold on to us. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 1:45",
+      "text": "And blessed is she who believed that there would be a fulfillment of what was spoken to her from the Lord.",
+      "note": "Elizabeth's beatitude over Mary focuses not on her biological role, but on her faith — her belief that God would do what he said."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Reflection: Faith That Doesn't Require a Complete Map",
+      "text": "Pope John Paul II, in Redemptoris Mater, called Mary's faith 'the faith of the Fiat' — the faith of the yes. He observed that Mary's path was not free of obscurity. She did not receive a complete explanation at the Annunciation. She was told the essentials: she would conceive and bear the Son of God. What that would mean — the flight to Egypt, the years in Nazareth, the public ministry, the cross — she could not have imagined.\n\nJohn Paul II wrote that Mary's faith 'means contact with the mystery of God,' and that this contact always involves a kind of darkness, what he calls 'a kind of night of faith.' The deepest faith is not certainty about every detail — it is trust in a Person. It is the conviction, held in the darkness, that God knows what he is doing even when we do not.\n\nThis was tested most severely at the cross. There, Mary faced the death of every hope she might have held about what her son's life meant. The disciples expected a political messiah and fled when he was crucified. What did Mary expect? We do not know. But we know she did not flee.\n\nFor us, faith in modern life often looks less like dramatic moments and more like persistent, daily trust. It looks like getting up when the alarm goes off and choosing to pray even when you feel nothing. It looks like continuing to love a difficult person because you believe they bear the image of God. It looks like trusting that your life has meaning even in seasons when nothing seems to be happening.\n\nMary navigated decades of ordinary life in Nazareth with no road map, no explanations, no special revelations — just the original promise and the God who made it. Her faith was exercised in the quiet, long middle of things. So, most of the time, is ours."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "Mary, woman of faith, you trusted God through the ordinary and the extraordinary, through joy and through grief, through clarity and through darkness. Pray for me when my faith falters. Remind me that faith is not the absence of questions — it is the presence of trust. Help me to say yes to God even in the moments when I can't see where the yes is leading me. Amen."
+    }
+  ]
+}

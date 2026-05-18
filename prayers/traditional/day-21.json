@@ -1,0 +1,33 @@
+{
+  "day": 21,
+  "title": "The Hidden Life of Jesus",
+  "theme": "Thirty years of silence, work, and hiddenness in Nazareth",
+  "catchupSummary": "Today we contemplate what the Church and de Montfort call the 'hidden life' — the thirty years Jesus spent in Nazareth before His public ministry. Of the thirty-three years of His earthly life, only three were devoted to public proclamation. The remaining thirty were devoted to prayer, work, and family life in obscurity. This proportion is itself a teaching about where holiness is ordinarily found.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O Lord Jesus, who spent thirty of Your thirty-three years in the silence of Nazareth — working at a carpenter's bench, eating ordinary meals, sleeping on an ordinary pallet, living the ordinary rhythms of a Jewish family in a provincial town — I praise You for this mystery that the world overlooks. The hidden life is Your greatest catechesis on where holiness is found: not in extraordinary experiences but in ordinary fidelity, not in great public deeds but in the daily offering of small ones. I ask You today for the grace to embrace my own hidden life — my ordinary duties, my unremarkable moments, my unlauded service — as the field where You desire to be formed in me. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 2:51-52",
+      "text": "And he went down with them and came to Nazareth, and was obedient to them; and his mother kept all these things in her heart. And Jesus increased in wisdom and in stature, and in favor with God and man.",
+      "note": "After the Finding in the Temple, Jesus returned to Nazareth and was obedient: a summary of thirty years in two verses."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "The School of Nazareth",
+      "text": "St. Louis de Montfort invites his disciples to enroll in what he calls the school of Mary — the same school that Jesus himself attended for thirty years. Nazareth was a schoolhouse with no rival in history, for in it the Eternal Wisdom submitted to human instruction: He who taught the angels chose to be taught carpentry by Joseph, Torah by the synagogue, and the deeper wisdom of surrender by His Mother's example. For de Montfort, this is not a puzzling anomaly but a profound lesson. God could have sent His Son to appear fully formed, fully known, instantly famous. Instead He sent Him to be hidden, to grow, to be unknown, to wait. The thirty years of Nazareth teach us that the value of a life is not measured by its visibility. The soul that is faithful in the obscurity of its kitchen, its office, its classroom, its sickroom — and who offers that obscurity to God in union with Mary's hidden life — is engaged in something of incomparable worth. Mary kept all these things in her heart. The pondering, the watching, the interior prayer that she practiced in those thirty years was not wasted time; it was the furnace in which the greatest love the world has ever seen was refined. We who live hidden lives are invited into that same furnace."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Prayer for Fidelity in Hiddenness",
+      "text": "O Jesus, hidden for thirty years in Nazareth, sanctify my own hidden years. Sanctify my work, even when it goes unnoticed and unappreciated. Sanctify my family life, with all its repetitions and small tensions. Sanctify my prayer, even when it feels dry and routine. Let the holiness that filled the house of Nazareth — the holiness of love that asks for no audience — fill also the house of my soul. Mary, who kept all these things and pondered them in your heart, teach me this pondering. Let me not race past ordinary moments in search of extraordinary ones, but recognize that You, Lord, are present in the ordinary, and that it is there, most often, that You do Your deepest work. Amen."
+    }
+  ]
+}

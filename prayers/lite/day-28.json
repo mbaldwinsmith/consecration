@@ -1,0 +1,27 @@
+{
+  "day": 28,
+  "title": "Mary and Our Families",
+  "theme": "Consecrating those we love",
+  "catchupSummary": "Our consecration is never entirely private — it reaches outward to touch the people we love most. When we place ourselves under Mary's care, we naturally bring our families with us in our hearts. She is a mother who loves our loved ones even more than we do.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Mary, I entrust to you those I love most — my family, my friends, and all who are dear to me. Hold them in your motherly care and bring them to Jesus, especially those who are struggling or far from God. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Joshua 24:15",
+      "text": "But as for me and my house, we will serve the Lord.",
+      "note": "The consecrated heart naturally extends its offering to include those in its care."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "You cannot force another person's faith — but you can pray for them and love them well. Mary intercedes for the people in your life with a mother's persistence. Today, name before her the people you most want to see come home to God. She already loves them."
+    }
+  ]
+}

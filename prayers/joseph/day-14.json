@@ -1,0 +1,33 @@
+{
+  "day": 14,
+  "title": "The Holy Family — A School of Virtue",
+  "theme": "Nazareth as the classroom where God learned to be human",
+  "catchupSummary": "We conclude our second week by contemplating the Holy Family in its fullness — not as an unreachable ideal but as a real household in a real village, where Joseph worked, Mary prayed, and Jesus grew. Nazareth was the school where the Son of God learned the human arts of carpentry, language, and community. And Joseph was his teacher. Today we ask for the grace to make our own homes into schools of virtue as Joseph made his.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O St. Joseph, head of the Holy Family and patron of all who keep and guard a home — I ask for thy blessing upon my household today. The home is where virtue is first learned and first tested; it is where we practice, imperfectly and persistently, the love that Christ commands. Help me to create in my own dwelling something of what thou didst create in Nazareth: a place of order, warmth, prayer, and genuine love where souls can grow toward God. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 2:51-52",
+      "text": "And he went down with them and came to Nazareth, and was obedient to them; and his mother kept all these things in her heart. And Jesus increased in wisdom and in stature, and in favor with God and man.",
+      "note": "The phrase 'was obedient to them' is extraordinary: the Eternal Son, who is obedient to no one but the Father, chose to be obedient to Joseph and Mary. This is the measure of Joseph's authority in the Holy Family — an authority that God Himself respected."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "The Hidden School",
+      "text": "Pope Paul VI, visiting Nazareth in 1964, reflected: 'Nazareth is a kind of school where we may begin to understand the life of Jesus — the school of the Gospel.' In that school, Joseph was the teacher. Not of theology or Scripture — though he would have ensured Jesus knew both — but of the practical and moral arts that make a man capable of his vocation.\n\nJoseph taught Jesus to work with his hands. The Gospels tell us that Jesus was known in Galilee as 'the carpenter, the son of Mary' (Mk 6:3), and also as 'the carpenter's son' (Mt 13:55). He learned his trade in Joseph's workshop. He learned the grain of wood and the weight of a beam, the patience of shaping, the satisfaction of a task completed. When Jesus later spoke of a builder who counts the cost before laying a foundation (Lk 14:28), he spoke from experience — experience gained at Joseph's side.\n\nBut Joseph taught more than carpentry. He taught Joseph how to be a man in the fullest sense: a man of prayer, of responsibility, of tenderness without softness. He taught him the psalms, the feasts, the prayers of Israel. He took him three times a year to Jerusalem for the great feasts. He modeled, in every ordinary day, what it looks like to love God with all one's heart and one's neighbor as oneself.\n\nThe mystic Maria of Agreda, whose visions of the Holy Family were scrutinized and approved, wrote that Joseph never spoke a harsh word in the family home, never allowed impatience to govern his speech, and maintained an interior peace that made the household a sanctuary. Whether or not this account is historically precise, it reflects the Church's intuition about what Joseph's home must have been like — because the Fruit of that home was Jesus Christ.\n\nWe cannot replicate the Holy Family literally. But we can imitate its spirit: a home ordered to God, governed by love, and marked by the quiet heroism of ordinary fidelity."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "Holy Family of Nazareth, be the model of every Christian home. St. Joseph, teach all fathers to lead with gentle strength. Blessed Mary, teach all mothers to nurture with faithful love. Jesus, Son of God and Son of Joseph, dwell in our homes as thou dwelt in theirs — and let our families become, in however small a measure, holy families too. Amen."
+    }
+  ]
+}

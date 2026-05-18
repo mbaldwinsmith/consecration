@@ -1,0 +1,66 @@
+{
+  "day": 33,
+  "title": "The Act of Consecration",
+  "theme": "The great yes — giving ourselves completely to God through Mary",
+  "catchupSummary": "The journey is complete. Today we make our Act of Consecration — a deliberate, free, and loving gift of ourselves to God through Mary's hands. This is not the end of the journey but its new beginning. Everything we have prayed and pondered over 33 days has prepared our hearts to say yes more fully, more freely, more joyfully. Mary receives what we offer and carries it to her Son.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "Lord Jesus, today I come to you through your mother. For 33 days I have been preparing my heart for this moment — learning who she is, understanding her role in salvation, reflecting on her virtues, and slowly opening my hands to give more of myself to you. I come now not because I am fully ready, but because you have been preparing me. I come not because I have earned this moment, but because you have invited me to it. Receive what I offer. Complete what is incomplete in me. Let this act of consecration be the beginning of a new chapter in my life with you. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "John 19:27",
+      "text": "Then he said to the disciple, 'Behold, your mother!' And from that hour the disciple took her to his own home.",
+      "note": "From the cross, Jesus gave us this mother. Today we receive that gift — personally, deliberately, with open hands."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Final Reflection and Journaling: The Meaning of This Day",
+      "text": "You have arrived at the last day of 33 days of preparation, and now the question is simple: do you want to give yourself to God through Mary? Not perfectly — you will never be perfectly ready. Not without reservation — some reservations are the honest residue of a life that has known disappointment. But genuinely, freely, lovingly.\n\nThis consecration will not change everything overnight. Mary is not a magic formula. What you are doing today is entering more consciously into a relationship that has already existed since your baptism. You are saying: I know you are my mother. I am choosing to act like it. I am asking you to carry me closer to your Son.\n\nAnd she will. Not because of your words, but because of her love.\n\nAfter you pray the Act of Consecration, take a moment to be still. Let what has happened in these 33 days sink in. Notice what is different — even slightly — about how you see yourself, how you see Mary, how you see God.\n\nThen take a few moments to write in your journal: What are you consecrating today — specifically, concretely? What do you hope the next 33 days will look like, living as someone who has been consecrated? What small daily practice will help you keep this consecration alive? What would you like to say to Mary, in your own words, on this day?"
+    },
+    {
+      "id": "litany-consecration",
+      "type": "litany",
+      "title": "Act of Consecration to Mary",
+      "items": [
+        "Mary, my mother, I come to you today with open hands.",
+        "I give you everything I am — my past, my present, and my future.",
+        "I give you my gifts, and I give you my failures.",
+        "I give you the parts of my life I am proud of,",
+        "and the parts I would rather keep hidden.",
+        "Take all of it, Mary. It belongs to you.",
+        "I consecrate to you my mind — my thoughts, my doubts, my understanding.",
+        "I ask you to form in me the mind of Christ.",
+        "I consecrate to you my heart — my loves, my fears, my desires.",
+        "I ask you to purify my loves and calm my fears.",
+        "I consecrate to you my hands and my work.",
+        "I ask you to bless what I do and offer it to God.",
+        "I consecrate to you my relationships — my family, my friends, those I find difficult.",
+        "I ask you to love them through me when my own love runs low.",
+        "I consecrate to you my suffering.",
+        "When pain comes, help me to unite it with the suffering of your Son.",
+        "I consecrate to you my joys.",
+        "Help me to receive every good gift as a grace and give thanks.",
+        "Mary, woman of faith, teach me to trust when I cannot see.",
+        "Mary, woman of hope, anchor me when despair whispers.",
+        "Mary, woman of charity, move me toward the ones who need me.",
+        "Mary, woman of humility, free me from the exhaustion of self-promotion.",
+        "Mary, Mother of the Church, keep me faithful to the community that carries me.",
+        "Mary, Queen of all the saints, surround me with the cloud of witnesses.",
+        "Mary, new Eve, help me to say yes where I have said no.",
+        "Mary, new Ark, make me a dwelling place for God's presence.",
+        "Mary, I receive you as the gift Jesus gave me from the cross.",
+        "I receive you as my mother. I will live as your child.",
+        "Take what I have given you today and carry it to Jesus.",
+        "And let him do with all of it whatever love requires.",
+        "All yours, Mary. All yours for Jesus.",
+        "Amen."
+      ]
+    }
+  ]
+}

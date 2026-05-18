@@ -1,0 +1,33 @@
+{
+  "day": 32,
+  "title": "Vigil of Consecration: Watchful Preparation",
+  "theme": "On the eve of the great yes — staying awake with Mary",
+  "catchupSummary": "Tomorrow is the day. Tonight we keep a spiritual vigil — not with anxiety but with joyful anticipation. We recall the great vigils of Scripture: the Israelites on the night before the Exodus, the disciples in Gethsemane, the women at the empty tomb. We are invited to stay awake with Mary, as she stayed awake with the disciples in the Upper Room, waiting and praying.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "Lord, tomorrow I will make my act of consecration. Tonight I want to be awake — not to worry, but to watch. To be present to the significance of what is coming. In Scripture, your greatest gifts were always preceded by a night: a night of watching, a night of struggle, a night of waiting in the dark for a dawn that was certain but not yet visible. Let tonight be my night of watchful waiting. I am here. I am paying attention. I am ready. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Isaiah 40:31",
+      "text": "But they who wait for the LORD shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
+      "note": "The Hebrew word for 'wait' here can also mean 'to hope.' Waiting on God is an active, expectant posture — not passive resignation but engaged trust."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Reflection and Journaling: The Grace of Anticipation",
+      "text": "On the eve of great things, the instinct is to be restless. The mind runs through everything — Did I prepare enough? Am I ready? What will change? What if I don't feel anything tomorrow? What if I fail to live up to what I'm about to promise?\n\nThe tradition of the vigil is the antidote to that restlessness. A vigil is not passive waiting — it is active, prayerful anticipation. It is staying awake with a heart that expects something.\n\nThink of the great vigils of salvation history. The Israelites ate the Passover meal standing up, sandals on their feet, ready to move (Ex 12:11). They were on the eve of their liberation — and they spent that night in preparation and prayer. The disciples, before Pentecost, were gathered in the Upper Room for days, praying together, waiting for what Jesus had promised. And of course, the Great Easter Vigil — the mother of all vigils — is the Church's annual all-night watch before the Resurrection is proclaimed.\n\nMary has kept vigil many times. She kept vigil the night before the flight to Egypt. She kept vigil, surely, through the three days in the tomb. She kept vigil in the Upper Room for Pentecost. She knows how to wait without falling apart. She knows how to remain present to God in the in-between spaces.\n\nTonight, she keeps vigil with you.\n\nTake a few moments to write in your journal: Looking back over these 32 days, what has changed in you? What has surprised you? What are you most grateful for? What do you most want to take with you into the Act of Consecration tomorrow? Write a letter to Mary, telling her what you are bringing to her tomorrow."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "Mary, tonight I keep vigil with you. Tomorrow I will speak words I have been preparing to say for 32 days. I don't have them perfectly in my heart yet — but I have them better than I did when I started. You have been patient with my slow learning. You have been present through my distractions and my doubts. Thank you for walking this road with me. Tomorrow I come to you with everything I am. Tonight I simply rest in the knowledge that you will be there to receive it. Amen."
+    }
+  ]
+}

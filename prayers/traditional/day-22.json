@@ -1,0 +1,33 @@
+{
+  "day": 22,
+  "title": "The Baptism and Public Ministry",
+  "theme": "Jesus proclaimed as Son and sent to seek the lost",
+  "catchupSummary": "At His baptism, the hidden life gives way to the public mission: the Father's voice breaks the silence of Nazareth and declares Jesus His beloved Son. De Montfort sees in the public ministry the full revelation of who Christ is — the one who heals, teaches, forgives, and reveals the Father's heart. Contemplating this ministry, we learn what it means to live consecrated to such a Lord.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "Heavenly Father, who at the baptism of Your Son opened the heavens and declared 'This is my beloved Son, with whom I am well pleased' — let that same voice speak in my heart today. I am a child reborn in the waters of Baptism; let me hear the Father's declaration over me as well, not because of my merits but because of Christ's. Let the Holy Spirit who descended upon Jesus like a dove descend also upon me, confirming my sonship and empowering me for the mission You have given me in Your Kingdom. And through the example of Jesus in His public ministry, teach me what it looks like to live every moment in loving service of the Father's will. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Matthew 3:16-17",
+      "text": "And when Jesus was baptized, he went up immediately from the water, and behold, the heavens were opened and he saw the Spirit of God descending like a dove, and alighting on him; and lo, a voice from heaven, saying, 'This is my beloved Son, with whom I am well pleased.'",
+      "note": "The baptism reveals the Trinity — Father, Son, and Spirit — and inaugurates the public mission with the Father's affirmation."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "The Beloved Who Goes Out",
+      "text": "St. Louis de Montfort never tired of contemplating the love between the Father and the Son, and the Holy Spirit as the bond of that love. At the baptism, this love is made audible: 'This is my beloved Son.' These words were not for Jesus alone — He already knew who He was — but for us: a declaration that the One about to embark on a mission of healing and salvation carries the Father's full authority and love. De Montfort meditates on how Jesus' public ministry was nothing other than the inner life of the Trinity made visible in the streets of Galilee. When Jesus healed the sick, the Father's compassion was reaching through His hands. When Jesus forgave sins, the Father's mercy was speaking through His lips. When Jesus wept at the tomb of Lazarus, the Father's grief over death was pouring through His tears. The consecrated soul is called to continue this visibility: to be a place where the Trinitarian love becomes tangible in the ordinary world. De Montfort insists that the purpose of Total Consecration is not to remove us from the world but to send us more deeply into it, carrying the same Spirit that drove Jesus from the Jordan to the wilderness and from the wilderness to Galilee. Our mission is the same: to seek the lost, heal the broken, proclaim the Kingdom, and let the Father's love become flesh in our lives."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Prayer of Mission",
+      "text": "O Jesus, whose every word and deed in your public ministry revealed the Father's heart, make me a continuation of Your mission. You healed bodies; let me offer what healing I can to those who suffer. You fed the hungry; let me give generously from whatever I have. You sought the lost; let me not be indifferent to those around me who have wandered from God. You forgave freely; let me be quick to forgive and slow to judge. Let my consecration not be a private spirituality but a launching pad for love of neighbor. Mary, who directed the servants at Cana to 'do whatever he tells you,' direct me also — into whatever work of love and mercy He has prepared for me. Amen."
+    }
+  ]
+}

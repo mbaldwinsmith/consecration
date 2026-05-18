@@ -192,36 +192,36 @@ All 132 daily prayer JSON files (4 modes × 33 days). Each file must validate ag
 
 St. Louis de Montfort's 33-day preparation is divided into four classical periods:
 
-- [ ] Days 01–12 — Period of self-knowledge and renunciation (knowledge of self, the world, the devil, sin): create all 12 day files, each with opening prayer, scripture passage, meditation, and closing prayer; supply `catchupSummary` (2–3 sentences)
-- [ ] Days 13–19 — Knowledge of Mary (7 days on Marian virtues and titles): create all 7 day files with appropriate sections
-- [ ] Days 20–26 — Knowledge of Jesus Christ (7 days on the Incarnation and mysteries of Christ): create all 7 day files
-- [ ] Days 27–33 — Consecration preparation and the Act of Consecration itself (day 33 = the Act): create all 7 day files; day-33 must include a full litany section for the Act of Consecration
+- [x] Days 01–12 — Period of self-knowledge and renunciation (knowledge of self, the world, the devil, sin): create all 12 day files, each with opening prayer, scripture passage, meditation, and closing prayer; supply `catchupSummary` (2–3 sentences)
+- [x] Days 13–19 — Knowledge of Mary (7 days on Marian virtues and titles): create all 7 day files with appropriate sections
+- [x] Days 20–26 — Knowledge of Jesus Christ (7 days on the Incarnation and mysteries of Christ): create all 7 day files
+- [x] Days 27–33 — Consecration preparation and the Act of Consecration itself (day 33 = the Act): create all 7 day files; day-33 must include a full litany section for the Act of Consecration
 
 ### 4.2 Contemporary Mode — `prayers/contemporary/day-01.json` through `day-33.json`
 
 Contemporary Marian Consecration (accessible modern language, references to Vatican II Mariology, *Lumen Gentium* chapter 8 themes):
 
-- [ ] Days 01–11 — Foundation weeks: modern language reflection on Mary's role; create all 11 day files
-- [ ] Days 12–22 — Growing in Marian devotion: scriptural focus with contemporary reflections; create all 11 day files
-- [ ] Days 23–33 — Consecration culmination: journaling prompts alongside prayers; create all 11 day files; day-33 includes Act of Consecration in contemporary language
+- [x] Days 01–11 — Foundation weeks: modern language reflection on Mary's role; create all 11 day files
+- [x] Days 12–22 — Growing in Marian devotion: scriptural focus with contemporary reflections; create all 11 day files
+- [x] Days 23–33 — Consecration culmination: journaling prompts alongside prayers; create all 11 day files; day-33 includes Act of Consecration in contemporary language
 
 ### 4.3 Lite Mode — `prayers/lite/day-01.json` through `day-33.json`
 
 Abbreviated daily commitment — one core prayer, one scripture, one brief reflection (suitable for busy schedules or beginners):
 
-- [ ] Days 01–11 — Shorter readings (each file ≤3 sections, no litany type); create all 11 day files
-- [ ] Days 12–22 — Continue pattern; create all 11 day files
-- [ ] Days 23–33 — Abbreviated conclusion; create all 11 day files; day-33 = short Act of Consecration
+- [x] Days 01–11 — Shorter readings (each file ≤3 sections, no litany type); create all 11 day files
+- [x] Days 12–22 — Continue pattern; create all 11 day files
+- [x] Days 23–33 — Abbreviated conclusion; create all 11 day files; day-33 = short Act of Consecration
 
 ### 4.4 St. Joseph Mode — `prayers/joseph/day-01.json` through `day-33.json`
 
 Consecration to St. Joseph (33-day preparation, e.g. inspired by Fr. Donald Calloway's *Consecration to St. Joseph*):
 
-- [ ] Days 01–07 — Week 1: St. Joseph the man (his nature, virtues, titles); create all 7 day files
-- [ ] Days 08–14 — Week 2: St. Joseph the husband of Mary (the Holy Family); create all 7 day files
-- [ ] Days 15–21 — Week 3: St. Joseph the foster-father of Jesus (his role in salvation history); create all 7 day files
-- [ ] Days 22–28 — Week 4: St. Joseph and the Church (patron of the Universal Church); create all 7 day files
-- [ ] Days 29–33 — Final preparation and Act of Consecration to St. Joseph: create all 5 day files; day-33 includes full Act of Consecration to St. Joseph
+- [x] Days 01–07 — Week 1: St. Joseph the man (his nature, virtues, titles); create all 7 day files
+- [x] Days 08–14 — Week 2: St. Joseph the husband of Mary (the Holy Family); create all 7 day files
+- [x] Days 15–21 — Week 3: St. Joseph the foster-father of Jesus (his role in salvation history); create all 7 day files
+- [x] Days 22–28 — Week 4: St. Joseph and the Church (patron of the Universal Church); create all 7 day files
+- [x] Days 29–33 — Final preparation and Act of Consecration to St. Joseph: create all 5 day files; day-33 includes full Act of Consecration to St. Joseph
 
 ---
 

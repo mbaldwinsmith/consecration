@@ -1,0 +1,44 @@
+{
+  "day": 33,
+  "title": "The Act of Consecration",
+  "theme": "Giving everything to God through Mary",
+  "catchupSummary": "This is the day. Thirty-three days of prayer, reflection, and preparation have brought you to this moment. What you offer today is not a perfect gift — it is a sincere one. Mary will take everything you give and present it to her Son, who receives it with joy.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "Lord Jesus, today I give myself entirely to you through the hands of your mother Mary. I am not worthy, but I am willing. Receive this offering and make of me what you will. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Proverbs 23:26",
+      "text": "My son, give me your heart, and let your eyes observe my ways.",
+      "note": "These words, applied to Mary's maternal invitation, capture the heart of consecration: give your heart, follow her ways to Christ."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Before You Pray the Consecration",
+      "text": "Take a breath. You have arrived. What you are about to pray is not the end of something — it is the beginning of a new way of living. Pray slowly, word by word, meaning each line. Mary is listening."
+    },
+    {
+      "id": "litany-consecration",
+      "type": "litany",
+      "title": "Act of Consecration to Mary",
+      "items": [
+        "Mary, my mother, I come to you today with an open heart.",
+        "I give you my mind — all my thoughts, plans, and worries.",
+        "I give you my will — my choices, my habits, and my desires.",
+        "I give you my heart — my loves, my fears, and my deepest longings.",
+        "I give you everything I have done and everything I have failed to do.",
+        "Take all of it, purify it, and offer it to your Son Jesus.",
+        "I ask to belong entirely to God through you.",
+        "Keep me close to your heart and lead me always closer to Jesus.",
+        "Help me to live this consecration not only today, but every day.",
+        "I am yours, Mary — and through you, I am his. Amen."
+      ]
+    }
+  ]
+}

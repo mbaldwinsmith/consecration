@@ -1,0 +1,27 @@
+{
+  "day": 22,
+  "title": "Growing Closer to Mary",
+  "theme": "A friendship deepened by practice",
+  "catchupSummary": "Closeness to Mary — like any closeness — grows through time, attention, and love. We do not become close to her by understanding her perfectly but by turning to her regularly, as a child turns to a parent. These twenty-two days have already begun something real.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Mary, I want to know you better — not just as a doctrine or a title, but as the mother who prays for me by name. Draw me closer to your heart, and through it, closer to your Son. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Revelation 12:1",
+      "text": "And a great sign appeared in heaven: a woman clothed with the sun, with the moon under her feet, and on her head a crown of twelve stars.",
+      "note": "The Church sees in this vision a portrait of Mary — her glory is not self-made but reflected, like the moon reflects the sun."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "We are now more than halfway through this journey. Pause and notice what has changed in you. Has Mary become more real to you? Has Jesus? Growth is often quiet and gradual — trust that the seeds being planted now will bear fruit in time."
+    }
+  ]
+}

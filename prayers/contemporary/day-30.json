@@ -1,0 +1,33 @@
+{
+  "day": 30,
+  "title": "Mary and the Communion of Saints",
+  "theme": "We are never alone — the great family that surrounds us",
+  "catchupSummary": "One of the most comforting and underappreciated truths of Catholic faith is the communion of saints — the conviction that death does not sever the bonds of love, that those who have died in Christ are still part of our family and still pray for us. Mary is the queen of this great family. Today we reflect on what it means to live with awareness of this communion.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "Lord, thank you that I am not alone. Thank you that the family you have given me is not limited to the people I can see and touch, but extends across time and space to include all who have died in your love. Thank you that Mary is with them and with me — praying without ceasing, carrying our needs before your throne. Today, let the communion of saints be real to me. Let me live with the awareness that I am surrounded, accompanied, prayed for. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Revelation 5:8",
+      "text": "And when he had taken the scroll, the four living creatures and the twenty-four elders fell down before the Lamb, each holding a harp, and with golden bowls full of incense, which are the prayers of the saints.",
+      "note": "The prayers of God's people are held in golden bowls before the throne of God — our prayers are precious and they are kept."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Reflection and Journaling: The Family That Never Ends",
+      "text": "When we pray 'I believe in the communion of saints,' we are professing something remarkable: that the family of God is not dissolved by death. Those who have died in Christ are still alive — fully alive, more alive than we are — and their love for us and their prayer for us has not ended. It has been liberated from the limitations of their earthly life.\n\nMary, fully assumed into heavenly glory, is at the center of this communion. She is not absent from the life of the Church. The tradition consistently describes her as more active now than ever — interceding, accompanying, leading her children to her Son.\n\nBut she is not alone. Think of the billions of believers who have lived and died in the faith over two thousand years — the martyrs, the mystics, the ordinary men and women who raised children and kept promises and died trusting God's mercy. They are all part of this family. And the family is praying for us.\n\nThis has a practical dimension for grief. Many of us have lost people we love deeply, and the pain of that loss can feel like a severing — like they are simply gone. Christian faith says something different: they are not gone, they have gone ahead. And if they died in Christ, they are praying for the people they left behind.\n\nConsecration to Mary is, in one sense, an entry into this vast family more consciously. We are not just joining a devotional practice — we are acknowledging our membership in something that began before we were born and will last long after we die.\n\nTake a few moments to write in your journal: Who among the dead do you carry with you? What would it mean to believe that they are still praying for you? How does the communion of saints change how you think about your own death?"
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "Mary, Queen of all the saints, you know each one of the beloved dead by name. You hold together this family that spans time and eternity. Thank you for praying for me alongside all those who have gone before me — including those I have loved and lost. Remind me, especially in my loneliest moments, that I am surrounded. Help me to live as a member of this great family, aware of my connections, grateful for my inheritance, and looking forward to the reunion that is coming. Amen."
+    }
+  ]
+}

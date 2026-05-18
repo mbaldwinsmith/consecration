@@ -1,0 +1,33 @@
+{
+  "day": 8,
+  "title": "Mary in the Upper Room: Pentecost",
+  "theme": "Mary and the Holy Spirit — praying with the early Church",
+  "catchupSummary": "After the Ascension, the disciples gathered in the Upper Room, and Mary was with them as they prayed and waited for the promised Holy Spirit. Her presence there was not incidental — she had been the first to receive the Spirit and the first to say yes. Today we reflect on her role as a woman of prayer who helps us open ourselves to the Spirit.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "Come, Holy Spirit. Fill us as you filled the Upper Room on that first Pentecost. We gather today with Mary and the disciples in spirit, praying as they prayed — with expectancy and openness. Mary was there when the Spirit first descended on your infant Church. She had been overshadowed by the Spirit at the Annunciation, and now she was present as the Spirit breathed life into the community of believers. Help us today to pray as she prayed: attentively, persistently, hopefully. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Acts 1:12-14",
+      "text": "Then they returned to Jerusalem from the mount called Olivet, which is near Jerusalem, a sabbath day's journey away; and when they had entered, they went up to the upper room, where they were staying, Peter and John and James and Andrew, Philip and Thomas, Bartholomew and Matthew, James the son of Alphaeus and Simon the Zealot and Judas the son of James. All these with one accord devoted themselves to prayer, together with the women and Mary the mother of Jesus, and with his brothers.",
+      "note": "Luke names Mary explicitly among those gathered — she is there at the birth of the Church as she was there at the birth of Jesus."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Reflection: Present at the Beginning",
+      "text": "There is a beautiful symmetry in Luke's two-volume work. In his Gospel, the Holy Spirit overshadows Mary at the Annunciation, and Jesus is conceived. In Acts, the Spirit descends at Pentecost, and the Church is born. Mary is present at both moments. She is, in a very real sense, present at the double birth — the birth of Christ and the birth of Christ's body, the Church.\n\nLumen Gentium calls her 'a pre-eminent and wholly unique member of the Church' (LG 53). But she is not simply a member — she was there as the Church was being formed, praying alongside the apostles, modeling for them the posture of receptive, persevering prayer.\n\nThink about what she knew that the disciples did not yet fully understand. She had carried the Word made flesh. She had heard Gabriel's words about the Holy Spirit. She had witnessed the Spirit's power in her own life and in Jesus' ministry. She came to that Upper Room as a person of practiced, deep prayer — someone who had spent decades pondering the mysteries of God in her heart.\n\nThe disciples needed her there. Not because she gave a speech or took charge, but because her presence was a kind of living testimony: the Spirit comes, and the Spirit transforms, and you can trust this.\n\nToday we are invited into that same Upper Room in spirit. We come with our uncertainties, our fears, our hopes for the Church and for our own lives. And Mary is still there — still praying, still pointing to the Spirit, still modeling what it looks like to wait on God with open hands."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "Mary, you prayed in the Upper Room with a gathered, waiting Church. Teach me to pray like you — not with a list of demands, but with open hands and an open heart, ready to receive whatever the Spirit wants to give. You had already received so much from God, and yet you kept coming back to pray, to wait, to listen. Draw me into that same attitude of humble, expectant prayer. Come, Holy Spirit — come through Mary's intercession and transform my heart. Amen."
+    }
+  ]
+}

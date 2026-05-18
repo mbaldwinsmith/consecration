@@ -1,0 +1,33 @@
+{
+  "day": 29,
+  "title": "Living the Consecration Daily",
+  "theme": "How Total Consecration transforms every moment of ordinary life",
+  "catchupSummary": "Total Consecration is not a single act made on one day and then filed away; it is a new way of living every day. De Montfort gives practical instructions for how to live the consecration: how to begin each day by offering everything through Mary, how to act in her name, how to refer every grace received back to her, and how to use all one's prayers as a channel for her intentions. Today we contemplate what this daily living looks like.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Morning Offering Through Mary",
+      "text": "O Mary, my Mother and my Queen, at the beginning of this day I renew my consecration to you and through you to Jesus. I offer you this day — its hours, its work, its meetings, its difficulties, its small pleasures and its small sacrifices. Let nothing of it be wasted; let every moment be a hidden act of love, offered through your pure hands to the Father. When I forget you today, as I shall in the press of affairs, draw me back by some interior prompting. When I am tempted, remind me whose I am. When I succeed at something, keep me from pride by directing my thoughts to you who gave me everything I have. This day is yours, dear Mother; use it for the glory of your Son. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Colossians 3:17",
+      "text": "And whatever you do, in word or deed, do everything in the name of the Lord Jesus, giving thanks to God the Father through him.",
+      "note": "Paul's instruction provides the framework for living consecration: every action offered consciously in Christ's name, through Mary's mediation."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Every Moment Consecrated",
+      "text": "St. Louis de Montfort gives several practical principles for living Total Consecration daily. The first is the morning offering: beginning each day by explicitly offering everything — thoughts, words, actions, joys, sufferings — to God through Mary. This takes only a moment, but it sets the orientation of the whole day. The second principle is action in Mary's spirit: throughout the day, the consecrated soul tries to act as Mary would act — with humility, charity, recollection, and love — using her virtues as a borrowed wardrobe. The third principle is giving back: when a grace is received, when a good work is accomplished, the soul immediately returns it to Mary to be perfected and offered, refusing the temptation of spiritual vanity. The fourth principle is union in prayer: especially in the Rosary, the Mass, and any prayers of the liturgy, the soul prays in conscious union with Mary, asking her to lend her voice, her attention, her love to supply what our distracted prayer lacks. What emerges from these practices is not a complicated system but a relationship — an increasingly habitual awareness of Mary's presence and an increasingly instinctive referral of everything to her. Like any relationship, it deepens with time, attention, and love. The soul that has practiced these principles for years will find that consecration has ceased to be an effort and become a second nature — the habitual orientation of a soul that has learned to live in Mary."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Evening Prayer of Review",
+      "text": "O Mary, as this day draws to its close, I lay before you everything that has occurred. The moments I remembered you, and the many moments I forgot. The good I accomplished, which I gladly return to you, and the failures and sins, which I ask you to lay at the feet of your Son for His mercy. Take this day, imperfect as it was, and find in it whatever small gold can be refined from so much dross. I do not offer you a perfect day; I offer you an honest one. Tomorrow I will begin again. Each morning is a new consecration, each evening a new surrender. Let this rhythm become my life, until the day I surrender everything one final time into the hands of God — with yours in mine. Amen."
+    }
+  ]
+}

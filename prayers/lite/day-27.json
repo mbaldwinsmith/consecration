@@ -1,0 +1,27 @@
+{
+  "day": 27,
+  "title": "Renewal and Recommitment",
+  "theme": "Beginning again without guilt",
+  "catchupSummary": "Even after consecration, we will fall short. We will forget, drift, and sometimes fail. This is not a reason to abandon the journey — it is a reason to practice the art of beginning again. The consecrated life is not a straight line; it is a thousand recommitments.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Today's Prayer",
+      "text": "Lord, I have drifted from you more times than I can count, and you have always welcomed me back. Give me the grace to return quickly when I wander, and the humility to begin again without shame. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Lamentations 3:22-23",
+      "text": "The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.",
+      "note": "Every morning is an invitation to begin again — God's mercies are literally renewed with each new day."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "A Moment to Reflect",
+      "text": "The saints were not people who never fell — they were people who got up one more time than they fell. Mary is not disappointed when we return after failing; she is ready with open arms. Today is a new morning. Begin again."
+    }
+  ]
+}

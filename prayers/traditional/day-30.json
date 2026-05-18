@@ -1,0 +1,33 @@
+{
+  "day": 30,
+  "title": "The Interior Life of Mary",
+  "theme": "Mary's soul as the model and school for the consecrated soul",
+  "catchupSummary": "As we draw closer to the Act of Consecration, de Montfort invites us into a deeper understanding of Mary's interior life — the hidden spiritual world of the one who pondered all things in her heart. The consecrated soul does not merely imitate Mary externally; it is drawn into Mary's interior dispositions: her constant recollection of God, her wordless prayer, her maternal attention to the needs of others, and her perfect conformity to the Holy Spirit.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "O Holy Spirit, who overshadowed the Virgin Mary and formed Christ in her, I ask You today to draw me into the interior life of the one You formed so perfectly. I want to know not just the outer details of Mary's story — the annunciation, the visitation, the Cross, the Assumption — but the interior dispositions that animated them: her recollection, her silence, her poverty of spirit, her transparency to God's will. Let her soul be a school I enter, not to study from a distance, but to inhabit. Let her virtues become real in me, not as performances I put on, but as the genuine fruits of Your transforming work. This is what de Montfort promised: that the soul consecrated to Mary becomes increasingly interior, increasingly silent, increasingly God-centered, because Mary's spirit is gradually communicated to it. Let that promise begin to be fulfilled in me today. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Luke 2:19",
+      "text": "But Mary kept all these things, pondering them in her heart.",
+      "note": "The characteristic posture of Mary's interior life: active, attentive, prayerful reception of all that God does — not passive but richly contemplative."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "To Ponder as Mary Pondered",
+      "text": "St. Louis de Montfort describes the interior life of Mary as the most perfect creaturely participation in the divine life that has ever existed. Her soul was a sanctuary — hushed, attentive, suffused with the presence of God. She did not need to manufacture recollection as we do; it was her natural state, the unbroken condition of a heart from which nothing had ever stolen God's place. For de Montfort, the greatest fruit of Total Consecration is the gradual interiorization of Mary's spirit in the consecrated soul. This is what he calls 'living in Mary': not metaphorical language but a genuine spiritual reality — the soul begins to share, by grace and participation, in Mary's characteristic dispositions. What are these dispositions? First: ceaseless reference of all things to God, a constant interior 'nothing for me, everything for You.' Second: maternal attentiveness to the needs of others, the quick compassion of one who notices the wine running out. Third: a love of silence and hiddenness, the preference for the unwitnessed good work over the celebrated one. Fourth: complete conformity to the Holy Spirit, moving exactly as He moves and resting when He rests. The soul that cultivates these dispositions will not need to work hard at the spiritual life — it will have been drawn into the divine current that carries everything effortlessly toward God."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Prayer for Mary's Spirit",
+      "text": "O Mary, I ask for your spirit. Not your external devotions alone, but your interior life. Give me something of your poverty of spirit, your recollection, your silence before God. Give me your habit of pondering — of receiving everything that happens as a message from God's providence, worth turning over in the heart until its grace is fully extracted. Give me your maternal heart, which cannot see need without responding, cannot meet a lost soul without aching to bring it home. Give me above all your conformity to the Holy Spirit — the readiness to be moved wherever He moves and to remain still wherever He is still, with no agenda of my own. Let your spirit become my spirit, not by my own effort but by your gift and the grace of your Son. Amen."
+    }
+  ]
+}

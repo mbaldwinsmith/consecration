@@ -1,0 +1,33 @@
+{
+  "day": 16,
+  "title": "Mary's Virtues: Hope in Difficult Times",
+  "theme": "Persevering hope — anchored beyond what we can see",
+  "catchupSummary": "Christian hope is not wishful thinking — it is an active orientation toward a future that God has promised. Mary embodied this hope through the darkest of circumstances, including the death of her son. Her life teaches us that hope is not about avoiding suffering but about trusting that suffering does not have the final word.",
+  "sections": [
+    {
+      "id": "opening-prayer",
+      "type": "prayer",
+      "title": "Opening Prayer",
+      "text": "God of hope, we live in a world that often feels hopeless — filled with broken systems, broken relationships, broken people. And we ourselves carry wounds that make hope feel like naivety. Yet you call us to hope, and you gave us Mary as a companion in the journey. She hoped when her son was in the tomb. She hoped when it made no worldly sense to do so. Expand our hope today. Root it where hers was rooted — not in circumstances, but in you. Amen."
+    },
+    {
+      "id": "scripture-1",
+      "type": "scripture",
+      "reference": "Philippians 4:6-7",
+      "text": "Have no anxiety about anything, but in everything by prayer and supplication with thanksgiving let your requests be made known to God. And the peace of God, which passes all understanding, will keep your hearts and your minds in Christ Jesus.",
+      "note": "The peace Paul describes — beyond understanding — is the fruit of hope rooted in God rather than in circumstances."
+    },
+    {
+      "id": "meditation",
+      "type": "meditation",
+      "title": "Reflection: Hope That Outlasts the Evidence",
+      "text": "There is a theologian's distinction worth knowing: hope is not optimism. Optimism says, 'Things will probably work out.' Hope says, 'Even if things don't work out the way I want, God is trustworthy and the story ends in resurrection.'\n\nMary's hope was of the second kind. At the foot of the cross, there was no optimism available. The evidence pointed in one direction: defeat, death, the end. And yet, in the days between Good Friday and Easter Sunday, something was holding the disciples together. Luke tells us they gathered together. The tradition is that Mary was among them. She, who had already received the Annunciation, who had pondered these things for decades, was somehow a source of stability in the wreckage of the disciples' hopes.\n\nHow? Not because she had all the answers. Not because she knew for certain the resurrection was coming. But because her hope was anchored in the character of God, not in the management of events. She had seen God work in impossible circumstances before — the impossible pregnancy, the manger, the flight to Egypt, the years of quiet preparation. She had learned through lived experience that God keeps his word, even when the timeline is opaque.\n\nFor us, hope in difficult times is cultivated not by denying the difficulty but by returning, over and over, to what we know about God. He is faithful. He has not abandoned us. He brings life from death. The resurrection is not a metaphor.\n\nPope Benedict XVI, in his encyclical on hope, wrote that 'to live in the certain hope of God's love is to live differently.' Mary lived differently. And she invites us into the same difference."
+    },
+    {
+      "id": "closing-prayer",
+      "type": "prayer",
+      "title": "Closing Prayer",
+      "text": "Mary, you hoped when hope seemed irrational, when the tomb was sealed and the disciples had run away. Teach me to root my hope where yours was rooted — not in the circumstances of my life but in the God who was faithful to you. Pray for me when despair whispers that nothing will change, that the struggle will never end, that God is not close. Remind me that the resurrection is real, that God's last word is always life. Amen."
+    }
+  ]
+}
