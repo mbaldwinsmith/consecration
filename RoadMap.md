@@ -231,30 +231,30 @@ The reader and theme plugins form the visible skeleton of the app.
 
 ### 5.1 `js/plugins/theme.js`
 
-- [ ] On `init`: read `state.get(KEYS.THEME)`; if absent check `window.matchMedia('(prefers-color-scheme: dark)').matches`; set `document.documentElement.dataset.theme` accordingly
-- [ ] Render a `<button class="btn--icon" aria-label="Switch to dark mode">🌞</button>` (or 🌛 if currently dark) into the header's button cluster
-- [ ] On button click: toggle `data-theme`, update `aria-label` to reflect the new state, call `state.set(KEYS.THEME, newTheme)`
-- [ ] Subscribe to `window.matchMedia` change events — if user has no explicit preference stored, follow system changes automatically
-- [ ] Export `destroy()` — removes the button from the DOM
+- [x] On `init`: read `state.get(KEYS.THEME)`; if absent check `window.matchMedia('(prefers-color-scheme: dark)').matches`; set `document.documentElement.dataset.theme` accordingly
+- [x] Render a `<button class="btn--icon" aria-label="Switch to dark mode">🌞</button>` (or 🌛 if currently dark) into the header's button cluster
+- [x] On button click: toggle `data-theme`, update `aria-label` to reflect the new state, call `state.set(KEYS.THEME, newTheme)`
+- [x] Subscribe to `window.matchMedia` change events — if user has no explicit preference stored, follow system changes automatically
+- [x] Export `destroy()` — removes the button from the DOM
 
 ### 5.2 `js/plugins/reader.js` — Main Reading View
 
-- [ ] On `init`: register router routes `#/` and `#/day/:n`; subscribe to `state.get(KEYS.MODE)` and re-render when mode changes
-- [ ] `computeCurrentDay(startDate, completedDays)` — derive which day number to show: if `startDate` is null, show onboarding; otherwise return `Math.min(33, daysSince(startDate) + 1)`
-- [ ] `fetchDay(mode, dayNumber)` — look up the active mode plugin, call `prayerPath(dayNumber)`, `fetch()` the JSON, parse and return; cache the parsed result in a module-level Map to avoid re-fetching same day
-- [ ] `renderDay(dayData)` — clear `#root`, write `<article>` with `role="article"`, render each section via its own render function; add `.anim-enter` class to each rendered section element
-- [ ] `renderSectionPrayer(section)` — heading + paragraph with `.section-prayer` class
-- [ ] `renderSectionScripture(section)` — heading + blockquote with reference, `.section-scripture` class, left-border accent
-- [ ] `renderSectionMeditation(section)` — heading + prose paragraph with `.section-meditation` class
-- [ ] `renderSectionLitany(section)` — heading + `<ul>` list of items with `.section-litany` class
-- [ ] After all sections are rendered: emit `events.emit('reader:rendered', { day: dayData.day })`
-- [ ] Render day navigation strip (`<nav aria-label="Day navigation">`) with "← Previous" and "Next →" buttons disabled appropriately at day 1 and day 33; update `window.location.hash` on click
-- [ ] Render "Complete Day" button below content — disabled if today is already in `completedDays`; on click: `events.emit('day:complete', { day, date: new Date().toISOString() })`; update button to disabled/completed state
-- [ ] Render progress bar in header: `(completedDays.length / 33) * 100` percent filled
-- [ ] Set up `IntersectionObserver` after render: add `.anim-scroll` to all section elements; observer adds `.anim-visible` when each enters the viewport; disconnect observer when route changes
-- [ ] Onboarding view (when no `startDate`): render a "Begin your Consecration" card with mode selector and "Start Today" button; on click set `state.set(KEYS.START_DATE, new Date().toISOString().slice(0, 10))` and navigate to `#/`
-- [ ] Handle fetch errors gracefully: if a prayer file fails to load, render a friendly error card with a retry button
-- [ ] Export `destroy()` — disconnects IntersectionObserver, removes DOM content from `#root`
+- [x] On `init`: register router routes `#/` and `#/day/:n`; subscribe to `state.get(KEYS.MODE)` and re-render when mode changes
+- [x] `computeCurrentDay(startDate, completedDays)` — derive which day number to show: if `startDate` is null, show onboarding; otherwise return `Math.min(33, daysSince(startDate) + 1)`
+- [x] `fetchDay(mode, dayNumber)` — look up the active mode plugin, call `prayerPath(dayNumber)`, `fetch()` the JSON, parse and return; cache the parsed result in a module-level Map to avoid re-fetching same day
+- [x] `renderDay(dayData)` — clear `#root`, write `<article>` with `role="article"`, render each section via its own render function; add `.anim-enter` class to each rendered section element
+- [x] `renderSectionPrayer(section)` — heading + paragraph with `.section-prayer` class
+- [x] `renderSectionScripture(section)` — heading + blockquote with reference, `.section-scripture` class, left-border accent
+- [x] `renderSectionMeditation(section)` — heading + prose paragraph with `.section-meditation` class
+- [x] `renderSectionLitany(section)` — heading + `<ul>` list of items with `.section-litany` class
+- [x] After all sections are rendered: emit `events.emit('reader:rendered', { day: dayData.day })`
+- [x] Render day navigation strip (`<nav aria-label="Day navigation">`) with "← Previous" and "Next →" buttons disabled appropriately at day 1 and day 33; update `window.location.hash` on click
+- [x] Render "Complete Day" button below content — disabled if today is already in `completedDays`; on click: `events.emit('day:complete', { day, date: new Date().toISOString() })`; update button to disabled/completed state
+- [x] Render progress bar in header: `(completedDays.length / 33) * 100` percent filled
+- [x] Set up `IntersectionObserver` after render: add `.anim-scroll` to all section elements; observer adds `.anim-visible` when each enters the viewport; disconnect observer when route changes
+- [x] Onboarding view (when no `startDate`): render a "Begin your Consecration" card with mode selector and "Start Today" button; on click set `state.set(KEYS.START_DATE, new Date().toISOString().slice(0, 10))` and navigate to `#/`
+- [x] Handle fetch errors gracefully: if a prayer file fails to load, render a friendly error card with a retry button
+- [x] Export `destroy()` — disconnects IntersectionObserver, removes DOM content from `#root`
 
 ---
 
