@@ -147,40 +147,40 @@ Each mode plugin is a pure module. It does not render anything itself; it only d
 
 ### 3.1 Prayer File JSON Schema (`prayers/schema.json`)
 
-- [ ] Create `prayers/schema.json` as a JSON Schema (draft-07) document describing the exact structure of a daily prayer file: required fields `day` (integer 1–33), `title` (string), `theme` (string), `sections` (array), `catchupSummary` (string)
-- [ ] Schema covers each section type: `prayer` (requires `id`, `type`, `title`, `text`; optional `audioKey`), `scripture` (requires `id`, `type`, `reference`, `text`; optional `note`), `meditation` (requires `id`, `type`, `title`, `text`), `litany` (requires `id`, `type`, `title`, `items` array of strings)
+- [x] Create `prayers/schema.json` as a JSON Schema (draft-07) document describing the exact structure of a daily prayer file: required fields `day` (integer 1–33), `title` (string), `theme` (string), `sections` (array), `catchupSummary` (string)
+- [x] Schema covers each section type: `prayer` (requires `id`, `type`, `title`, `text`; optional `audioKey`), `scripture` (requires `id`, `type`, `reference`, `text`; optional `note`), `meditation` (requires `id`, `type`, `title`, `text`), `litany` (requires `id`, `type`, `title`, `items` array of strings)
 
 ### 3.2 `js/modes/traditional.js`
 
-- [ ] Export `name = 'mode:traditional'`
-- [ ] Export `label = 'Traditional (St. Louis de Montfort)'`
-- [ ] Export `totalDays = 33`
-- [ ] Export `prayerPath(day)` — returns `prayers/traditional/day-${String(day).padStart(2, '0')}.json`
-- [ ] Export `init(state, events)` — registers itself in a mode registry (a simple Map stored on the state or a module-level singleton); emits `mode:registered` with its name
+- [x] Export `name = 'mode:traditional'`
+- [x] Export `label = 'Traditional (St. Louis de Montfort)'`
+- [x] Export `totalDays = 33`
+- [x] Export `prayerPath(day)` — returns `prayers/traditional/day-${String(day).padStart(2, '0')}.json`
+- [x] Export `init(state, events)` — registers itself in a mode registry (a simple Map stored on the state or a module-level singleton); emits `mode:registered` with its name
 
 ### 3.3 `js/modes/contemporary.js`
 
-- [ ] Export `name = 'mode:contemporary'`
-- [ ] Export `label = 'Contemporary'`
-- [ ] Export `totalDays = 33`
-- [ ] Export `prayerPath(day)` — returns `prayers/contemporary/day-${String(day).padStart(2, '0')}.json`
-- [ ] Export `init(state, events)` — registers with mode registry
+- [x] Export `name = 'mode:contemporary'`
+- [x] Export `label = 'Contemporary'`
+- [x] Export `totalDays = 33`
+- [x] Export `prayerPath(day)` — returns `prayers/contemporary/day-${String(day).padStart(2, '0')}.json`
+- [x] Export `init(state, events)` — registers with mode registry
 
 ### 3.4 `js/modes/lite.js`
 
-- [ ] Export `name = 'mode:lite'`
-- [ ] Export `label = 'Lite'`
-- [ ] Export `totalDays = 33`
-- [ ] Export `prayerPath(day)` — returns `prayers/lite/day-${String(day).padStart(2, '0')}.json`
-- [ ] Export `init(state, events)` — registers with mode registry
+- [x] Export `name = 'mode:lite'`
+- [x] Export `label = 'Lite'`
+- [x] Export `totalDays = 33`
+- [x] Export `prayerPath(day)` — returns `prayers/lite/day-${String(day).padStart(2, '0')}.json`
+- [x] Export `init(state, events)` — registers with mode registry
 
 ### 3.5 `js/modes/joseph.js`
 
-- [ ] Export `name = 'mode:joseph'`
-- [ ] Export `label = 'St. Joseph'`
-- [ ] Export `totalDays = 33`
-- [ ] Export `prayerPath(day)` — returns `prayers/joseph/day-${String(day).padStart(2, '0')}.json`
-- [ ] Export `init(state, events)` — registers with mode registry
+- [x] Export `name = 'mode:joseph'`
+- [x] Export `label = 'St. Joseph'`
+- [x] Export `totalDays = 33`
+- [x] Export `prayerPath(day)` — returns `prayers/joseph/day-${String(day).padStart(2, '0')}.json`
+- [x] Export `init(state, events)` — registers with mode registry
 
 ---
 

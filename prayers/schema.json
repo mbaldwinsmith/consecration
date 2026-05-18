@@ -1,0 +1,96 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://consecration.app/prayers/schema.json",
+  "title": "DailyPrayerFile",
+  "description": "Schema for a single day's prayer content in the Consecration PWA",
+  "type": "object",
+  "required": ["day", "title", "theme", "sections", "catchupSummary"],
+  "additionalProperties": false,
+  "properties": {
+    "day": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 33,
+      "description": "The day number in the 33-day consecration journey"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Title of the day's prayer content"
+    },
+    "theme": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The spiritual theme for the day"
+    },
+    "catchupSummary": {
+      "type": "string",
+      "minLength": 1,
+      "description": "A 2–3 sentence summary for the catch-up view"
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "oneOf": [
+          { "$ref": "#/definitions/prayerSection" },
+          { "$ref": "#/definitions/scriptureSection" },
+          { "$ref": "#/definitions/meditationSection" },
+          { "$ref": "#/definitions/litanySection" }
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "prayerSection": {
+      "type": "object",
+      "required": ["id", "type", "title", "text"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "type": { "type": "string", "const": "prayer" },
+        "title": { "type": "string", "minLength": 1 },
+        "text": { "type": "string", "minLength": 1 },
+        "audioKey": { "type": "string" }
+      }
+    },
+    "scriptureSection": {
+      "type": "object",
+      "required": ["id", "type", "reference", "text"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "type": { "type": "string", "const": "scripture" },
+        "reference": { "type": "string", "minLength": 1 },
+        "text": { "type": "string", "minLength": 1 },
+        "note": { "type": "string" }
+      }
+    },
+    "meditationSection": {
+      "type": "object",
+      "required": ["id", "type", "title", "text"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "type": { "type": "string", "const": "meditation" },
+        "title": { "type": "string", "minLength": 1 },
+        "text": { "type": "string", "minLength": 1 }
+      }
+    },
+    "litanySection": {
+      "type": "object",
+      "required": ["id", "type", "title", "items"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "type": { "type": "string", "const": "litany" },
+        "title": { "type": "string", "minLength": 1 },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}
