@@ -262,62 +262,62 @@ The reader and theme plugins form the visible skeleton of the app.
 
 ### 6.1 `js/plugins/streaks.js`
 
-- [ ] On `init`: render streak counter `<span class="badge">` into header; populate from `state.get(KEYS.STREAK)` or `0`
-- [ ] Listen for `day:complete` event: get current `completedDays` array; append today's ISO date string if not already present; recompute streak (count consecutive days from today backwards in `completedDays`); call `state.set(KEYS.STREAK, newStreak)` and `state.set(KEYS.COMPLETED_DAYS, updatedArray)`
-- [ ] Update the badge text whenever streak state changes
-- [ ] Register route `#/calendar` — render a monthly calendar grid for the current calendar month; completed days shown with a filled circle in accent colour; `role="grid"`, `role="gridcell"`, `aria-label="Day N, completed"` / `"Day N"` per cell; keyboard navigation between cells with arrow keys
-- [ ] Calendar view: include a "Back" link to `#/`
+- [x] On `init`: render streak counter `<span class="badge">` into header; populate from `state.get(KEYS.STREAK)` or `0`
+- [x] Listen for `day:complete` event: get current `completedDays` array; append today's ISO date string if not already present; recompute streak (count consecutive days from today backwards in `completedDays`); call `state.set(KEYS.STREAK, newStreak)` and `state.set(KEYS.COMPLETED_DAYS, updatedArray)`
+- [x] Update the badge text whenever streak state changes
+- [x] Register route `#/calendar` — render a monthly calendar grid for the current calendar month; completed days shown with a filled circle in accent colour; `role="grid"`, `role="gridcell"`, `aria-label="Day N, completed"` / `"Day N"` per cell; keyboard navigation between cells with arrow keys
+- [x] Calendar view: include a "Back" link to `#/`
 
 ### 6.2 `js/plugins/audio.js`
 
-- [ ] On `reader:rendered` event: for each section element in `#root` that has a `data-audio-key` attribute, append a `<button class="btn--ghost btn--audio" aria-label="Play narration">▶ Listen</button>`
-- [ ] On play button click: create `SpeechSynthesisUtterance` from the section's text content; start `window.speechSynthesis.speak(utterance)`; update button to "⏸ Pause" with `aria-label="Pause narration"`; set `aria-live="polite"` region text to "Narration playing"
-- [ ] On pause: `window.speechSynthesis.pause()`; update button back to "▶ Listen"
-- [ ] On utterance `onend`: reset button state; update aria-live region to "Narration complete"
-- [ ] Guard for browsers where `window.speechSynthesis` is undefined — hide all audio buttons gracefully with no console errors
-- [ ] Stop any active speech when the route changes (`router` emits a route change or `reader:rendered` fires again)
-- [ ] Export `destroy()` — cancel any active speech synthesis
+- [x] On `reader:rendered` event: for each section element in `#root` that has a `data-audio-key` attribute, append a `<button class="btn--ghost btn--audio" aria-label="Play narration">▶ Listen</button>`
+- [x] On play button click: create `SpeechSynthesisUtterance` from the section's text content; start `window.speechSynthesis.speak(utterance)`; update button to "⏸ Pause" with `aria-label="Pause narration"`; set `aria-live="polite"` region text to "Narration playing"
+- [x] On pause: `window.speechSynthesis.pause()`; update button back to "▶ Listen"
+- [x] On utterance `onend`: reset button state; update aria-live region to "Narration complete"
+- [x] Guard for browsers where `window.speechSynthesis` is undefined — hide all audio buttons gracefully with no console errors
+- [x] Stop any active speech when the route changes (`router` emits a route change or `reader:rendered` fires again)
+- [x] Export `destroy()` — cancel any active speech synthesis
 
 ### 6.3 `js/plugins/catchup.js`
 
-- [ ] On `init`: compare `new Date()` against `startDate` + `completedDays`; compute `missedDays` (days that should be completed by now but are not in `completedDays`)
-- [ ] If `missedDays.length > 0`: render a non-intrusive banner/notification in the header area with text "You're N day(s) behind — Catch up" linking to `#/catchup`
-- [ ] Register route `#/catchup`: for each missed day, `fetchDay(mode, dayNumber)` and render its `catchupSummary` in a `.card`; show day number, title, and summary
-- [ ] "Mark all as caught up" button — adds all missed day dates to `completedDays` (without re-computing streak) and navigates back to `#/`
-- [ ] "Dismiss" button — hides the banner for the current session (not persisted); does not modify `completedDays`
-- [ ] Re-run catch-up check whenever `day:complete` fires
+- [x] On `init`: compare `new Date()` against `startDate` + `completedDays`; compute `missedDays` (days that should be completed by now but are not in `completedDays`)
+- [x] If `missedDays.length > 0`: render a non-intrusive banner/notification in the header area with text "You're N day(s) behind — Catch up" linking to `#/catchup`
+- [x] Register route `#/catchup`: for each missed day, `fetchDay(mode, dayNumber)` and render its `catchupSummary` in a `.card`; show day number, title, and summary
+- [x] "Mark all as caught up" button — adds all missed day dates to `completedDays` (without re-computing streak) and navigates back to `#/`
+- [x] "Dismiss" button — hides the banner for the current session (not persisted); does not modify `completedDays`
+- [x] Re-run catch-up check whenever `day:complete` fires
 
 ### 6.4 `js/plugins/reminders.js`
 
-- [ ] On `init`: read `state.get(KEYS.REMINDERS)`; render `<button class="btn--icon" aria-label="Enable daily reminders">🔕</button>` into header (or 🔔 if already active)
-- [ ] On 🔕 click (enabling): call `Notifications.requestPermission()`; on `'granted'`: set `state.set(KEYS.REMINDERS, true)`, set default `reminderTime` to `'08:00'`, message service worker with `{ type: 'SCHEDULE_REMINDER', time: reminderTime }`, update button to 🔔
-- [ ] On 🔔 click (disabling): `state.set(KEYS.REMINDERS, false)`, message service worker with `{ type: 'CANCEL_REMINDER' }`, update button to 🔕
-- [ ] If `Notification.permission === 'denied'` or `'unsupported'`: hide the button entirely
+- [x] On `init`: read `state.get(KEYS.REMINDERS)`; render `<button class="btn--icon" aria-label="Enable daily reminders">🔕</button>` into header (or 🔔 if already active)
+- [x] On 🔕 click (enabling): call `Notifications.requestPermission()`; on `'granted'`: set `state.set(KEYS.REMINDERS, true)`, set default `reminderTime` to `'08:00'`, message service worker with `{ type: 'SCHEDULE_REMINDER', time: reminderTime }`, update button to 🔔
+- [x] On 🔔 click (disabling): `state.set(KEYS.REMINDERS, false)`, message service worker with `{ type: 'CANCEL_REMINDER' }`, update button to 🔕
+- [x] If `Notification.permission === 'denied'` or `'unsupported'`: hide the button entirely
 - [ ] Service worker side (in `sw.js`): handle `message` event for `SCHEDULE_REMINDER` — use `setTimeout` loop (or Periodic Background Sync if available) to call `self.registration.showNotification('Consecration', { body: 'Your daily reading is waiting.' })` at the scheduled time; handle `CANCEL_REMINDER` by clearing the timer
-- [ ] Export `destroy()` — removes the button
+- [x] Export `destroy()` — removes the button
 
 ### 6.5 `js/plugins/install.js`
 
-- [ ] Listen for `window`'s `beforeinstallprompt` event in `init`; store the deferred prompt; render `<button class="btn--icon" aria-label="Install app">⬇️</button>` into header
-- [ ] On button click: call `deferredPrompt.prompt()`, await `deferredPrompt.userChoice`; hide button regardless of outcome
-- [ ] Listen for `appinstalled` event — hide the button if already installed
-- [ ] If `beforeinstallprompt` never fires (iOS, already installed, etc.): button is never rendered
-- [ ] Export `destroy()` — removes the button if present
+- [x] Listen for `window`'s `beforeinstallprompt` event in `init`; store the deferred prompt; render `<button class="btn--icon" aria-label="Install app">⬇️</button>` into header
+- [x] On button click: call `deferredPrompt.prompt()`, await `deferredPrompt.userChoice`; hide button regardless of outcome
+- [x] Listen for `appinstalled` event — hide the button if already installed
+- [x] If `beforeinstallprompt` never fires (iOS, already installed, etc.): button is never rendered
+- [x] Export `destroy()` — removes the button if present
 
 ### 6.6 `js/plugins/liturgical.js`
 
-- [ ] On `init`: `fetch('data/liturgical-calendar.json')` and parse into a module-level array
-- [ ] Export `getSuggestedStartDates(windowDays = 60)` — for each feast in the calendar data, back-calculate a start date (`feastDate − 33 days`) for dates within the next `windowDays`; return array of `{ feastName, feastDate, startDate }` sorted by `startDate` ascending
-- [ ] Register as a contributor to the settings view: listen for `route:settings` event (emitted by router when `#/settings` is matched); render a "Suggested Start Dates" section inside `#root` with the list of upcoming suggestions; each row shows formatted start date and "to finish on [Feast], [date]"
-- [ ] Handle the case where no feasts fall in the window: show "No feast days in the next 60 days"
-- [ ] Export `destroy()` — no DOM cleanup needed (settings view is ephemeral)
+- [x] On `init`: `fetch('data/liturgical-calendar.json')` and parse into a module-level array
+- [x] Export `getSuggestedStartDates(windowDays = 60)` — for each feast in the calendar data, back-calculate a start date (`feastDate − 33 days`) for dates within the next `windowDays`; return array of `{ feastName, feastDate, startDate }` sorted by `startDate` ascending
+- [x] Register as a contributor to the settings view: listen for `route:settings` event (emitted by router when `#/settings` is matched); render a "Suggested Start Dates" section inside `#root` with the list of upcoming suggestions; each row shows formatted start date and "to finish on [Feast], [date]"
+- [x] Handle the case where no feasts fall in the window: show "No feast days in the next 60 days"
+- [x] Export `destroy()` — no DOM cleanup needed (settings view is ephemeral)
 
 ### 6.7 `js/plugins/reftagger.js`
 
-- [ ] On `reader:rendered` event: check if `<script id="reftagger-script">` already exists in `<head>`; if so, call `window.refTagger && window.refTagger.tag()` to re-scan the DOM
-- [ ] If the script doesn't exist: create `<script id="reftagger-script" async src="https://api.reftagger.com/v2/RefTagger.js">` and append to `<head>` — the script self-initialises on load
-- [ ] Set `window.refTagger = { settings: { bibleVersion: 'RSVCE', tooltips: true } }` before the script loads so Reftagger picks up the configuration
-- [ ] If the `fetch` or script load fails (offline), fail silently — Bible references remain as plain text
+- [x] On `reader:rendered` event: check if `<script id="reftagger-script">` already exists in `<head>`; if so, call `window.refTagger && window.refTagger.tag()` to re-scan the DOM
+- [x] If the script doesn't exist: create `<script id="reftagger-script" async src="https://api.reftagger.com/v2/RefTagger.js">` and append to `<head>` — the script self-initialises on load
+- [x] Set `window.refTagger = { settings: { bibleVersion: 'RSVCE', tooltips: true } }` before the script loads so Reftagger picks up the configuration
+- [x] If the `fetch` or script load fails (offline), fail silently — Bible references remain as plain text
 
 ---
 

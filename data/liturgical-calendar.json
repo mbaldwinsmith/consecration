@@ -1,0 +1,14 @@
+[
+  { "feast": "Solemnity of Mary", "month": 1, "day": 1 },
+  { "feast": "Our Lady of Lourdes", "month": 2, "day": 11 },
+  { "feast": "St. Joseph", "month": 3, "day": 19 },
+  { "feast": "Annunciation", "month": 3, "day": 25 },
+  { "feast": "St. Joseph the Worker", "month": 5, "day": 1 },
+  { "feast": "Visitation", "month": 5, "day": 31 },
+  { "feast": "Assumption", "month": 8, "day": 15 },
+  { "feast": "Birth of Mary", "month": 9, "day": 8 },
+  { "feast": "Our Lady of the Rosary", "month": 10, "day": 7 },
+  { "feast": "Presentation of Mary", "month": 11, "day": 21 },
+  { "feast": "Immaculate Conception", "month": 12, "day": 8 },
+  { "feast": "Our Lady of Guadalupe", "month": 12, "day": 12 }
+]
