@@ -321,6 +321,58 @@ article > header h1 {
   font-weight: 500;
 }
 
+/* ===== Catch-up Banner ===== */
+.catchup-banner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  background: color-mix(in srgb, var(--color-accent) 12%, var(--color-bg));
+  border-bottom: 1px solid var(--color-border);
+  font-size: var(--text-sm);
+}
+
+.catchup-banner[hidden] {
+  display: none;
+}
+
+.catchup-banner__link {
+  color: var(--color-accent);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.catchup-banner__dismiss {
+  margin-left: auto;
+  width: 1.75rem;
+  height: 1.75rem;
+  font-size: var(--text-base);
+}
+
+/* ===== Audio Button ===== */
+.btn--audio {
+  margin-top: var(--space-sm);
+}
+
+/* ===== Calendar cell overrides for button elements ===== */
+button.calendar-grid__cell {
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  color: var(--color-text-primary);
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button.calendar-grid__cell:hover:not(:disabled),
+button.calendar-grid__cell:focus-visible {
+  background: color-mix(in srgb, var(--color-accent) 12%, transparent);
+}
+
+button.calendar-grid__cell--completed {
+  color: #ffffff;
+}
+
 /* ===== Progress Bar ===== */
 .progress-bar {
   height: 3px;
