@@ -1,0 +1,275 @@
+/* ===== Card ===== */
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+}
+
+/* ===== Buttons ===== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: var(--text-base);
+  font-family: inherit;
+  font-weight: 500;
+  border: 1px solid transparent;
+  text-decoration: none;
+  line-height: 1.4;
+  @media (prefers-reduced-motion: no-preference) {
+    transition: background-color 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  }
+}
+
+.btn:disabled,
+.btn[aria-disabled="true"] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn--primary {
+  background: var(--color-accent);
+  color: #ffffff;
+  border-color: var(--color-accent);
+}
+
+.btn--primary:hover:not(:disabled),
+.btn--primary:focus-visible:not(:disabled) {
+  background: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn--ghost {
+  background: transparent;
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.btn--ghost:hover:not(:disabled),
+.btn--ghost:focus-visible:not(:disabled) {
+  background: color-mix(in srgb, var(--color-accent) 10%, transparent);
+}
+
+/* Square icon-only button */
+.btn--icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  background: transparent;
+  border-color: transparent;
+  border-radius: var(--radius-sm);
+  font-size: var(--text-lg);
+  cursor: pointer;
+  font-family: inherit;
+  @media (prefers-reduced-motion: no-preference) {
+    transition: background-color 0.15s ease;
+  }
+}
+
+.btn--icon:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--color-text-primary) 8%, transparent);
+}
+
+/* ===== Prayer Section Types ===== */
+.section-prayer,
+.section-scripture,
+.section-meditation,
+.section-litany {
+  margin-block: var(--space-xl);
+}
+
+.section-prayer h2,
+.section-scripture h2,
+.section-meditation h2,
+.section-litany h2 {
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-md);
+  color: var(--color-text-primary);
+}
+
+/* Scripture gets a left accent border */
+.section-scripture {
+  padding-left: var(--space-md);
+  border-left: 3px solid var(--color-accent);
+}
+
+.section-scripture blockquote {
+  font-style: italic;
+  color: var(--color-text-secondary);
+}
+
+.section-scripture blockquote cite {
+  display: block;
+  margin-top: var(--space-sm);
+  font-style: normal;
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.section-litany ul {
+  list-style: none;
+  padding: 0;
+}
+
+.section-litany li {
+  padding: var(--space-xs) 0;
+  border-bottom: 1px solid var(--color-border);
+  font-size: var(--text-base);
+}
+
+.section-litany li:last-child {
+  border-bottom: none;
+}
+
+/* ===== Prose ===== */
+.prose {
+  color: var(--color-text-primary);
+  font-size: var(--text-base);
+  line-height: 1.8;
+  max-width: 65ch;
+}
+
+.prose p + p {
+  margin-top: var(--space-md);
+}
+
+.prose h1 { font-size: var(--text-3xl); margin-bottom: var(--space-lg); }
+.prose h2 { font-size: var(--text-2xl); margin-bottom: var(--space-md); }
+.prose h3 { font-size: var(--text-xl);  margin-bottom: var(--space-sm); }
+
+/* ===== Badge ===== */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px var(--space-sm);
+  background: var(--color-accent);
+  color: #ffffff;
+  border-radius: 999px;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+/* ===== Modal ===== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-md);
+  @media (prefers-reduced-motion: no-preference) {
+    animation: fadeIn 0.2s ease both;
+  }
+}
+
+.modal {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  max-width: 480px;
+  width: 100%;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--color-border);
+  @media (prefers-reduced-motion: no-preference) {
+    animation: fadeUp 0.3s ease both;
+  }
+}
+
+.modal h2 {
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-md);
+}
+
+.modal-actions {
+  display: flex;
+  gap: var(--space-sm);
+  justify-content: flex-end;
+  margin-top: var(--space-lg);
+  flex-wrap: wrap;
+}
+
+/* ===== Calendar Grid ===== */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+  margin-block: var(--space-lg);
+}
+
+.calendar-grid__header {
+  display: contents;
+}
+
+.calendar-grid__day-label {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-align: center;
+  padding: var(--space-xs);
+  color: var(--color-text-secondary);
+}
+
+.calendar-grid__cell {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-sm);
+  border-radius: var(--radius-sm);
+  position: relative;
+  cursor: default;
+}
+
+.calendar-grid__cell--completed {
+  background: var(--color-accent);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.calendar-grid__cell--today {
+  border: 2px solid var(--color-accent);
+}
+
+.calendar-grid__cell--empty {
+  visibility: hidden;
+}
+
+/* ===== Day Navigation Strip ===== */
+.nav-day {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-day__current {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
+/* ===== Progress Bar ===== */
+.progress-bar {
+  height: 3px;
+  background: var(--color-border);
+  overflow: hidden;
+}
+
+.progress-bar__fill {
+  height: 100%;
+  background: var(--color-accent);
+  @media (prefers-reduced-motion: no-preference) {
+    transition: width 0.4s ease;
+  }
+}

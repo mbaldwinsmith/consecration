@@ -89,55 +89,55 @@ All visual design lives in CSS. No inline styles in JavaScript unless unavoidabl
 
 ### 2.1 `styles/base.css` — Foundation
 
-- [ ] CSS custom properties on `:root`: colour tokens (`--color-bg`, `--color-surface`, `--color-text-primary`, `--color-text-secondary`, `--color-accent`, `--color-accent-hover`, `--color-border`), spacing scale (`--space-xs` through `--space-2xl`), type scale (`--text-sm`, `--text-base`, `--text-lg`, `--text-xl`, `--text-2xl`, `--text-3xl`), radius tokens (`--radius-sm`, `--radius-md`, `--radius-lg`), shadow tokens (`--shadow-sm`, `--shadow-md`)
-- [ ] Modern CSS reset: `*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0 }`
-- [ ] Body: set `font-family` to a system font stack (serif fallback for reading comfort), `line-height: 1.7`, `color: var(--color-text-primary)`, `background: var(--color-bg)`
-- [ ] Remove default list styles on `ul`, `ol` inside `.prose` only — preserve semantic list styling elsewhere
-- [ ] Anchor defaults: inherit colour, underline on hover/focus only
-- [ ] Focus-visible ring: `outline: 2px solid var(--color-accent); outline-offset: 3px` applied to `:focus-visible` globally; remove default outline for mouse users
-- [ ] Smooth scroll: `html { scroll-behavior: smooth }` wrapped in `@media (prefers-reduced-motion: no-preference)`
-- [ ] Responsive base font size: 16px at mobile, 17px at ≥768px, 18px at ≥1200px using `clamp()` or media queries
+- [x] CSS custom properties on `:root`: colour tokens (`--color-bg`, `--color-surface`, `--color-text-primary`, `--color-text-secondary`, `--color-accent`, `--color-accent-hover`, `--color-border`), spacing scale (`--space-xs` through `--space-2xl`), type scale (`--text-sm`, `--text-base`, `--text-lg`, `--text-xl`, `--text-2xl`, `--text-3xl`), radius tokens (`--radius-sm`, `--radius-md`, `--radius-lg`), shadow tokens (`--shadow-sm`, `--shadow-md`)
+- [x] Modern CSS reset: `*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0 }`
+- [x] Body: set `font-family` to a system font stack (serif fallback for reading comfort), `line-height: 1.7`, `color: var(--color-text-primary)`, `background: var(--color-bg)`
+- [x] Remove default list styles on `ul`, `ol` inside `.prose` only — preserve semantic list styling elsewhere
+- [x] Anchor defaults: inherit colour, underline on hover/focus only
+- [x] Focus-visible ring: `outline: 2px solid var(--color-accent); outline-offset: 3px` applied to `:focus-visible` globally; remove default outline for mouse users
+- [x] Smooth scroll: `html { scroll-behavior: smooth }` wrapped in `@media (prefers-reduced-motion: no-preference)`
+- [x] Responsive base font size: 16px at mobile, 17px at ≥768px, 18px at ≥1200px using `clamp()` or media queries
 
 ### 2.2 `styles/theme.css` — Light & Dark Palettes
 
-- [ ] Default light palette assigned to `:root` (and `[data-theme="light"]`): warm off-white background (`#faf8f5`), creamy surface, deep navy text, muted gold accent
-- [ ] Dark palette on `[data-theme="dark"]`: deep navy background (`#0f0f1a`), slightly lighter surface, soft warm-white text, same muted gold accent with adjusted luminosity
-- [ ] Both palettes must pass WCAG AA contrast (4.5:1 for body text, 3:1 for large text) — note contrast ratios in comments next to each colour pair
-- [ ] `@media (prefers-color-scheme: dark)` fallback for users with no explicit preference stored — applies dark palette to `:root` if `[data-theme]` attribute is absent
-- [ ] Transition on `background-color`, `color`, `border-color` when `data-theme` attribute changes: `transition: background-color 0.3s ease, color 0.3s ease` — wrapped in reduced-motion media query guard
+- [x] Default light palette assigned to `:root` (and `[data-theme="light"]`): warm off-white background (`#faf8f5`), creamy surface, deep navy text, muted gold accent
+- [x] Dark palette on `[data-theme="dark"]`: deep navy background (`#0f0f1a`), slightly lighter surface, soft warm-white text, same muted gold accent with adjusted luminosity
+- [x] Both palettes must pass WCAG AA contrast (4.5:1 for body text, 3:1 for large text) — note contrast ratios in comments next to each colour pair
+- [x] `@media (prefers-color-scheme: dark)` fallback for users with no explicit preference stored — applies dark palette to `:root` if `[data-theme]` attribute is absent
+- [x] Transition on `background-color`, `color`, `border-color` when `data-theme` attribute changes: `transition: background-color 0.3s ease, color 0.3s ease` — wrapped in reduced-motion media query guard
 
 ### 2.3 `styles/animations.css` — Keyframes & Scroll-Reveal
 
-- [ ] `@keyframes fadeUp` — `from { opacity: 0; transform: translateY(16px) }` to `{ opacity: 1; transform: translateY(0) }`
-- [ ] `@keyframes fadeIn` — simple opacity 0→1
-- [ ] `.anim-enter` utility class — applies `fadeUp` with `animation-duration: 0.4s`, `animation-fill-mode: both`, `animation-timing-function: ease-out`
-- [ ] `.anim-visible` class — applied by IntersectionObserver; enables a CSS `transition` for opacity and transform on the element (initial state set by `.anim-scroll` class applied at render time)
-- [ ] `.anim-scroll` class — initial hidden state: `opacity: 0; transform: translateY(12px); transition: opacity 0.5s ease, transform 0.5s ease`
-- [ ] Wrap all animation/transition rules in `@media (prefers-reduced-motion: no-preference)` — outside this query, `.anim-enter`, `.anim-scroll`, `.anim-visible` show content immediately without motion
+- [x] `@keyframes fadeUp` — `from { opacity: 0; transform: translateY(16px) }` to `{ opacity: 1; transform: translateY(0) }`
+- [x] `@keyframes fadeIn` — simple opacity 0→1
+- [x] `.anim-enter` utility class — applies `fadeUp` with `animation-duration: 0.4s`, `animation-fill-mode: both`, `animation-timing-function: ease-out`
+- [x] `.anim-visible` class — applied by IntersectionObserver; enables a CSS `transition` for opacity and transform on the element (initial state set by `.anim-scroll` class applied at render time)
+- [x] `.anim-scroll` class — initial hidden state: `opacity: 0; transform: translateY(12px); transition: opacity 0.5s ease, transform 0.5s ease`
+- [x] Wrap all animation/transition rules in `@media (prefers-reduced-motion: no-preference)` — outside this query, `.anim-enter`, `.anim-scroll`, `.anim-visible` show content immediately without motion
 
 ### 2.4 `styles/layout.css` — Page Skeleton
 
-- [ ] `<body>` as CSS grid or flex column: `header` at top, `main` grows to fill available space (`flex: 1` or `grid-row`), `footer` at bottom — full viewport height with `min-height: 100dvh`
-- [ ] `<header>`: fixed or sticky top, `backdrop-filter: blur(8px)` for frosted-glass effect over scrolling content, appropriate `z-index`, contains logo/title slot on left and icon button cluster on right
-- [ ] `<main>`: centered readable column, `max-width: 680px`, horizontal auto margins, `padding-inline: var(--space-md)` for mobile gutters
-- [ ] `<nav>` (day navigation): horizontal strip, previous/next day buttons on either side, current day indicator in the centre
-- [ ] `<footer>`: minimal, contains version or "Made with devotion" text; `padding: var(--space-sm)`
-- [ ] Responsive: ensure readable column stretches to full width on narrow viewports without horizontal overflow
+- [x] `<body>` as CSS grid or flex column: `header` at top, `main` grows to fill available space (`flex: 1` or `grid-row`), `footer` at bottom — full viewport height with `min-height: 100dvh`
+- [x] `<header>`: fixed or sticky top, `backdrop-filter: blur(8px)` for frosted-glass effect over scrolling content, appropriate `z-index`, contains logo/title slot on left and icon button cluster on right
+- [x] `<main>`: centered readable column, `max-width: 680px`, horizontal auto margins, `padding-inline: var(--space-md)` for mobile gutters
+- [x] `<nav>` (day navigation): horizontal strip, previous/next day buttons on either side, current day indicator in the centre
+- [x] `<footer>`: minimal, contains version or "Made with devotion" text; `padding: var(--space-sm)`
+- [x] Responsive: ensure readable column stretches to full width on narrow viewports without horizontal overflow
 
 ### 2.5 `styles/components.css` — Reusable UI Elements
 
-- [ ] `.card` — white/surface background, `border-radius: var(--radius-md)`, `padding: var(--space-lg)`, `box-shadow: var(--shadow-sm)`, subtle border
-- [ ] `.btn` base — `display: inline-flex; align-items: center; gap: var(--space-xs)`, padding, `border-radius: var(--radius-sm)`, `cursor: pointer`, `font-size: var(--text-base)`, transition on background and box-shadow
-- [ ] `.btn--primary` — accent background, white text
-- [ ] `.btn--ghost` — transparent background, accent border, accent text
-- [ ] `.btn--icon` — square icon-only button, no visible border, accessible focus ring only; used for 🌞/🌛, 🔔/🔕, ⬇️
-- [ ] `.section-prayer`, `.section-scripture`, `.section-meditation`, `.section-litany` — distinct visual treatments per prayer file section type (e.g. scripture sections have a left border in accent colour)
-- [ ] `.prose` — long-form text styles: paragraph spacing, readable line-length cap, comfortable leading
-- [ ] `.badge` — small pill for streak count display
-- [ ] `.modal` + `.modal-overlay` — centred dialog, semi-opaque overlay, slide-up entrance animation
-- [ ] `.calendar-grid` — CSS grid calendar; 7 columns, day cells are square, completed days get a filled accent dot
-- [ ] `.nav-day` — prev/next navigation strip styles
-- [ ] `.progress-bar` — thin strip at top of header showing percentage progress through 33-day journey
+- [x] `.card` — white/surface background, `border-radius: var(--radius-md)`, `padding: var(--space-lg)`, `box-shadow: var(--shadow-sm)`, subtle border
+- [x] `.btn` base — `display: inline-flex; align-items: center; gap: var(--space-xs)`, padding, `border-radius: var(--radius-sm)`, `cursor: pointer`, `font-size: var(--text-base)`, transition on background and box-shadow
+- [x] `.btn--primary` — accent background, white text
+- [x] `.btn--ghost` — transparent background, accent border, accent text
+- [x] `.btn--icon` — square icon-only button, no visible border, accessible focus ring only; used for 🌞/🌛, 🔔/🔕, ⬇️
+- [x] `.section-prayer`, `.section-scripture`, `.section-meditation`, `.section-litany` — distinct visual treatments per prayer file section type (e.g. scripture sections have a left border in accent colour)
+- [x] `.prose` — long-form text styles: paragraph spacing, readable line-length cap, comfortable leading
+- [x] `.badge` — small pill for streak count display
+- [x] `.modal` + `.modal-overlay` — centred dialog, semi-opaque overlay, slide-up entrance animation
+- [x] `.calendar-grid` — CSS grid calendar; 7 columns, day cells are square, completed days get a filled accent dot
+- [x] `.nav-day` — prev/next navigation strip styles
+- [x] `.progress-bar` — thin strip at top of header showing percentage progress through 33-day journey
 
 ---
 
