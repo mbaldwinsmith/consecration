@@ -8,21 +8,21 @@
 
 Establish the full directory structure and empty-but-valid placeholder files so every import path in later phases resolves without error.
 
-- [ ] Create `styles/` directory
-- [ ] Create `js/core/` directory
-- [ ] Create `js/plugins/` directory
-- [ ] Create `js/modes/` directory
-- [ ] Create `prayers/traditional/` directory
-- [ ] Create `prayers/contemporary/` directory
-- [ ] Create `prayers/lite/` directory
-- [ ] Create `prayers/joseph/` directory
-- [ ] Create `data/` directory
-- [ ] Create `icons/` directory
-- [ ] Create `index.html` — app shell with `<header>`, `<main id="root">`, `<nav>`, `<footer>` landmarks; `<link>` tags for all five CSS files; `<script type="module" src="js/app.js">`; `<link rel="manifest" href="manifest.json">`; `<meta name="theme-color">` and standard PWA meta tags
-- [ ] Create `manifest.json` — name "Consecration", short_name "Consecration", start_url "/", display "standalone", background_color "#ffffff", theme_color "#1a1a2e", icons array referencing icon-192.png, icon-512.png, maskable-512.png
-- [ ] Create `icons/icon-192.png` — 192×192 placeholder icon (simple cross or "C" monogram, deep navy on white)
-- [ ] Create `icons/icon-512.png` — 512×512 version of same icon
-- [ ] Create `icons/maskable-512.png` — 512×512 safe-zone maskable variant with generous padding
+- [x] Create `styles/` directory
+- [x] Create `js/core/` directory
+- [x] Create `js/plugins/` directory
+- [x] Create `js/modes/` directory
+- [x] Create `prayers/traditional/` directory
+- [x] Create `prayers/contemporary/` directory
+- [x] Create `prayers/lite/` directory
+- [x] Create `prayers/joseph/` directory
+- [x] Create `data/` directory
+- [x] Create `icons/` directory
+- [x] Create `index.html` — app shell with `<header>`, `<main id="root">`, `<nav>`, `<footer>` landmarks; `<link>` tags for all five CSS files; `<script type="module" src="js/app.js">`; `<link rel="manifest" href="manifest.json">`; `<meta name="theme-color">` and standard PWA meta tags
+- [x] Create `manifest.json` — name "Consecration", short_name "Consecration", start_url "/", display "standalone", background_color "#ffffff", theme_color "#1a1a2e", icons array referencing icon-192.png, icon-512.png, maskable-512.png
+- [x] Create `icons/icon-192.png` — 192×192 placeholder icon (simple cross or "C" monogram, deep navy on white)
+- [x] Create `icons/icon-512.png` — 512×512 version of same icon
+- [x] Create `icons/maskable-512.png` — 512×512 safe-zone maskable variant with generous padding
 
 ---
 
