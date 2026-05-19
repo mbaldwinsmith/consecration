@@ -57,6 +57,13 @@ main {
 
 /* ===== Day Navigation Strip ===== */
 nav.nav-day {
+  position: sticky;
+  bottom: 0;
+  z-index: 99;
+  background: var(--color-bg-translucent);                              /* fallback */
+  background: color-mix(in srgb, var(--color-bg) 80%, transparent);    /* modern */
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
   display: flex;
   align-items: center;
   justify-content: space-between;
