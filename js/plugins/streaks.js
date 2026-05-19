@@ -25,6 +25,8 @@ function computeStreak(completedDays) {
 function renderCalendar(completedDays) {
   const root = document.getElementById('root');
   if (!root) return;
+
+  document.title = 'Consecration — Calendar';
   root.innerHTML = '';
 
   const completedSet = new Set(Array.isArray(completedDays) ? completedDays : []);

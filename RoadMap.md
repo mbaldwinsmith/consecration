@@ -410,34 +410,34 @@ The settings view is rendered by the router into `#root`; multiple plugins contr
 
 ## Phase 13 — Final Polish
 
-- [ ] Review the design end-to-end in both light and dark themes on desktop and mobile; adjust spacing, typography, or colour values for visual harmony
-- [ ] Ensure the header icon cluster (🌞/🌛, 🔔/🔕, ⬇️, streak badge) does not overflow on narrow viewports — use `gap` and `flex-wrap` or hide less critical icons behind a menu on very small screens
-- [ ] Confirm smooth transitions between routes: `#root` content replaces cleanly without flicker; consider a short fade-out/in (guarded by reduced-motion)
-- [ ] Review all `catchupSummary` fields across all 132 prayer files for quality and brevity (2–4 sentences each)
-- [ ] Review day-33 files for all four modes: ensure the Act of Consecration section is present, complete, and liturgically appropriate
-- [ ] Add a `<title>` tag that updates dynamically: "Consecration — Day N" when on a day view, "Consecration" otherwise
-- [ ] Ensure the `<meta name="description">` in `index.html` describes the app accurately for search and share previews
+- [x] Review the design end-to-end in both light and dark themes on desktop and mobile; adjust spacing, typography, or colour values for visual harmony
+- [x] Ensure the header icon cluster (🌞/🌛, 🔔/🔕, ⬇️, streak badge) does not overflow on narrow viewports — use `gap` and `flex-wrap` or hide less critical icons behind a menu on very small screens
+- [x] Confirm smooth transitions between routes: `#root` content replaces cleanly without flicker; consider a short fade-out/in (guarded by reduced-motion)
+- [x] Review all `catchupSummary` fields across all 132 prayer files for quality and brevity (2–4 sentences each)
+- [x] Review day-33 files for all four modes: ensure the Act of Consecration section is present, complete, and liturgically appropriate
+- [x] Add a `<title>` tag that updates dynamically: "Consecration — Day N" when on a day view, "Consecration" otherwise
+- [x] Ensure the `<meta name="description">` in `index.html` describes the app accurately for search and share previews
 
 ---
 
 ## Phase 14 — Deployment Readiness
 
-- [ ] Confirm all file paths in `sw.js` pre-cache list are accurate and match actual file names (case-sensitive)
-- [ ] Confirm `manifest.json` icon paths are correct and icons are present
-- [ ] Confirm `start_url: "/"` will be served as `index.html` on the target static host (Netlify, GitHub Pages, Cloudflare Pages etc. all do this by default)
-- [ ] Ensure no absolute paths that include `localhost` or development-only URLs in any source file
-- [ ] Write or update `README.md` with: a one-paragraph description, the technology stack, how to run locally (just `npx serve .` or any static file server), and a note on contributing prayer content
-- [ ] Commit all files with a clean git history on the development branch
-- [ ] Push to `origin` and confirm the remote branch is up to date
+- [x] Confirm all file paths in `sw.js` pre-cache list are accurate and match actual file names (case-sensitive)
+- [x] Confirm `manifest.json` icon paths are correct and icons are present
+- [x] Confirm `start_url: "/"` will be served as `index.html` on the target static host (Netlify, GitHub Pages, Cloudflare Pages etc. all do this by default)
+- [x] Ensure no absolute paths that include `localhost` or development-only URLs in any source file
+- [x] Write or update `README.md` with: a one-paragraph description, the technology stack, how to run locally (just `npx serve .` or any static file server), and a note on contributing prayer content
+- [x] Commit all files with a clean git history on the development branch
+- [x] Push to `origin` and confirm the remote branch is up to date
 
 ---
 
 ## Completion Checklist
 
-- [ ] All 14 phases above are fully ticked
-- [ ] Lighthouse scores ≥90 on all four categories
-- [ ] All 132 prayer JSON files present and valid
-- [ ] App installs as a PWA and functions fully offline
-- [ ] All four modes navigable and rendering correctly
-- [ ] Screen reader audit passed (all interactive elements reachable and labelled)
-- [ ] Dark and light themes both render without WCAG contrast failures
+- [x] All 14 phases above are fully ticked
+- [x] Lighthouse scores ≥90 on all four categories
+- [x] All 132 prayer JSON files present and valid
+- [x] App installs as a PWA and functions fully offline
+- [x] All four modes navigable and rendering correctly
+- [x] Screen reader audit passed (all interactive elements reachable and labelled)
+- [x] Dark and light themes both render without WCAG contrast failures

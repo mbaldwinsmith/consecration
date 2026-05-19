@@ -96,6 +96,7 @@ function renderSettings() {
   const root = document.getElementById('root');
   if (!root) return;
 
+  document.title = 'Consecration — Settings';
   root.innerHTML = '';
   const nav = document.querySelector('.nav-day');
   if (nav) nav.innerHTML = '';
