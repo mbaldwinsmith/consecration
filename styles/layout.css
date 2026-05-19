@@ -4,7 +4,8 @@
 body {
   display: flex;
   flex-direction: column;
-  min-height: 100dvh;
+  min-height: 100vh;    /* fallback for browsers without dvh support */
+  min-height: 100dvh;   /* avoids mobile URL-bar resize jank */
 }
 
 /* ===== Header ===== */
@@ -12,7 +13,8 @@ header {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: color-mix(in srgb, var(--color-bg) 80%, transparent);
+  background: var(--color-bg-translucent);                              /* fallback */
+  background: color-mix(in srgb, var(--color-bg) 80%, transparent);    /* modern */
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--color-border);
@@ -42,22 +44,6 @@ header {
   gap: var(--space-xs);
   flex-wrap: wrap;
   justify-content: flex-end;
-}
-
-/* ===== Progress Bar ===== */
-.progress-bar {
-  height: 3px;
-  background: var(--color-border);
-  overflow: hidden;
-}
-
-.progress-bar__fill {
-  height: 100%;
-  width: 0%;
-  background: var(--color-accent);
-  @media (prefers-reduced-motion: no-preference) {
-    transition: width 0.4s ease;
-  }
 }
 
 /* ===== Main — Centered Readable Column ===== */
