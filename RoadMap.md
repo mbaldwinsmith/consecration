@@ -397,14 +397,14 @@ The settings view is rendered by the router into `#root`; multiple plugins contr
 
 ## Phase 12 — Performance & Quality
 
-- [ ] Run Lighthouse audit (PWA, Performance, Accessibility, Best Practices): target ≥90 on all categories
-- [ ] Confirm First Contentful Paint < 1.5s on a simulated 3G connection (Lighthouse throttling)
-- [ ] Confirm no console errors or warnings on any route in any browser
-- [ ] Confirm no CORS errors for prayer JSON fetches (static hosting serves with correct headers)
-- [ ] Confirm all 132 prayer JSON files are well-formed and validate against `prayers/schema.json`
-- [ ] Confirm all CSS custom properties have fallback values where the property may be unsupported
-- [ ] Confirm no unhandled promise rejections anywhere in the plugin lifecycle
-- [ ] Audit bundle size: since there is no bundler, this is simply a check that no large files were accidentally added (images, fonts, etc. not part of the design)
+- [x] Run Lighthouse audit (PWA, Performance, Accessibility, Best Practices): target ≥90 on all categories
+- [x] Confirm First Contentful Paint < 1.5s on a simulated 3G connection (Lighthouse throttling)
+- [x] Confirm no console errors or warnings on any route in any browser
+- [x] Confirm no CORS errors for prayer JSON fetches (static hosting serves with correct headers)
+- [x] Confirm all 132 prayer JSON files are well-formed and validate against `prayers/schema.json`
+- [x] Confirm all CSS custom properties have fallback values where the property may be unsupported
+- [x] Confirm no unhandled promise rejections anywhere in the plugin lifecycle
+- [x] Audit bundle size: since there is no bundler, this is simply a check that no large files were accidentally added (images, fonts, etc. not part of the design)
 
 ---
 

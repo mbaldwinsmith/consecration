@@ -30,7 +30,10 @@ function resolve(hash) {
   for (const route of routes) {
     const params = matchRoute(route.parts, pathParts);
     if (params !== null) {
-      route.handler(params);
+      const result = route.handler(params);
+      if (result instanceof Promise) {
+        result.catch((err) => console.error('[router] unhandled route error:', err));
+      }
       return;
     }
   }
