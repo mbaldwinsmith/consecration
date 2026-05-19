@@ -1,33 +1,22 @@
 {
   "day": 30,
-  "title": "The Interior Life of Mary",
-  "theme": "Mary's soul as the model and school for the consecrated soul",
-  "catchupSummary": "As we draw closer to the Act of Consecration, de Montfort invites us into a deeper understanding of Mary's interior life — the hidden spiritual world of the one who pondered all things in her heart. The consecrated soul does not merely imitate Mary externally; it is drawn into Mary's interior dispositions: her constant recollection of God, her wordless prayer, her maternal attention to the needs of others, and her perfect conformity to the Holy Spirit.",
+  "title": "The Crucifixion and the Royal Road of the Cross",
+  "theme": "Third Week — Knowledge of Jesus Christ",
+  "phase": "week3",
+  "dailyPrayers": ["litany-holy-ghost", "ave-maris-stella", "litany-holy-name", "prayer-to-mary", "o-jesus-living-in-mary"],
+  "catchupSummary": "From Matthew: they crucified Him, and sitting down they watched Him. From the Imitation of Christ: many follow Jesus to the breaking of bread, but few to the drinking of the chalice. Many accompany Him in prosperity, but few in adversity. The royal road is the road of the cross.",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Opening Prayer",
-      "text": "O Holy Spirit, who overshadowed the Virgin Mary and formed Christ in her, I ask You today to draw me into the interior life of the one You formed so perfectly. I want to know not just the outer details of Mary's story — the annunciation, the visitation, the Cross, the Assumption — but the interior dispositions that animated them: her recollection, her silence, her poverty of spirit, her transparency to God's will. Let her soul be a school I enter, not to study from a distance, but to inhabit. Let her virtues become real in me, not as performances I put on, but as the genuine fruits of Your transforming work. This is what de Montfort promised: that the soul consecrated to Mary becomes increasingly interior, increasingly silent, increasingly God-centered, because Mary's spirit is gradually communicated to it. Let that promise begin to be fulfilled in me today. Amen."
-    },
-    {
-      "id": "scripture-1",
+      "id": "reading-scripture",
       "type": "scripture",
-      "reference": "Luke 2:19",
-      "text": "But Mary kept all these things, pondering them in her heart.",
-      "note": "The characteristic posture of Mary's interior life: active, attentive, prayerful reception of all that God does — not passive but richly contemplative."
+      "reference": "Matthew 27:36–44",
+      "text": "And they sat and watched him. And they put over his head his cause written: THIS IS JESUS THE KING OF THE JEWS. Then were crucified with him two thieves: one on the right hand, and one on the left. And they that passed by, blasphemed him, wagging their heads, And saying: Vah, thou that destroyest the temple of God, and in three days dost rebuild it: save thy own self: if thou be the Son of God, come down from the cross. In like manner also the chief priests, with the scribes and ancients, mocking, said: He saved others; himself he cannot save: if he be the king of Israel, let him now come down from the cross, and we will believe him. He trusted in God; let him now deliver him if he will have him; for he said: I am the Son of God. And the selfsame thing the thieves also, that were crucified with him, reproached him with."
     },
     {
-      "id": "meditation",
+      "id": "reading-imitation",
       "type": "meditation",
-      "title": "To Ponder as Mary Pondered",
-      "text": "St. Louis de Montfort describes the interior life of Mary as the most perfect creaturely participation in the divine life that has ever existed. Her soul was a sanctuary — hushed, attentive, suffused with the presence of God. She did not need to manufacture recollection as we do; it was her natural state, the unbroken condition of a heart from which nothing had ever stolen God's place. For de Montfort, the greatest fruit of Total Consecration is the gradual interiorization of Mary's spirit in the consecrated soul. This is what he calls 'living in Mary': not metaphorical language but a genuine spiritual reality — the soul begins to share, by grace and participation, in Mary's characteristic dispositions. What are these dispositions? First: ceaseless reference of all things to God, a constant interior 'nothing for me, everything for You.' Second: maternal attentiveness to the needs of others, the quick compassion of one who notices the wine running out. Third: a love of silence and hiddenness, the preference for the unwitnessed good work over the celebrated one. Fourth: complete conformity to the Holy Spirit, moving exactly as He moves and resting when He rests. The soul that cultivates these dispositions will not need to work hard at the spiritual life — it will have been drawn into the divine current that carries everything effortlessly toward God."
-    },
-    {
-      "id": "closing-prayer",
-      "type": "prayer",
-      "title": "Prayer for Mary's Spirit",
-      "text": "O Mary, I ask for your spirit. Not your external devotions alone, but your interior life. Give me something of your poverty of spirit, your recollection, your silence before God. Give me your habit of pondering — of receiving everything that happens as a message from God's providence, worth turning over in the heart until its grace is fully extracted. Give me your maternal heart, which cannot see need without responding, cannot meet a lost soul without aching to bring it home. Give me above all your conformity to the Holy Spirit — the readiness to be moved wherever He moves and to remain still wherever He is still, with no agenda of my own. Let your spirit become my spirit, not by my own effort but by your gift and the grace of your Son. Amen."
+      "title": "Imitation of Christ — Book II, Chapter 12: Of the Royal Road of the Holy Cross",
+      "text": "This seemeth hard to many, to deny himself, and take up the cross, and follow Jesus. But how much harder will it be, to hear that word of doom, Depart from me, ye cursed, into everlasting fire! For they who now willingly hear and follow the word of the cross, shall not then fear to hear the sentence of eternal damnation. This sign of the cross shall be in the heaven, when the Lord shall come to judgment. Then all the servants of the cross, who during life conformed themselves to the Crucified, shall draw near to Christ their Judge with great confidence.\n\nWhy art thou afraid then to take up the cross, through which thou goest to a kingdom? In the cross is salvation, in the cross is life, in the cross is protection against our enemies, in the cross is infusion of heavenly sweetness, in the cross is strength of mind, in the cross is joy of spirit, in the cross is height of virtue, in the cross is perfection of holiness. There is no salvation of the soul, nor hope of everlasting life, but in the cross.\n\nTake up therefore thy cross, and follow Jesus, and thou shalt go into life everlasting. He went before, bearing His cross, and died for thee on the cross; that thou mightest also bear thy cross, and desire to die on the cross. Because if thou die with Him, thou shalt also live with Him; and if thou share His sufferings, thou shalt also share His glory."
     }
   ]
 }

@@ -1,33 +1,16 @@
 {
   "day": 11,
-  "title": "Purgatory and the Mercy of God",
-  "theme": "The purifying love of God and hope for those being made perfect",
-  "catchupSummary": "Today we contemplate Purgatory — not as a place of dread but as a mystery of God's merciful love for souls who die in His grace but still imperfect. De Montfort's tradition sees in Purgatory the proof of God's determination that nothing impure shall be lost: He purifies even beyond death those souls He has claimed as His own. We pray for the holy souls and examine what we can do now to be purified in this life.",
+  "title": "On the Fervent Amendment of Our Whole Life",
+  "theme": "12 Day Preparation — emptying oneself of the spirit of the world",
+  "phase": "preparation",
+  "dailyPrayers": ["veni-creator", "ave-maris-stella", "magnificat", "glory-be"],
+  "catchupSummary": "From the Imitation of Christ: a soul anxious about perseverance received the answer — do now what you would do. Fervent souls advance most by overcoming what is hardest for them. Commit yourself to the Divine Will.",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Opening Prayer",
-      "text": "O God of all mercy, I praise You today for Your refusal to give up on any soul You have made. You who began a good work will bring it to completion, even if that completion requires the fires of purification beyond this life. I pray today for all the souls in Purgatory — for my family, my friends, for those who have no one to pray for them, and for those most forgotten and most in need. Let the merits of Your Son, offered through the hands of His Mother, be applied to their purification and bring them swiftly to the vision of Your face. And grant me, Lord, the wisdom to begin here what might otherwise await me there: the purification of my inordinate attachments, my pride, my self-will. Amen."
-    },
-    {
-      "id": "scripture-1",
-      "type": "scripture",
-      "reference": "1 Corinthians 3:13-15",
-      "text": "Each man's work will become manifest; for the Day will disclose it, because it will be revealed with fire, and the fire will test what sort of work each one has done. If the work which any man has built on the foundation survives, he will receive a reward. If any man's work is burned up, he will suffer loss, though he himself will be saved, but only as through fire.",
-      "note": "Paul's image of testing fire has long been understood as a scriptural basis for the purification of souls after death."
-    },
-    {
-      "id": "meditation",
+      "id": "reading",
       "type": "meditation",
-      "title": "Love's Fire",
-      "text": "The doctrine of Purgatory is a doctrine of hope, not of fear. It declares that God's mercy extends beyond the moment of death, that He does not discard souls who die imperfect but rather perfects them for union with Himself. The fire of Purgatory is not the fire of punishment in the ordinary sense but the fire of love — the same love that will be the eternal joy of Heaven, but which is painful to souls still marked by attachment to sin. St. Louis de Montfort, who was consumed with zeal for souls, taught his followers to pray earnestly for the holy souls, and to offer their own sufferings and acts of penance in union with the merits of Christ for their relief. Mary, the Mother of Mercy, has a special role in Purgatory: many mystical writers attest that she visits those souls and consoles them, and that her intercession shortens their purification. For those making the Total Consecration, there is a particular reason to contemplate Purgatory: it reminds us that God takes holiness seriously. He will not receive us into His presence with the clutter of our self-love still cluttering our souls. Better to allow that purification to begin now, in cooperation with grace, than to defer it entirely to what awaits beyond death."
-    },
-    {
-      "id": "closing-prayer",
-      "type": "prayer",
-      "title": "Prayer for the Holy Souls",
-      "text": "Eternal rest grant unto them, O Lord, and let perpetual light shine upon them. May they rest in peace. O most gentle Heart of Jesus, ever present in the Blessed Sacrament, ever consumed with burning love for the poor captive souls in Purgatory, have mercy on the souls of Your departed servants. Be not severe in Your judgment but let some drops of Your Precious Blood fall upon them to quench the flames of their purgation. O Mary, Our Lady of Purgatory, spread your mantle of mercy over the souls detained there, especially those for whom I am bound in charity to pray. Obtain for them, and for me, the grace to be purified swiftly and to behold God's face in the fullness of joy. Amen."
+      "title": "Imitation of Christ — Book I, Chapter 25: On the Fervent Amendment of Our Whole Life",
+      "text": "When a certain anxious person, who often times wavered between hope and fear, once overcome with sadness, threw himself upon the ground in prayer, before one of the altars in the Church and thinking these things in his mind, said \"Oh, if I only knew how to persevere,\" that very instant he heard within him, this heavenly answer: \"And if thou didst know this, what would thou do? Do now what you would do, and thou shall be perfectly secure.\" And immediately being consoled, and comforted, he committed himself to the Divine Will, and his anxious thoughts ceased. He no longer wished for curious things; searching to find out what would happen to him, but studied rather to learn what was the acceptable and perfect will of God for the beginning and the perfection of every good work.\n\n\"Hope in the Lord,\" said the Prophet, \"And do all good, and inhabit the land, and thou shall be fed of the riches thereof.\" There is one thing that keeps many back from spiritual progress, and from fervor in amendment namely: the labor that is necessary for the struggle. And assuredly they especially advance beyond others in virtues, who strive the most manfully to overcome the very things which are the hardest and most contrary to them. For there a man does profit more and merit more abundant grace, when he does most to overcome himself and mortify his spirit. All have not, indeed, equal difficulties to overcome and mortify, but a diligent and zealous person will make a greater progress though he have more passions than another, who is well regulated but less fervent in the pursuit of virtues."
     }
   ]
 }

@@ -5,6 +5,7 @@ import * as modeRegistry from '../modes/registry.js';
 export const name = 'plugin:reader';
 
 const dayCache = new Map();
+const prayersCache = new Map();
 let observer = null;
 let stateRef = null;
 let eventsRef = null;
@@ -50,14 +51,31 @@ function clearRoot() {
 
 // ── Fetch ─────────────────────────────────────────────────────────────
 
+async function loadSharedPrayers(mode) {
+  if (!mode.sharedPrayersPath) return null;
+  const path = mode.sharedPrayersPath();
+  if (prayersCache.has(path)) return prayersCache.get(path);
+  try {
+    const res = await fetch(path);
+    if (!res.ok) return null;
+    const data = await res.json();
+    prayersCache.set(path, data);
+    return data;
+  } catch { return null; }
+}
+
 async function fetchDay(modeName, dayNumber) {
   const key = `${modeName}:${dayNumber}`;
   if (dayCache.has(key)) return dayCache.get(key);
   const mode = modeRegistry.get(modeName);
   if (!mode) throw new Error(`Unknown mode: ${modeName}`);
-  const res = await fetch(mode.prayerPath(dayNumber));
+  const [res, sharedPrayers] = await Promise.all([
+    fetch(mode.prayerPath(dayNumber)),
+    loadSharedPrayers(mode),
+  ]);
   if (!res.ok) throw new Error(`HTTP ${res.status} loading day ${dayNumber}`);
   const data = await res.json();
+  data._sharedPrayers = sharedPrayers;
   dayCache.set(key, data);
   return data;
 }
@@ -207,6 +225,21 @@ function renderDay(dayData) {
       el.classList.add('anim-enter');
       article.appendChild(el);
       sectionEls.push(el);
+    }
+  }
+
+  if (dayData.dailyPrayers?.length && dayData._sharedPrayers) {
+    const sep = document.createElement('hr');
+    article.appendChild(sep);
+    for (const key of dayData.dailyPrayers) {
+      const prayer = dayData._sharedPrayers[key];
+      if (!prayer) continue;
+      const el = renderSection(prayer);
+      if (el) {
+        el.classList.add('anim-enter');
+        article.appendChild(el);
+        sectionEls.push(el);
+      }
     }
   }
 

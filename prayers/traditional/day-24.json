@@ -1,33 +1,16 @@
 {
   "day": 24,
-  "title": "The Resurrection and the Glory of Christ",
-  "theme": "Death is swallowed up in victory: the risen Christ and our hope",
-  "catchupSummary": "After the darkness of the Cross, Easter morning blazes. Today we contemplate the Resurrection of Christ — not merely as a past historical event but as the living reality upon which the entire Christian life rests. De Montfort's spirituality, though deeply Passion-centered, is never despairing; it is shot through with Paschal joy because the One to whom we consecrate ourselves is not a dead hero but a living Lord.",
+  "title": "Perfect Devotion: Slavery of Love",
+  "theme": "Second Week — Knowledge of Mary",
+  "phase": "week2",
+  "dailyPrayers": ["litany-holy-ghost", "litany-loreto", "ave-maris-stella", "prayer-to-mary", "rosary-note"],
+  "catchupSummary": "From True Devotion: the most perfect devotion to Our Lady is holy slavery — to give ourselves entirely to her and through her to Jesus. We give her our body and soul, our goods interior and exterior, even the value of our merits and good works, past, present, and to come.",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Opening Prayer",
-      "text": "O Risen Lord Jesus Christ, alleluia! You are alive! The tomb is empty, death is conquered, and the ancient enemy's greatest weapon has been shattered by the power of Your love. I come before You today in Paschal joy, proclaiming with the whole Church what has been true since that first Easter morning: You are risen, and because You are risen, everything is changed. Death is no longer the last word. Sin does not have the final claim. The grave is not the end of the story. Let the joy of Your resurrection penetrate the dark places of my heart today — the places where I have given up hope, where I have accepted defeat, where I have doubted Your power. Speak to me as You spoke to Mary Magdalene in the garden: call me by name. Amen."
-    },
-    {
-      "id": "scripture-1",
-      "type": "scripture",
-      "reference": "1 Corinthians 15:20-22",
-      "text": "But in fact Christ has been raised from the dead, the first fruits of those who have fallen asleep. For as by a man came death, by a man has come also the resurrection of the dead. For as in Adam all die, so also in Christ shall all be made alive.",
-      "note": "Paul's proclamation of the Resurrection as a cosmic event: what Adam broke, Christ has restored and more."
-    },
-    {
-      "id": "meditation",
+      "id": "reading-true-devotion",
       "type": "meditation",
-      "title": "The First Fruits of Glory",
-      "text": "St. Louis de Montfort understood the Resurrection as the destination toward which every aspect of his spirituality pointed. The whole purpose of Total Consecration is ultimately this: to bring souls to the fullness of union with the Risen Christ — which is eternal life. De Montfort was a man of the Cross, but he was not a man of despair; his joy was legendary, his preaching filled with the good news of a God who wins. Paul calls the Risen Christ 'the first fruits of those who have fallen asleep.' First fruits in the Old Testament were an offering that represented and guaranteed the full harvest still to come. Christ's resurrection is the down payment on ours: what He is now in His glorified body, we shall be by His grace. This is not a comfortable sentiment but a staggering promise. The body that suffered, that wept, that hungered and was nailed to wood — this same body, transformed, now sits at the Father's right hand. And our bodies, which suffer and weep and grow old — these same bodies, transformed, will share in that same glory. De Montfort's Total Consecration, properly understood, is an act of eschatological hope: by giving ourselves entirely to Christ through Mary, we are aligning ourselves now with the final destiny that awaits us then. The resurrection is not something that happens to us after death — it begins now, in the grace of consecration."
-    },
-    {
-      "id": "closing-prayer",
-      "type": "prayer",
-      "title": "Easter Prayer",
-      "text": "O Risen Jesus, let Your resurrection be not just a doctrine I hold but a fire that burns in me. Let me live as one who knows death is defeated — not naively, ignoring suffering, but hopefully, knowing that suffering is not the last word. Let me live as one whose future is secure in You, so that no present adversity can steal my peace. I want to be a carrier of the Easter news in whatever corner of the world I inhabit — not by loud proclamation alone but by the quiet evidence of a life that has been touched by the light of an empty tomb. Mary, first witness of the Risen Lord in the tradition of the Church, share with me something of your Paschal joy. Let Alleluia be the undertone of my whole consecrated life. Amen."
+      "title": "True Devotion to the Blessed Virgin Mary, Nos. 152–164: The Perfect Practice of this Devotion",
+      "text": "Of all the means of salvation and sanctification, the most perfect, most sure and most easy is, first of all, to give ourselves entirely to Mary — body and soul, all our natural and supernatural goods, past, present and to come — and to let her act, guide, arrange and dispose of us according to her good pleasure, for the greater glory of God, in time and eternity.\n\nBy this devotion, we place our merits, our graces, our virtues and our good works in the hands of Mary, so that she may keep, increase and adorn them — for she is our universal treasurer. We beg her to clothe us with the merits and virtues of Jesus Christ, and to unite us to Jesus by her means.\n\nWe give Mary all our prayers, fastings, alms, mortifications and sacrifices, saying to her: \"Here is what I give thee, O Mary, to offer to thy Son; guard it, increase it, purify it, adorn it, and present it to him.\" We give her not only the value of our good works, but the right of disposing of them in whatever way she judges best for the glory of God.\n\nThus we give her freely, without constraint, without reserve, all that we hold most dear — our bodies with all their senses, our souls with all their powers, our exterior goods such as houses, furnishings, and money; our interior and spiritual goods, which are our merits, our virtues, and our good works, past, present, and future. In a word, we make our entire consecration: body and soul, goods and merits — nothing excluded.\n\nThe greater part of a true servant of Mary's works and prayers are to be offered to God for this end — the greater glory of Mary and, through her, of Jesus. Their whole heart is given to her entirely, with all its faculties — memory, intellect, and will."
     }
   ]
 }

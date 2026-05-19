@@ -1,33 +1,22 @@
 {
   "day": 32,
-  "title": "The Vigil: Eve of Consecration",
-  "theme": "Keeping watch with Mary on the night before the great gift",
-  "catchupSummary": "Tonight is a vigil — the ancient Christian practice of keeping prayerful watch before a great feast or event. Tomorrow the soul will make the Act of Total Consecration. Tonight is for silence, for the heart's final preparation, for the kind of prayer that goes beyond words. De Montfort recommended making one's consecration on a feast of Our Lady; this vigil meditation prepares the soul for that dawn.",
+  "title": "The Interior Life and Effects of This Consecration",
+  "theme": "Third Week — Knowledge of Jesus Christ",
+  "phase": "week3",
+  "dailyPrayers": ["litany-holy-ghost", "ave-maris-stella", "litany-holy-name", "prayer-to-mary", "o-jesus-living-in-mary"],
+  "catchupSummary": "From the Imitation of Christ: he who knoweth well how to suffer will enjoy the greater peace — the interior man is quickly recollected and quieted. From True Devotion: the effects of this consecration are liberty of spirit, profound humility, union with Jesus, and great peace of soul.",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Vigil Prayer",
-      "text": "O Lord of the night watch, You who neither slumber nor sleep, keep vigil with me tonight. Tomorrow I will make the most complete act of love and surrender I have ever made, and I want to arrive at it wakeful and recollected, not dragged there by habit or pushed by obligation but drawn by love. In these silent hours before the great gift, I ask You to do in my soul what I cannot do for myself: quieten the restlessness, settle the fears, resolve the last hesitations, and fill me with a simple, childlike readiness. Let this night be like the night before Bethlehem — full of a pregnant silence in which something is about to happen that will change everything. Mary, who kept vigil all her life before the mystery she bore, keep vigil with me tonight. Amen."
-    },
-    {
-      "id": "scripture-1",
-      "type": "scripture",
-      "reference": "Proverbs 8:17-21",
-      "text": "I love those who love me, and those who seek me diligently find me. Riches and honor are with me, enduring wealth and prosperity. My fruit is better than gold, even fine gold, and my yield than choice silver. I walk in the way of righteousness, in the paths of justice, endowing with wealth those who love me, and filling their treasuries.",
-      "note": "Wisdom speaking: the soul that perseveres in seeking wisdom — a figure for Mary in the tradition — finds riches beyond all earthly measure."
-    },
-    {
-      "id": "meditation",
+      "id": "reading-imitation",
       "type": "meditation",
-      "title": "On the Threshold",
-      "text": "St. Louis de Montfort compared the soul on the eve of consecration to the disciples in the Upper Room between the Ascension and Pentecost, gathered with Mary in prayer, waiting for the Promise. They did not know exactly what was coming, but they knew who had promised and they trusted. Their prayer was not anxious petition but faithful expectation — an openness to receive whatever God would send. This is the posture de Montfort recommends for the vigil: not straining forward with spiritual ambition, not reviewing one's preparation to see if it was adequate, not manufacturing feelings of devotion. Simply: waiting, trusting, opening. The soul that arrives at the Act of Consecration tomorrow will not be perfect — no soul is. But it will have spent thirty-two days growing in self-knowledge, in love of Mary, in understanding of Christ, and in desire for the gift being offered. That is enough. The rest is grace, and grace has been promised. Tomorrow you will stand at an altar — whether visible or invisible — and give your whole self to God through the hands of His Mother. Tonight, simply be grateful. You were called here. You persevered. Thirty-two days ago you began this journey, and whatever has happened in your soul since then — however imperceptible — is the work of God. He does not call and then withhold the grace to answer."
+      "title": "Imitation of Christ — Book II, Chapter 7: Of Loving Jesus Above All Things",
+      "text": "Blessed is he who appreciateth what it is to love Jesus, and who despiseth himself for the sake of Jesus. We must give up all that we love for the Beloved; for Jesus will be loved alone above all things. The love of creatures is deceitful and unstable; the love of Jesus is trustworthy and enduring. He who cleaveth to a creature shall fall with that which is subject to falling; he who embraceth Jesus shall be made firm for ever.\n\nLove Him then, and keep Him for thy friend, who, when all others leave thee, will not abandon thee, nor allow thee to perish in the end. Whether thou wilt or no, thou must needs be separated from all things at last. Keep therefore close to Jesus in life and in death, and commit thyself to His faithfulness, who, when all fail thee, alone can help thee.\n\nThy Beloved is of such a nature that He will admit of no rival, but will have thy heart alone, and sit on His own throne as King. If thou couldst empty thyself perfectly from all creatures, Jesus would willingly dwell with thee. Whatsoever trust thou hast placed outside Jesus, thou wilt find to be almost entirely lost. Trust not nor lean upon a reed shaken by the wind; for all flesh is grass, and all the glory thereof shall fall as the flower of the grass."
     },
     {
-      "id": "closing-prayer",
-      "type": "prayer",
-      "title": "Night Prayer Before Consecration",
-      "text": "O Mary, the night before the Incarnation you slept in Nazareth unaware of what the morning would bring. The morning brought the archangel, and you said yes, and the world changed forever. Tonight I cannot sleep without some awareness of what tomorrow brings. Tomorrow I say yes — yes to God, through you, with you, in the spirit of your own eternal fiat. Let my 'yes' tomorrow be as total as yours was then. Let it be spoken not in fear but in love, not under compulsion but in freedom, not as a duty but as a gift. Until then, keep watch with me. Let your Immaculate Heart be the vigil lamp that burns through the darkness of my imperfections and lights the way to the morning of my consecration. I love you, Mother. I will see you at dawn. Amen."
+      "id": "reading-true-devotion",
+      "type": "meditation",
+      "title": "True Devotion to the Blessed Virgin Mary, Nos. 257–260: Effects of This Consecration in the Soul",
+      "text": "The first effect of this devotion, when it is faithfully practiced, is that it gives the soul great liberty of spirit — the liberty of the children of God. Since we have given to Mary all our good works and our merits, and have placed ourselves in her hands, she takes care of all our interests; she defends us against the enemies of our salvation; she clothes us with the merits of her Son.\n\nThe second effect of this devotion is that it fills the soul with great confidence in God and in Mary. Since we offer ourselves without reserve to Mary, and through her to Jesus, we have nothing more to fear; we are certain that Mary will not allow anything to happen to us that is not for our greatest good and for the greater glory of God.\n\nThe third effect is that it brings great peace of soul. When we have given everything to Mary — our past sins and failures, our present miseries and temptations, our future uncertainties — we have nothing more to fear, nothing more to trouble us. Mary holds all things in her hands, and she is fully capable of caring for us. We can therefore walk in peace.\n\nThe fourth effect is that it causes a great union of the soul with Jesus Christ. For it is through Mary that Jesus was formed in men, and it is through Mary that He will continue to be formed in men. She is the great means of union between the Creator and the creature."
     }
   ]
 }

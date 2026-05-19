@@ -1,33 +1,16 @@
 {
   "day": 6,
-  "title": "The Enemy of the Soul",
-  "theme": "Knowledge of the devil and his strategies against the soul",
-  "catchupSummary": "The sixth day directs our attention to the devil — the second of the three great enemies identified by de Montfort. Scripture does not permit us to be ignorant of his devices. The soul preparing for Total Consecration must recognize how the devil operates: through pride, through deception, and especially through the corruption of our relationship with God and Mary.",
+  "title": "The Examples of the Holy Fathers",
+  "theme": "12 Day Preparation — emptying oneself of the spirit of the world",
+  "phase": "preparation",
+  "dailyPrayers": ["veni-creator", "ave-maris-stella", "magnificat", "glory-be"],
+  "catchupSummary": "From the Imitation of Christ: the holy Fathers of the desert served God in poverty, labor, fasting, and prayer. Their example of fervor should shame our lukewarmness and rouse us to advance in virtue.",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Opening Prayer",
-      "text": "O Lord God of Hosts, You have not left us defenseless against the ancient enemy of our souls. Your Son came to destroy the works of the devil, and in His victory on the Cross and in the empty tomb, the power of the enemy is broken. Yet he prowls still, seeking whom he may devour, and I confess that I have at times been careless in spiritual combat. Grant me today the sober watchfulness of a soldier who knows the battle is real, armed with faith, prayer, and the protection of the holy angels. Under the mantle of Mary, the Woman whose heel crushes the serpent's head, I take my stand against every spiritual assault. Amen."
-    },
-    {
-      "id": "scripture-1",
-      "type": "scripture",
-      "reference": "1 Peter 5:8-9",
-      "text": "Be sober, be watchful. Your adversary the devil prowls around like a roaring lion, seeking some one to devour. Resist him, firm in your faith, knowing that the same experience of suffering is required of your brotherhood throughout the world.",
-      "note": "Peter's warning calls for vigilance, not fear, grounded in solidarity with the whole Church."
-    },
-    {
-      "id": "meditation",
+      "id": "reading",
       "type": "meditation",
-      "title": "The Roaring Lion and the Woman",
-      "text": "St. Louis de Montfort gives particular attention to the relationship between Mary and the devil. Drawing on the protoevangelium of Genesis — 'I will put enmity between you and the woman' — he teaches that there exists a profound and eternal enmity between Mary and the serpent. Where the devil has power, Mary's presence diminishes it; where Mary is honored and invoked, the devil loses ground. This is not superstition but theology rooted in Scripture. The devil's primary strategy is not crude temptation but subtle deception: he whispers that God is not good, that Mary's intercession is unnecessary, that the spiritual life is too demanding, that a little compromise is harmless. He works most effectively in the shadows, which is why awareness is itself a weapon. De Montfort is careful not to make us fearful of the devil — fear paralyzes — but alert and properly armed. The armor he recommends is the consecration itself: to live in Mary is to live in the one creature who most completely confounds the devil's schemes. The soul hidden in Mary is a soul the devil finds difficult to reach, not because Mary is greater than God, but because she is so perfectly aligned with God's will that her interior life is a kind of sacred space where the enemy's lies find no foothold."
-    },
-    {
-      "id": "closing-prayer",
-      "type": "prayer",
-      "title": "Prayer Against Spiritual Evil",
-      "text": "O God, my shield and my defender, I renounce today all the works of the devil and every foothold I may have given him through sin, pride, or spiritual carelessness. I claim the protection of the Precious Blood of Jesus over my soul, my mind, my will, and my imagination. I ask the intercession of the Holy Angels, especially my guardian angel, to surround me with heavenly protection. Mary, who crushed the serpent's head at the Annunciation when you said 'Let it be done to me according to your word,' extend your mantle over me, that under your protection I may live in the freedom of God's children and resist every deceit of the enemy. Amen."
+      "title": "Imitation of Christ — Book I, Chapter 18: The Examples of the Holy Fathers",
+      "text": "Look upon the lively examples of the holy Fathers in whom shone real perfection and the religious life, and you will see how little it is, and almost nothing that we do. Alas, what is our life when we compare it with theirs? Saints and friends of Christ, they served our Lord in hunger and in thirst, in cold, in nakedness, in labor and in weariness, in watching, in fasting, prayers and holy meditations, and in frequent persecutions and reproaches. Oh, how many grievous tribulations did the Apostles suffer and the Martyrs and Confessors and Virgins, and all the rest who resolved to follow the steps of Christ! For they hated their lives in this world, that they might keep them in life everlasting. Oh what a strict and self-renouncing life the holy Fathers of the desert led! What long and grievous temptations did they bear! How often were they harassed by the enemy, what frequent and fervent prayers did they offer up to God, what rigorous abstinence did they practice!\n\nWhat a valiant contest waged they to subdue their imperfections! What purity and straightforwardness of purpose kept they towards God! By day they labored, and much of the night they spent in prayer; though while they labored, they were far from leaving off mental prayer. They spent all their time profitably. Every hour seemed short to spend with God; and even their necessary bodily refreshment was forgotten in the great sweetness of contemplation. They renounced all riches, dignities, honors and kindred; they hardly took what was necessary for life. It grieved them to serve the body even in its necessity. Accordingly, they were poor in earthly things, but very rich in grace and virtues."
     }
   ]
 }

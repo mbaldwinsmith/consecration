@@ -1,33 +1,16 @@
 {
   "day": 12,
-  "title": "God's Mercy and the Need for a Mediatrix",
-  "theme": "The culmination of self-knowledge: why we need Mary's mediation",
-  "catchupSummary": "The first twelve days conclude with a synthesis: having seen our misery, our sinfulness, our mortality, and our need for purification, we now understand why God in His mercy has given us a Mediatrix. De Montfort teaches that the soul which has truly known itself cries out for help beyond itself, and that Mary is God's answer to that cry — the Mother through whom all grace flows to those who will receive her. This day bridges self-knowledge and the study of Mary.",
+  "title": "The Fervent Amendment — Continued",
+  "theme": "12 Day Preparation — emptying oneself of the spirit of the world",
+  "phase": "preparation",
+  "dailyPrayers": ["veni-creator", "ave-maris-stella", "magnificat", "glory-be"],
+  "catchupSummary": "From the Imitation of Christ: be mindful of your purpose and keep before you the image of the Crucified. It is harder to resist vices than to sweat in bodily labor. Watch over yourself, stir yourself up, and be more violent against yourself — the more so, the more you shall progress.",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Opening Prayer",
-      "text": "Almighty and eternal God, these twelve days of self-examination have laid bare what I truly am apart from Your grace: a creature of dust, wounded by sin, drawn toward earthly things, threatened by spiritual enemies, and standing always before the certainty of death and judgment. I have not done this examination to be crushed but to be made ready. For now I understand as I never quite did before why You have given us a Mediatrix. I am too poor to approach You alone; I need one who is rich with Your grace to take my poverty and offer it in her name. I need a Mother's hands to present my feeble prayers to the throne of Your mercy. Thank You, Lord, for Mary. Thank You for the remedy You prepared before I knew my wound. Amen."
-    },
-    {
-      "id": "scripture-1",
-      "type": "scripture",
-      "reference": "1 Timothy 2:5-6",
-      "text": "For there is one God, and there is one mediator between God and men, the man Christ Jesus, who gave himself as a ransom for all.",
-      "note": "There is one Mediator, Christ; Mary's mediation is entirely derived from and subordinate to His, which is why de Montfort calls Total Consecration the surest path to Jesus."
-    },
-    {
-      "id": "meditation",
+      "id": "reading",
       "type": "meditation",
-      "title": "Why God Gave Us Mary",
-      "text": "St. Louis de Montfort is careful to insist that Mary's mediation does not compete with Christ's. Christ is the one Mediator between God and man; Mary is the Mediatrix under and through Christ, the one through whom He chose to enter the world and continues to distribute His graces. De Montfort's theology is Christocentric at its heart: he recommends Total Consecration to Mary not as a detour away from Christ but as the fastest, surest road to Him. Just as Christ came to us through Mary, so de Montfort teaches that we can most effectively go to Christ through Mary. The twelve days we have just completed have been preparatory: they were designed to empty the soul of self-sufficiency so that it arrives at the feet of Mary not as a proud visitor but as a needy child. The soul that knows its misery clings to a mediatrix as a drowning man clings to a plank. But for de Montfort, this clinging is not weakness — it is wisdom. The soul that throws itself into Mary's arms has understood something the proud soul has not: that we are saved not by our own power but by grace, and that God has willed to distribute that grace through the hands of His Mother. Tomorrow we begin to contemplate who Mary truly is. We come to this study not as admirers of a beautiful creature but as children coming to know their Mother."
-    },
-    {
-      "id": "closing-prayer",
-      "type": "prayer",
-      "title": "Prayer at the Close of the First Week",
-      "text": "O Blessed Virgin Mary, I come to the threshold of your life with the poverty of self-knowledge as my only credential. I have seen, these twelve days, how little I am without God, how many enemies beset my soul, how great a sinner I am, and how short is the time I have to make amends. I come to you not with fine gifts but with empty hands, which is exactly the condition required for you to fill them. Take me, dear Mother, as I am. Lead me, in the days ahead, into deeper knowledge of yourself, of your virtues, and of your Son. I trust that you who led the disciples to the wedding at Cana and said to them 'Do whatever he tells you' will also lead me, through this consecration, to whatever He tells me. Amen."
+      "title": "Imitation of Christ — Book I, Chapter 25 (continued): Keep the Image of the Crucified",
+      "text": "But if thou observest any thing worthy of reproof, beware thou do not the same. And if at any time thou hast done it, labor quickly to amend thyself. As thine eye observeth others, so art thou by others noted again.\n\nHow sweet and pleasant a thing it is, to see brethren fervent and devout, obedient and well-disciplined! How sad and grievous a thing it is, to see them walk disorderly, not applying themselves to that for which they are called! How hurtful a thing it is, when they neglect the purpose of their calling and busy themselves in things not committed to their care!\n\nBe mindful of the purpose thou hast embraced, and set always before thee the image of the Crucified. Good cause thou hast to be ashamed in looking upon the life of Jesus Christ, seeing thou hast not as yet endeavored to conform thyself more unto Him, though thou hast been a long time in the way of God. A religious person that exercizeth himself seriously and devoutly in the most holy life and passion of our Lord, shall there abundantly find whatsoever is profitable and necessary for him, neither shall he need to seek any better thing, besides Jesus. O if Jesus crucified would come into our hearts, how quickly and fully should we be. A man fervent and diligent is prepared for all things.\n\nIt is harder toil to resist vices and passions, than to sweat in bodily labors. He that avoideth not small faults, by little and little falleth into greater. Thou wilt always rejoice in the evening, if thou spend the day profitably. Be watchful over thyself, stir up thyself, warn thyself, and whatsoever becometh of others, neglect not thyself. The more violent thou uses against thyself, the more shalt thou progress. Amen."
     }
   ]
 }

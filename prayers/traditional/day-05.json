@@ -1,33 +1,16 @@
 {
   "day": 5,
-  "title": "Detachment from Earthly Things",
-  "theme": "Holy poverty of spirit and freedom from inordinate attachments",
-  "catchupSummary": "Building on yesterday's recognition of the world's vanity, today we turn to the practice of detachment — the deliberate loosening of the soul's grip on earthly goods. De Montfort teaches that inordinate attachments, however small, can impede the complete gift of self that Total Consecration demands. True freedom is not the absence of possessions but the absence of possessiveness.",
+  "title": "Against Vainglory",
+  "theme": "12 Day Preparation — emptying oneself of the spirit of the world",
+  "phase": "preparation",
+  "dailyPrayers": ["veni-creator", "ave-maris-stella", "magnificat", "glory-be"],
+  "catchupSummary": "From the Imitation of Christ: vainglory is a plague that robs us of heavenly grace. True glory belongs to God alone; we should glory in nothing but our infirmities.",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Opening Prayer",
-      "text": "O Divine Lord, You said that where a man's treasure is, there his heart will be also. I ask You today to search my heart and show me where my treasure truly lies. If I find that I have placed it in comfort, in reputation, in any creature however good, help me gently to loosen that grip and place my treasure in You alone. I do not ask for the grace to despise the good things of Your creation — for they are mirrors of Your beauty — but I ask for the grace never to love them more than I love You, and never to cling to them when You ask them back. Make me free with the freedom of Your children, through the merits of Christ and the intercession of Mary. Amen."
-    },
-    {
-      "id": "scripture-1",
-      "type": "scripture",
-      "reference": "Matthew 6:19-21",
-      "text": "Do not lay up for yourselves treasures on earth, where moth and rust consume and where thieves break in and steal, but lay up for yourselves treasures in heaven, where neither moth nor rust consumes and where thieves do not break in and steal. For where your treasure is, there will your heart be also.",
-      "note": "Christ's invitation to invest in what endures."
-    },
-    {
-      "id": "meditation",
+      "id": "reading",
       "type": "meditation",
-      "title": "The Light Grip",
-      "text": "St. Louis de Montfort speaks of the soul that is entangled in attachments as like a bird with its foot caught in a snare. The snare may be a fine thread — something small and seemingly harmless — but the bird cannot fly while that thread holds. He does not say the thread is evil; he says the entanglement is the problem. The soul that is attached to honors cannot accept humiliation. The soul attached to comfort cannot embrace sacrifice. The soul attached even to spiritual consolations cannot endure the dark night through which God purifies His dearest friends. The practice of detachment is not austerity for its own sake but freedom for a higher love. When we hold earthly goods with a light grip, we do not love them less in their proper place — we simply no longer let them govern our hearts. De Montfort points to Mary as the perfect model: she possessed little, and what little she had — a Son, a home, a small community of disciples — she surrendered entirely to God's will, even at the foot of the Cross. It was precisely this radical freedom that made her the vessel of the Incarnation. What threads still bind your wings today? Offer them to God, not in resentment, but in love."
-    },
-    {
-      "id": "closing-prayer",
-      "type": "prayer",
-      "title": "Act of Offering",
-      "text": "Lord Jesus, I place before You today all the things to which my heart clings: my plans, my comforts, my relationships, my reputation, my health, my future. None of these are evil in themselves, and I thank You for each of them as Your gift. But I offer them all back to You now, holding them as a steward rather than an owner, ready to surrender any of them at Your word. If You ask me to give up what I love, give me also the grace to do so with a willing heart. Mary, Seat of Wisdom, you detached yourself from all things to be the perfect vessel of your Son; pray that I may learn your secret of holy freedom. Amen."
+      "title": "Imitation of Christ — Book III, Chapter 40: Against Vainglory",
+      "text": "Wherefore, but I did know well, how to cast from me all human comfort, either for the sake of devotion, or through the necessity by which I am compelled to seek Thee, because there is no man that can comfort me. Then might I deservedly hope in Thy favor, and rejoice in the gift of a new consolation. Thanks be to Thee from Whom all things proceed, as often as it happens to me. I, indeed, am but vanity, and nothing in Thy sight, an inconstant and weak man. Where, therefore, can I glory, or for what do I desire to be thought of highly?\n\nForsooth of my very nothingness; and this is most vain. Truly vainglory is an evil plague, because it draws away from true glory, and robs us of heavenly grace. For, while a man takes complacency in himself, he displeases Thee; while he wants for human applause, he is deprived of true virtues. But true glory and holy exultation is to glory in Thee, and not in one's self; to rejoice in Thy Name, but not in one's own strength. To find pleasure in no creature, save only for Thy sake. Let Thy Name be praised, not mine; let Thy work be magnified, not mine; let Thy Holy Name be blessed, but let nothing be attributed to me of the praise of men. Thou art my glory; Thou art the exultation of my heart; in Thee, will I glory and rejoice all the day; but for myself, I will glory in nothing but in my infirmities."
     }
   ]
 }

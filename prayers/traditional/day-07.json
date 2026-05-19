@@ -1,33 +1,16 @@
 {
   "day": 7,
-  "title": "The Weakness of the Flesh",
-  "theme": "The third enemy: concupiscence and the disordered passions",
-  "catchupSummary": "Today we examine the third great enemy of salvation that de Montfort identifies: the flesh, with its concupiscence and disordered desires. The flesh is not evil in itself — God made the body good — but wounded nature inclines us toward sensual pleasure, laziness, and self-indulgence over spiritual goods. Honest self-knowledge here is essential preparation for consecration.",
+  "title": "The Holy Fathers — Their Perseverance",
+  "theme": "12 Day Preparation — emptying oneself of the spirit of the world",
+  "phase": "preparation",
+  "dailyPrayers": ["veni-creator", "ave-maris-stella", "magnificat", "glory-be"],
+  "catchupSummary": "From the Imitation of Christ: the holy Fathers were despised by the world but precious to God. Their perseverance in humility, obedience, charity, and patience stands as rebuke to the lukewarmness of our age.",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Opening Prayer",
-      "text": "O Lord Jesus, You took on our flesh and redeemed it from within, sanctifying even the weakness of human nature by Your own experience of hunger, weariness, and suffering. I come before You today acknowledging that my flesh is often at war with my spirit, that what I know to be right I find difficult to do, and what I know to be harmful I find all too easy. Grant me, I pray, not contempt for my body, which You have made and redeemed, but mastery over its disordered inclinations. Let the grace of Your Holy Spirit rule in me what sin has disordered, that body and soul together may serve Your glory. Through the pure and obedient flesh of Mary, who bore You without corruption, hear my prayer. Amen."
-    },
-    {
-      "id": "scripture-1",
-      "type": "scripture",
-      "reference": "Galatians 5:16-17",
-      "text": "But I say, walk by the Spirit, and do not gratify the desires of the flesh. For the desires of the flesh are against the Spirit, and the desires of the Spirit are against the flesh; for these are opposed to each other, to prevent you from doing what you would.",
-      "note": "Paul names the inner conflict that every soul must acknowledge and address."
-    },
-    {
-      "id": "meditation",
+      "id": "reading",
       "type": "meditation",
-      "title": "The War Within",
-      "text": "St. Louis de Montfort does not romanticize the spiritual life. He knows that in addition to the world outside us and the devil who tempts us, there is a third enemy lodged within: our own disordered flesh. Concupiscence — the tendency of our desires toward what is harmful or excessive — is the legacy of Original Sin, the wound within the wound. It does not excuse us, because grace is always available; but it explains why the spiritual life requires effort and vigilance. The great saints did not become saints by pretending this inner war did not exist. They became saints by engaging it honestly, by naming their weaknesses without shame or despair, and by repeatedly returning to God's grace rather than trusting in their own willpower. De Montfort's solution is profoundly practical: place yourself under Mary's care, not as an escape from the struggle, but as a way of bringing every disordered desire under her maternal ordering. Mary, whose every desire was ordered perfectly to God, acts as a kind of purifying channel for the soul that places itself in her hands. Today, look honestly at where the flesh most consistently pulls you away from God. Do not dwell in shame, but in clear-eyed honesty. That clarity is the beginning of freedom."
-    },
-    {
-      "id": "closing-prayer",
-      "type": "prayer",
-      "title": "Prayer for Temperance and Chastity",
-      "text": "Lord God, I confess that I have often given the desires of my flesh more authority than I have given Your law. I have sought comfort when You called me to sacrifice, sought pleasure when You called me to penance, and indulged the body when the spirit needed to be fed. I repent of this inversion and ask for the grace of temperance, that each appetite may be brought into holy order. I ask especially for purity of heart, mind, and body — not a mere external restraint but an interior renewal by Your Holy Spirit. Mary, Mother most pure, intercede for me before your Son that the flesh which was made for eternal life may begin even now to live as befits a temple of the Holy Spirit. Amen."
+      "title": "Imitation of Christ — Book I, Chapter 18 (continued): Their Perseverance",
+      "text": "Outwardly they suffered want, but within they were refreshed with grace and Divine consolation. They were aliens to the world; they seemed as nothing and the world despised them; but they were precious and beloved in the sight of God. They persevered in true humility, they lived in simple obedience, they walked in charity and patience, and so every day they advanced in spirit and gained great favor with God. They were given for example to all religious, and ought more to excite us to advance in good, than the number of lukewarm to induce us to grow remiss. Oh! how great was the fervor of all religious in the beginning of their holy institute! Oh, how great was their devotion in prayer, how great was their zeal for virtue! How vigorous the discipline that was kept up, what reverence and obedience, under the rule of the superior, flourished in all! Their traces that remain still bear witness, that they were truly holy and perfect men who did battle so stoutly, and trampled the world under their feet. Now, he is thought great who is not a transgressor; and who can, with patience, endure what he has undertaken. Ah, the lukewarmness and negligence of our state! that we soon fall away from our first fervor, and are even now tired with life, from slothfulness and tepidity. Oh that advancement in virtue be not quite asleep in thee, who has so often seen the manifold examples of the devout!"
     }
   ]
 }

@@ -1,33 +1,22 @@
 {
   "day": 1,
-  "title": "Beginning the Journey",
-  "theme": "Self-knowledge and the call to consecration",
-  "catchupSummary": "On the first day we take stock of our souls, acknowledging our need for God's grace and Mary's guidance. St. Louis de Montfort teaches that true knowledge of self is the foundation of all holiness. We begin with humility, opening our hearts to the transforming grace of Total Consecration.",
+  "title": "The Beatitudes and the Salt of the Earth",
+  "theme": "12 Day Preparation — emptying oneself of the spirit of the world",
+  "phase": "preparation",
+  "dailyPrayers": ["veni-creator", "ave-maris-stella", "magnificat", "glory-be"],
+  "catchupSummary": "The first twelve days are a preparation period focused on casting off the spirit of the world through penance, mortification, and examination of conscience. Today we read the Beatitudes and Christ's words on salt and light as an entry into that spirit of humility.",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Opening Prayer",
-      "text": "O Lord my God, I come before You at the beginning of this sacred journey, knowing that I am nothing without Your grace. You have called me out of darkness into Your marvelous light, and now I dare to answer that call by seeking to give myself wholly to You through the hands of Your most holy Mother. Grant me the grace to persevere through these thirty-three days of preparation, that I may arrive at the altar of consecration with a heart truly emptied of self and filled with You. Through the intercession of the Blessed Virgin Mary, whom You gave as a mother to all who seek You, strengthen my resolve and enlighten my understanding. Amen."
-    },
-    {
-      "id": "scripture-1",
+      "id": "reading",
       "type": "scripture",
-      "reference": "Psalm 139:1-3, 23-24",
-      "text": "O Lord, thou hast searched me and known me! Thou knowest when I sit down and when I rise up; thou discernest my thoughts from afar. Thou searchest out my path and my lying down, and art acquainted with all my ways. Search me, O God, and know my heart! Try me and know my thoughts! And see if there be any wicked way in me, and lead me in the way everlasting!",
-      "note": "God's complete knowledge of the soul is the starting point of self-examination."
+      "reference": "Matthew 5:1–19",
+      "text": "And seeing the multitudes, he went up into a mountain, and when he was set down, his disciples came unto him. And opening his mouth, he taught them, saying: Blessed are the poor in spirit: for theirs is the kingdom of heaven. Blessed are the meek: for they shall possess the land. Blessed are they that mourn: for they shall be comforted. Blessed are they that hunger and thirst after justice: for they shall have their fill. Blessed are the merciful: for they shall obtain mercy. Blessed are the clean of heart: for they shall see God. Blessed are the peacemakers: for they shall be called children of God. Blessed are they that suffer persecution for justice' sake: for theirs is the kingdom of heaven. Blessed are ye when they shall revile you, and persecute you, and speak all that is evil against you, untruly, for my sake: Be glad and rejoice, for your reward is very great in heaven. For so they persecuted the prophets that were before you. You are the salt of the earth. But if the salt lose its savour, wherewith shall it be salted? It is good for nothing any more but to be cast out, and to be trodden on by men. You are the light of the world. A city seated on a mountain cannot be hid. Neither do men light a candle and put it under a bushel, but upon a candlestick, that it may shine to all that are in the house. So let your light shine before men, that they may see your good works, and glorify your Father who is in heaven. Do not think that I am come to destroy the law, or the prophets. I am not come to destroy, but to fulfill. For amen I say unto you, till heaven and earth pass, one jot, or one tittle shall not pass of the law, till all be fulfilled. He therefore that shall break one of these least commandments, and shall so teach men, shall be called the least in the kingdom of heaven. But he that shall do and teach, he shall be called great in the kingdom of heaven."
     },
     {
-      "id": "meditation",
+      "id": "instruction",
       "type": "meditation",
-      "title": "The Soul Before Its Maker",
-      "text": "St. Louis de Montfort opens his True Devotion to Mary with a profound truth: that the greatest grace God can bestow upon a soul is to bring it to true knowledge of itself. Before we can know Mary, before we can know Jesus as we ought, we must first stand before the mirror of truth and see ourselves as God sees us. This is not a journey into despair, but into honesty — the honesty that sets the soul free. The soul that has never truly examined its miseries is like a sick man who has never consulted a physician; he cannot be healed because he does not know his disease. God, who searched the soul of the Psalmist with love rather than condemnation, invites each of us to this same searching gaze. Let us not shrink from it. In the days ahead we will look into the depths of our own poverty, not to be crushed, but to be made ready for the abundance of grace that God desires to pour through Mary's hands. Begin today simply by being present before God — honest, open, and willing."
-    },
-    {
-      "id": "closing-prayer",
-      "type": "prayer",
-      "title": "Closing Prayer",
-      "text": "Gracious God, You know me better than I know myself. As I begin these thirty-three days of preparation for Total Consecration to Jesus through Mary, I ask only for the grace to see myself clearly and to surrender completely. Take from me every illusion about my own goodness; give me instead the blessed poverty of spirit that opens wide the door of my soul to Your divine life. Mary, gentle Mother and sure guide, take my hand on this journey. Lead me where I cannot lead myself, that when these days are complete I may give to your Son what He desires most: a soul truly abandoned to His love. Amen."
+      "title": "On the Spirit of the World",
+      "text": "Examine your conscience, pray, practice renouncement of your own will; mortification, purity of heart. This purity is the indispensable condition for contemplating God in heaven, to see Him on earth and to know Him by the light of faith. The first part of the preparation should be employed in casting off the spirit of the world which is contrary to that of Jesus Christ. The spirit of the world consists essentially in the denial of the supreme dominion of God; a denial which is manifested in practice by sin and disobedience; thus it is principally opposed to the spirit of Christ, which is also that of Mary.\n\nIt manifests itself by the concupiscence of the flesh, by the concupiscence of the eyes and by the pride of life, and by disobedience to God's laws and the abuse of created things. Its works are: sin in all forms, then all else by which the devil leads to sin; works which bring error and darkness to the mind, and seduction and corruption to the will. Its pomps are the splendor and the charms employed by the devil to render sin alluring in persons, places and things."
     }
   ]
 }

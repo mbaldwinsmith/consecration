@@ -1,33 +1,22 @@
 {
   "day": 20,
-  "title": "The Incarnation: God Becomes Man",
-  "theme": "The mystery of the Word made flesh in Mary's womb",
-  "catchupSummary": "We now begin seven days contemplating Jesus Christ Himself — the ultimate object of our consecration. Total Consecration to Mary is never an end in itself but always a means to Christ. Today we enter the foundational mystery: the Eternal Word, through whom all things were made, becomes a tiny embryo in the womb of the Virgin of Nazareth. This is the greatest event in the history of the universe.",
+  "title": "Second Week: Knowledge of the Blessed Virgin Mary",
+  "theme": "Second Week — Knowledge of Mary",
+  "phase": "week2",
+  "dailyPrayers": ["litany-holy-ghost", "litany-loreto", "ave-maris-stella", "prayer-to-mary", "rosary-note"],
+  "catchupSummary": "We enter the second week, focused on knowledge of the Blessed Virgin Mary. From Luke: the shepherds hasten to find Mary, Joseph, and the infant; Jesus is found in the temple about His Father's business. Mary kept all these things in her heart.",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Opening Prayer",
-      "text": "O Eternal Word of the Father, coequal and coeternal with the Father and the Holy Spirit, who in the fullness of time stooped down from heaven's infinite heights and took to Yourself a human nature in the womb of the Virgin — I adore You in this incomprehensible mystery. You who sustain the universe in existence became dependent on a mother's heartbeat. You who are light from light lay hidden in the darkness of the womb. You who fill all things were contained in nine months by the walls of flesh. This mystery is too great for my mind, but my heart bows before it. Let me receive the grace today of dwelling in Bethlehem's awe, forever undone by the love that drove God to become so small. Amen."
-    },
-    {
-      "id": "scripture-1",
-      "type": "scripture",
-      "reference": "John 1:14",
-      "text": "And the Word became flesh and dwelt among us, full of grace and truth; we have beheld his glory, glory as of the only Son from the Father.",
-      "note": "John's proclamation of the Incarnation in four Greek words — 'the Word became flesh' — is the theological center of the whole Gospel and of de Montfort's spirituality."
-    },
-    {
-      "id": "meditation",
+      "id": "week-theme",
       "type": "meditation",
-      "title": "The Descent of Eternal Wisdom",
-      "text": "St. Louis de Montfort wrote a treatise called The Love of Eternal Wisdom, in which he meditates at length on why the Second Person of the Trinity chose to become human. His answer is deceptively simple: love. Divine Wisdom, seeing the misery and lostness of the humanity He had made and loved, could not remain at a distance. Love always moves toward the beloved. The Incarnation is God's movement toward us — not the tentative movement of a cautious suitor but the total, irrevocable, permanent self-giving of One who knew exactly what He was doing. De Montfort is particularly struck by the role Mary plays in this mystery. God did not descend from Heaven directly; He came through a woman. He spent nine months forming His human body and soul in her body and soul. He was nursed by her, taught to walk by her, listened to her voice before any other human voice. This was not an accident of history but a theological choice: God chose to enter the world through dependence, through relationship, through the mediation of a mother. De Montfort draws a direct line from this original choice to his doctrine of Total Consecration: if Christ chose to come to us through Mary, we most fittingly go to Christ through Mary. The Incarnation is not just a past event — it is the pattern of the whole spiritual life."
+      "title": "Theme for the Second Week: Knowledge of Mary",
+      "text": "During the second week we should employ our prayers and pious acts in asking for a knowledge of the Blessed Virgin, and we should unite all our good works with the intention of obtaining this knowledge. We should meditate on the excellence of her virtues, the grandeur of her privileges, and the influence she exercises over the souls of the predestinate. We should not be astonished or alarmed at the great praises given her in the books we read, nor at the great things that pious authors have said of her greatness.\n\nMary is the masterpiece of God's hands. She is the miracle of His Omnipotence, the great prodigy of His Wisdom, the perfect work of His Goodness. God has done more for her than He has for the angels and men put together. She is the most exalted, after God, in all perfections.\n\nIn order to acquire a knowledge of the Blessed Virgin, we should read and meditate on what the saints have said of her, particularly St. Louis de Montfort in his books on Mary."
     },
     {
-      "id": "closing-prayer",
-      "type": "prayer",
-      "title": "Act of Adoration",
-      "text": "O Word Incarnate, I adore You in this mystery beyond all mysteries: God made man, eternity entered time, the Infinite contained in the finite. I worship You in the manger, in the arms of Your Mother, in the ordinariness of a stable in a tiny town in occupied Judea. I worship You because You chose this: not the throne of Caesar but a feeding trough, not the robes of a king but the swaddling bands of poverty. In this choice You revealed the nature of God's love — a love that empties itself, a love that does not grasp but gives, a love that makes itself small to make room for us. Let me learn from Your Incarnation how to love. And through Mary, who first pondered these things in her heart, let me never cease to be amazed by them. Amen."
+      "id": "reading-scripture",
+      "type": "scripture",
+      "reference": "Luke 2:16–21, 45–52",
+      "text": "And they came with haste; and they found Mary and Joseph, and the infant lying in the manger. And seeing, they understood of the word that had been spoken to them concerning this child. And all that heard, wondered; and at those things that were told them by the shepherds. But Mary kept all these words, pondering them in her heart. And the shepherds returned, glorifying and praising God, for all the things they had heard and seen, as it was told unto them. And after eight days were accomplished, that the child should be circumcised, his name was called Jesus, which was called by the angel, before he was conceived in the womb.\n\nAnd not finding him, they returned into Jerusalem, seeking him. And it came to pass, that, after three days, they found him in the temple, sitting in the midst of the doctors, hearing them, and asking them questions. And all that heard him were astonished at his wisdom and his answers. And seeing him, they wondered. And his mother said to him: Son, why hast thou done so to us? behold thy father and I have sought thee sorrowing. And he said to them: How is it that you sought me? did you not know, that I must be about my father's business? And they understood not the word that he spoke unto them. And he went down with them, and came to Nazareth, and was subject to them. And his mother kept all these words in her heart. And Jesus advanced in wisdom, and age, and grace with God and men."
     }
   ]
 }

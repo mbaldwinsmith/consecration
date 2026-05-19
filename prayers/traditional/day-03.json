@@ -1,33 +1,16 @@
 {
   "day": 3,
-  "title": "The Corruption of Nature",
-  "theme": "Original Sin and its effects on the human soul",
-  "catchupSummary": "Today we reflect on the wound of Original Sin and how it has disordered our nature, darkening our intellect, weakening our will, and inclining us toward evil. De Montfort teaches that understanding this disorder is essential for grasping why we need a Mediatrix. Only by seeing the depth of the wound can we appreciate the fullness of the remedy God has prepared.",
+  "title": "On Judging, Seeking, and the Narrow Gate",
+  "theme": "12 Day Preparation — emptying oneself of the spirit of the world",
+  "phase": "preparation",
+  "dailyPrayers": ["veni-creator", "ave-maris-stella", "magnificat", "glory-be"],
+  "catchupSummary": "Christ warns against judging others while blind to our own faults, urges us to ask and seek from God, and calls us to enter by the narrow gate that leads to life.",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Opening Prayer",
-      "text": "Heavenly Father, I acknowledge before You today the wound that sin has left in my nature. From the moment of conception I inherited the disorder that Adam introduced into the human family — a darkened mind, a weakened will, passions disordered and inclining toward what is harmful. Yet You did not abandon me in this wound but provided a remedy more wonderful than the disease: Your Son, born of a woman, to restore what was lost. Open my eyes today to see clearly both the depth of the wound and the exceeding greatness of Your remedy. Let this knowledge not discourage me but drive me to seek the healing only You can provide, through Jesus and His most holy Mother. Amen."
-    },
-    {
-      "id": "scripture-1",
+      "id": "reading",
       "type": "scripture",
-      "reference": "Romans 5:12, 17-19",
-      "text": "Therefore as sin came into the world through one man and death through sin, and so death spread to all men because all men sinned. If, because of one man's trespass, death reigned through that one man, much more will those who receive the abundance of grace and the free gift of righteousness reign in life through the one man Jesus Christ. Then as one man's trespass led to condemnation for all men, so one man's act of righteousness leads to acquittal and life for all men.",
-      "note": "Paul's parallel between Adam and Christ illuminates both the wound and its healing."
-    },
-    {
-      "id": "meditation",
-      "type": "meditation",
-      "title": "Wounded Nature and Its Remedy",
-      "text": "The great mystery of Original Sin is not simply that Adam sinned, but that his sin wounded the very nature he passed to all his descendants. St. Louis de Montfort meditates deeply on this wounding: our intellect, which was created for truth, now gropes in darkness; our will, which was created for good, now bends easily toward evil; our passions, which were created to serve reason, now rebel against it. This is not the full picture of what we are — we are also made in God's image, redeemed in Christ, capable of great holiness — but it is the honest picture of what we must contend with. De Montfort's genius was to see that precisely because our nature is so disordered, we need a path of consecration that works with this reality rather than pretending otherwise. Mary is the remedy prepared by Divine Wisdom: through her, the disordered nature of Adam was bypassed, and Christ entered the world with an unspoiled nature. Through her, the disordered nature we have inherited can be brought into submission to grace. The wound is real, but the remedy is greater still."
-    },
-    {
-      "id": "closing-prayer",
-      "type": "prayer",
-      "title": "Closing Prayer",
-      "text": "O Jesus, born of the Virgin to undo the work of sin, look with mercy upon the disordered nature I have inherited and the further disorders I have added by my own choices. Where my mind is darkened, be my light; where my will is weakened, be my strength; where my passions rebel, be my peace. I do not ask to be excused from the struggle but to be equipped for it by the power of Your grace. Mary, immaculate and wholly ordered to God, obtain for me a share in that grace which kept you free from disorder, that I too may one day present a nature more and more conformed to your Son. Amen."
+      "reference": "Matthew 7:1–14",
+      "text": "Judge not, that you may not be judged, For with what judgment you judge, you shall be judged: and with what measure you mete, it shall be measured to you again. And why seest thou the mote that is in thy brother's eye; and seest not the beam that is in thy own eye? Or how sayest thou to thy brother: Let me cast the mote out of thy eye; and behold a beam is in thy own eye? Thou hypocrite, cast out first the beam in thy own eye, and then shalt thou see to cast out the mote out of thy brother's eye. Give not that which is holy to dogs; neither cast ye your pearls before swine, lest perhaps they trample them under their feet, and turning upon you, they tear you. Ask, and it shall be given you: seek, and you shall find: knock, and it shall be opened to you. For every one that asketh, receiveth: and he that seeketh, findeth: and to him that knocketh, it shall be opened. Or what man is there among you, of whom if his son shall ask bread, will he reach him a stone? Or if he shall ask him a fish, will he reach him a serpent? If you then being evil, know how to give good gifts to your children: how much more will your Father who is in heaven, give good things to them that ask him? All things therefore whatsoever you would that men should do to you, do you also to them. For this is the law and the prophets. Enter ye in at the narrow gate: for wide is the gate, and broad is the way that leadeth to destruction, and many there are who go in thereat. How narrow is the gate, and strait is the way that leadeth to life: and few there are that find it!"
     }
   ]
 }

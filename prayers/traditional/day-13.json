@@ -1,33 +1,22 @@
 {
   "day": 13,
-  "title": "Mary, Full of Grace",
-  "theme": "The singular grace given to the Immaculate Conception",
-  "catchupSummary": "We now enter seven days of contemplating Mary herself. Today we begin with the salutation of the angel: 'Hail, full of grace.' De Montfort meditates at length on what it means for Mary to be full — not merely rich in grace, but so filled with it that there is no room for sin, no corner occupied by self. Her fullness is the mirror image of our emptiness, and what she received is what she desires to pour out upon those who come to her.",
+  "title": "First Week: Knowledge of Self — Ask, Seek, Knock",
+  "theme": "First Week — Knowledge of Self",
+  "phase": "week1",
+  "dailyPrayers": ["litany-holy-ghost", "litany-loreto", "ave-maris-stella"],
+  "catchupSummary": "We enter the first week, focused on knowledge of self and contrition for sin — performed at the feet of Mary, from whom we hope for light. Today's Scripture: Christ teaches persistent prayer and the certainty that God gives to those who ask.",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Opening Prayer",
-      "text": "O Lord God, in preparing a Mother for Your eternal Son You lavished upon her the fullness of Your grace in a manner never before granted to any creature. You preserved her from Original Sin, You filled her with every virtue, You made her the living Ark of the New Covenant. I praise You for the magnificent gift You made of Mary, and I ask that some portion of the grace she holds in abundance might overflow into my poor soul. Grant me today a greater love for Your Mother, a deeper understanding of the role You have given her, and a heart more fully open to receive through her the graces You desire to give. Amen."
-    },
-    {
-      "id": "scripture-1",
-      "type": "scripture",
-      "reference": "Luke 1:28",
-      "text": "And he came to her and said, 'Hail, full of grace, the Lord is with thee! Blessed art thou among women.'",
-      "note": "The angel's salutation is a theological statement: Mary's name is replaced by her defining characteristic — she is the one full of grace."
-    },
-    {
-      "id": "meditation",
+      "id": "week-theme",
       "type": "meditation",
-      "title": "The Fullness of Mary",
-      "text": "St. Louis de Montfort reflects that when the Angel Gabriel saluted Mary, he did not address her by name but by her spiritual condition: 'full of grace.' This was not a courtesy title but a precise theological statement. Grace is the life of God shared with a creature; to be full of grace is to be filled with God, to have every capacity of the soul occupied by divine life rather than by sin, self-interest, or anything less than God. De Montfort teaches that Mary's fullness of grace is not merely a past historical event but a present spiritual reality: she who was filled with grace at her conception was filled still more at the Annunciation, still more at the Visitation, still more at Bethlehem and Calvary, and now in glory reigns as the one who most perfectly participates in the divine life. This fullness has implications for us. A vessel that is full does not retain its contents for itself — it overflows. Mary's grace overflows to those who come to her with empty vessels. The soul that has emptied itself of self-sufficiency through these days of self-knowledge is precisely the empty vessel that Mary's grace can fill. De Montfort's entire spirituality is built on this logic: our emptiness + Mary's fullness = a capacity for Christ. Come to her today not to admire from a distance but to receive."
+      "title": "Theme for the First Week: Knowledge of Self",
+      "text": "Prayers, examinations, reflection, acts of renouncement of our own will, of contrition for our sins, of contempt of self, all performed at the feet of Mary, for it is from her that we hope for light to know ourselves. It is near her, that we shall be able to measure the abyss of our miseries without despairing.\n\nWe should employ all our pious actions in asking for a knowledge of ourselves and contrition of our sins: and we should do this in a spirit of piety. During this period, we shall consider not so much the opposition that exists between the spirit of Jesus and ours, as the miserable and humiliating state to which our sins have reduced us. Moreover, the True Devotion being an easy, short, sure and perfect way to arrive at that union with Our Lord which is Christlike perfection, we shall enter seriously upon this way, strongly convinced of our misery and helplessness. But how attain this without a knowledge of ourselves?"
     },
     {
-      "id": "closing-prayer",
-      "type": "prayer",
-      "title": "Closing Prayer",
-      "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. O Mary, who received the fullness of grace that you might pour it out upon the world, pour out upon me today the graces most needed for my salvation and sanctification. You know my needs better than I know them myself; present them before your Son with the love of a Mother who desires nothing so much as her children's good. Let your fullness be the remedy for my emptiness, and your holiness the pattern for my conversion. Amen."
+      "id": "reading",
+      "type": "scripture",
+      "reference": "Luke 11:1–10",
+      "text": "And it came to pass, that as he was in a certain place praying, when he ceased, one of his disciples said to him: Lord, teach us to pray, as John also taught his disciples. And he said to them: When you pray, say: Father, hallowed be thy name. Thy kingdom come. Give us this day our daily bread. And forgive us our sins, for we also forgive every one that is indebted to us. And lead us not into temptation.\n\nAnd he said to them: Which of you shall have a friend, and shall go to him at midnight, and shall say to him: Friend, lend me three loaves, Because a friend of mine is come off his journey to me, and I have not what to set before him. And he from within should answer, and say: Trouble me not, the door is now shut, and my children are with me in bed; I cannot rise and give thee. Yet if he shall continue knocking, I say to you, although he will not rise and give him, because he is his friend; yet, because of his importunity, he will rise, and give him as many as he needeth.\n\nAnd I say to you, Ask, and it shall be given you: seek, and you shall find: knock, and it shall be opened to you. For every one that asketh, receiveth; and he that seeketh, findeth; and to him that knocketh, it shall be opened."
     }
   ]
 }

@@ -1,49 +1,28 @@
 {
   "day": 33,
-  "title": "The Act of Total Consecration to Jesus Through Mary",
-  "theme": "The solemn gift of self — total, irrevocable, and full of joy",
-  "catchupSummary": "Thirty-three days of preparation have led to this supreme moment. Today, in union with all the souls who have made this consecration across the centuries, we pronounce the Act of Total Consecration to Jesus through Mary in the spirit of St. Louis de Montfort. We give everything: body, soul, goods, merits, and the very satisfactions and merits of all our good works — past, present, and future — into the hands of Mary, to be disposed of according to her good pleasure for the greater glory of God.",
+  "title": "The Act of Consecration — Day of Completion",
+  "theme": "Third Week — Knowledge of Jesus Christ",
+  "phase": "week3",
+  "dailyPrayers": ["litany-holy-ghost", "ave-maris-stella", "litany-holy-name", "prayer-to-mary", "o-jesus-living-in-mary"],
+  "catchupSummary": "The thirty-three days of preparation are complete. From the Imitation of Christ: approach the altar with humility and burning desire. From True Devotion: this is the moment of total consecration — give yourself entirely to Jesus through Mary. Tomorrow, on a Marian feast day, recite the Act of Consecration.",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Prayer of Final Preparation",
-      "text": "O Eternal and Incarnate Wisdom, O sweetest and most adorable Jesus, true God and true Man — I come before thee on this day of my consecration with a heart trembling with love and gratitude. Thou hast called me across thirty-three days of preparation, and now I stand at the threshold of the act that de Montfort calls 'the surest, easiest, shortest, and most perfect means to become a saint.' I do not come in my own worthiness, for I have none. I come clothed in Mary's merits, standing at her side, asking her to offer me to thee as she herself was offered. Receive me, Lord Jesus, through the hands of thy most holy Mother. Amen."
-    },
-    {
-      "id": "scripture-1",
-      "type": "scripture",
-      "reference": "John 19:26-27",
-      "text": "When Jesus saw his mother, and the disciple whom he loved standing near, he said to his mother, 'Woman, behold, your son!' Then he said to the disciple, 'Behold, your mother!' And from that hour the disciple took her to his own home.",
-      "note": "At the foot of the Cross, Jesus gives Mary to every soul who stands beneath it. The Beloved Disciple 'took her to his own home' — he received her into the very heart of his life. This is what we do today in the Act of Consecration: we take Mary to our own home, into the center of our soul, that she might bring Jesus with her."
-    },
-    {
-      "id": "meditation",
+      "id": "reading-imitation",
       "type": "meditation",
-      "title": "What We Are Giving and What We Are Receiving",
-      "text": "St. Louis de Montfort teaches that the Act of Total Consecration consists in giving everything to Mary — without reservation, without exception, without taking back — so that she might give everything to Jesus. The soul offers: its body and soul, its exterior and interior goods, the merits and satisfactions of all its good works. In exchange, it receives the treasury of Mary's merits, her virtues, her very soul to act as its own.\n\nThis exchange appears, at first glance, to disadvantage the soul. De Montfort anticipates the objection and answers it with characteristic directness: 'Since we give all our merits and satisfactions to Our Lady, we cannot apply them for the souls in purgatory to whom we might wish to give them, nor can we pray for other people.' This is a real sacrifice.\n\nBut consider what we receive in exchange. Mary's merits are incomparably greater than our own. Her love of God is purer, her intention more perfect, her virtue more heroic. When we act through her, our smallest acts are elevated and purified. And she, who loves every soul in Christ as a mother loves a child, will dispose of all we offer her with a wisdom and charity infinitely greater than our own.\n\nDe Montfort also insists that this consecration does not prevent us from praying for others — it transforms the way we do so. We entrust our intercessions to Mary's wisdom, trusting that she will apply our prayers and merits where they can do the most good. We become instruments in her hands rather than independent agents pursuing our own spiritual program.\n\nThis is the deepest logic of Total Consecration: the soul that is most emptied of self-direction is most filled with God. The hand that is most open is most capable of receiving. Today, by making the Act of Consecration, we open our hands completely — and we trust that what fills them will be more than anything we could have grasped for ourselves.\n\nPray the Act slowly, meaningfully, meaning every word."
+      "title": "Imitation of Christ — Book IV, Chapter 11: That the Body of Christ and the Holy Scriptures Are Most Necessary to a Faithful Soul",
+      "text": "O most sweet Lord Jesus, how great is the blessedness of the devout soul which feasteth with Thee in Thy banquet, where there is set before it no other food than Thyself, its only Beloved, most to be desired above all the desires of its heart!\n\nAnd verily it would be sweet to me to pour forth tears from the very depth of my heart in Thy presence, and with the devout Magdalene to wash Thy feet with tears. But where is this devotion? Where the abundant flow of holy tears? Surely in Thy sight and in the sight of Thy holy angels, my whole heart ought to burn and weep for joy. For I have Thee present in the Sacrament, though hidden under another form.\n\nTo look upon Thee in Thine own Divine brightness, mine eyes could not endure; nor could the whole world stand in the splendor of the glory of Thy Majesty. In this, therefore, Thou hast consideration for my weakness, that Thou hidest Thyself in the Sacrament. I truly possess and adore Him whom the angels adore in heaven; I, yet for a while, by faith; they by sight and without a veil. I must be contented with the light of true faith, and walk therein until the day of eternal brightness dawn, and the shadows of figures pass away."
     },
     {
-      "id": "litany-consecration",
-      "type": "litany",
-      "title": "Act of Total Consecration to Jesus Through Mary (after St. Louis de Montfort)",
-      "items": [
-        "I, [Name], a faithless sinner, renew and ratify today in thy hands the vows of my Baptism.",
-        "I renounce forever Satan, his pomps and works; and I give myself entirely to Jesus Christ, the Incarnate Wisdom, to carry my cross after Him all the days of my life.",
-        "And in order that I may be more faithful to Jesus than I have hitherto been, I choose thee this day, O Mary, in the presence of all the heavenly court, for my Mother and Mistress.",
-        "I deliver and consecrate to thee, as thy slave, my body and soul, my goods, both interior and exterior, and even the value of all my good actions, past, present, and future.",
-        "I leave to thee the entire and full right of disposing of me, and all that belongs to me, without exception, according to thy good pleasure, for the greater glory of God.",
-        "In time and in eternity — all is thine.",
-        "O admirable Mother, present me to thy dear Son as His eternal slave, so that as He has redeemed me by thee, by thee He may receive me.",
-        "O Mother of mercy, grant me the grace to obtain the true Wisdom of God.",
-        "And for that end receive me among those whom thou lovest and teachest, whom thou leadest, nourishest, and adoptest as thy children and slaves of love.",
-        "O faithful Virgin, make me in all things so perfect a disciple, imitator, and slave of the Incarnate Wisdom, Jesus Christ thy Son.",
-        "That I may attain, by thine intercession and by thine example, to the fullness of His age on earth and of His glory in Heaven.",
-        "Amen. It is done. All for Jesus, through Mary, with Joseph.",
-        "O Mary, conceived without sin, pray for us who have recourse to thee.",
-        "Saint Joseph, foster-father of Jesus and spouse of Mary, pray for us.",
-        "O Lord Jesus, who has given us Mary as our Mother: we receive her."
-      ]
+      "id": "reading-true-devotion",
+      "type": "meditation",
+      "title": "True Devotion to the Blessed Virgin Mary, Nos. 261–265: The Hour of Consecration",
+      "text": "After having employed twelve days in emptying oneself of the spirit of the world, and twelve days in filling oneself with the spirit of Jesus through the most holy Virgin, we shall consecrate ourselves on the thirty-third day.\n\nWe shall give ourselves entirely to the most holy Virgin, as an instrument in her hands for the greater glory of God. We shall give her our body with all its senses and members; our soul with all its powers; our exterior goods of fortune, whether present or to come; our interior and spiritual goods — the value of our good actions, past, present, and to come.\n\nThis devotion is the surest, easiest, shortest, and most perfect way to go to Jesus and to be united to Him. It is the most perfect renewal of the vows and promises of Holy Baptism. It is the most efficacious means of ensuring the sanctification of our souls and of receiving the fullness of grace.\n\nAfter making this consecration we must have a special devotion for each day — to renew it often, particularly in moments of temptation, and to never perform any voluntary action contrary to the spirit of this consecration: that is, to act at all times as a true child of Mary, in total dependence upon her, for the greater glory of Jesus Christ.\n\nGo, then, to Mary with confidence. Give yourself to her without reserve. Tell her: 'O Mary, I am all thine, and all I have is thine.' And she will give you to Jesus, and Jesus will give you to the Father, and you will be lost in God — which is the one thing necessary."
+    },
+    {
+      "id": "act-of-consecration",
+      "type": "meditation",
+      "title": "Act of Consecration to Jesus Through Mary",
+      "text": "O Eternal and Incarnate Wisdom, O sweetest and most adorable Jesus, true God and true Man — I adore You in the depths of Your love for us, and I adore You dwelling in the womb of Mary. I give You thanks for having lowered Yourself, taking on human flesh in order to set us free.\n\nI acknowledge my unworthiness before Your holy majesty. I have too long offended You by my sins; too long I have followed the spirit of this world. This day I renounce the world entirely, with all its empty allurements, and I consecrate myself completely to You through Your holy Mother.\n\nI choose You this day, O Mary, in the presence of the whole court of heaven, as my Mother, my Queen, and my Advocate. I give and consecrate to you, as your child and servant, my body and soul, my goods both interior and exterior, and the value of all my prayers and good works, past, present, and to come. I leave you the full and complete right to dispose of me and all that belongs to me, without exception, for the greater glory of God, in time and in eternity.\n\nReceive, O gracious Virgin, this little offering of my servitude, in honor of and in union with that subjection which the Eternal Wisdom was pleased to have to you. Present me to your dear Son as His servant, now and at the hour of my death. O Mother, obtain for me from your Son a sincere love of God above all things; a love of neighbor as you yourself love us; the spirit of true humility, recollection, and prayer; and the grace of final perseverance.\n\nAmen.\n\n---\n\nNote: Tomorrow — on a feast day of Our Lady — recite this Act of Consecration aloud, before an image of Our Lady if possible, as the solemn conclusion of your thirty-three days of preparation."
     }
   ]
 }

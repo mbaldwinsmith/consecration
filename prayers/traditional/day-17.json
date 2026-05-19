@@ -1,33 +1,22 @@
 {
   "day": 17,
-  "title": "Mary as Mediatrix of All Graces",
-  "theme": "How God has willed that all graces come through Mary's hands",
-  "catchupSummary": "Today we enter the theological heart of de Montfort's spirituality: the conviction that God has chosen to distribute all graces through the mediation of the Blessed Virgin Mary. This is not a doctrine that diminishes Christ but one that reflects His own choice about how to give Himself to the world — through her, as He first came to us through her. Understanding this deepens both our love for Mary and our confidence in approaching her.",
+  "title": "Of Judgment and the Crafty Steward",
+  "theme": "First Week — Knowledge of Self",
+  "phase": "week1",
+  "dailyPrayers": ["litany-holy-ghost", "litany-loreto", "ave-maris-stella"],
+  "catchupSummary": "From True Devotion: consider the dreadful judgment awaiting those who gave themselves to sin; the sons of this world are wiser than the sons of light. From Luke: the crafty steward who used his master's goods for his own future security — so must we use the goods of grace for eternity.",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Opening Prayer",
-      "text": "Lord Jesus Christ, You who are the Author and Finisher of our faith, You chose to enter this world through the womb of a Virgin and to live for thirty years under her maternal care before beginning your public mission. This was not accidental but providential: You sanctified dependence on Mary by Your own example. I ask You today to help me understand and embrace the role You have given to Your Mother in the economy of salvation. Let my heart be expanded in love for her, knowing that to draw close to her is not to draw away from You but to follow the path You Yourself have shown us. Amen."
-    },
-    {
-      "id": "scripture-1",
-      "type": "scripture",
-      "reference": "John 2:3-5",
-      "text": "When the wine failed, the mother of Jesus said to him, 'They have no wine.' And Jesus said to her, 'O woman, what have you to do with me? My hour has not yet come.' His mother said to the servants, 'Do whatever he tells you.'",
-      "note": "Cana is the paradigm of Mary's mediation: she intercedes with her Son, He responds, and she directs all attention to Him. Her mediation is transparent to Christ."
-    },
-    {
-      "id": "meditation",
+      "id": "reading-true-devotion",
       "type": "meditation",
-      "title": "The Channel of All Graces",
-      "text": "St. Louis de Montfort's most daring theological claim is that God has willed that all graces come to souls through the mediation of Mary. He does not mean that God is unable to act without her — God is omnipotent. He means that in the order of providence, the ordinary means by which God chooses to enrich souls is through the hands of the one through whom He chose to give us His greatest gift. The logic is compelling: if God chose to give us His Son through Mary, why would He not choose to give us everything else through her as well? De Montfort argues that to resist this order is not greater faith but less; it is like a man who insists on climbing in through the window because he distrusts the door God has provided. The scene at Cana illustrates the principle perfectly. The disciples did not have wine; it was Mary who noticed, Mary who interceded, and Mary who directed: 'Do whatever he tells you.' Her mediation was not an obstacle to receiving Christ's power — it was the occasion for it. And note that at the end of the miracle, no one praised Mary; everyone marveled at Jesus. This is always the fruit of true Marian mediation: Christ is glorified, not Mary. She is the aqueduct, not the source; the moon, not the sun."
+      "title": "True Devotion to the Blessed Virgin Mary, No. 228: Of Judgment and the Punishment of Sinners",
+      "text": "They could also meditate on the thought of death: when the soul leaves the body, the frightful solitude and desolation it shall experience; when the soul appears before God, its Judge, after death; the anger of God — a just Judge — against sinners; the severity of His judgment. Finally they could think of hell and the dreadful torments that await the damned. These reflections, made in the spirit of sorrow and contrition, will help greatly in obtaining from God the grace of self-knowledge, sorrow for sin, and a firm purpose of amendment. Let them make a general confession of all their past sins, with great humility and great sorrow, as if they were preparing for death."
     },
     {
-      "id": "closing-prayer",
-      "type": "prayer",
-      "title": "Prayer of Petition Through Mary",
-      "text": "O Mary, Mediatrix of all graces, I bring to you today all the needs of my soul that are too great for me to present alone. The graces I need for conversion, for perseverance, for patience, for purity, for love — I lay them all at your feet and ask you to carry them to your Son. I trust in your maternal knowledge of what I need, and I trust in your intercession before the Heart of Jesus, which can refuse you nothing. Do not let me approach God's throne without your hand in mine; do not let me pray without your pure prayer surrounding my impure one. And when you present my petitions to Jesus, present them as you did at Cana — with the quiet confidence of a Mother who knows her Son's heart. Amen."
+      "id": "reading-scripture",
+      "type": "scripture",
+      "reference": "Luke 16:1–8",
+      "text": "And he said also to his disciples: There was a certain rich man who had a steward: and the same was accused unto him, that he had wasted his goods. And he called him, and said to him: How is it that I hear this of thee? give an account of thy stewardship: for now thou canst be steward no longer. And the steward said within himself: What shall I do, because my lord taketh away from me the stewardship? To dig I am not able; to beg I am ashamed. I know what I will do, that when I shall be removed from the stewardship, they may receive me into their houses. Therefore calling together every one of his lord's debtors, he said to the first: How much dost thou owe my lord? But he said: An hundred barrels of oil. And he said to him: Take thy bill and sit down quickly, and write fifty. Then he said to another: And how much dost thou owe? Who said: An hundred quarters of wheat. He said to him: Take thy bill, and write eighty. And the lord commended the unjust steward, forasmuch as he had done wisely: for the children of this world are wiser in their generation than the children of light."
     }
   ]
 }

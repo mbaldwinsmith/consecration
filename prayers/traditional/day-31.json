@@ -1,33 +1,22 @@
 {
   "day": 31,
-  "title": "Final Purification of the Soul",
-  "theme": "Preparing the soul for the most complete possible self-offering",
-  "catchupSummary": "Two days remain before the Act of Consecration. Today de Montfort calls us to a final, thorough examination of the soul — not the anguished self-examination of the first twelve days, but the calm, hopeful purification of a soul that has grown in self-knowledge and is now ready to receive what the consecration promises. We examine what attachments remain, what fears still hold us back, and what acts of the will are needed for a complete gift.",
+  "title": "The Blessed Sacrament and Perfect Consecration",
+  "theme": "Third Week — Knowledge of Jesus Christ",
+  "phase": "week3",
+  "dailyPrayers": ["litany-holy-ghost", "ave-maris-stella", "litany-holy-name", "prayer-to-mary", "o-jesus-living-in-mary"],
+  "catchupSummary": "From the Imitation of Christ: how great and honorable is the office of a priest! The Eucharist is the sweetest of consolations on earth. From True Devotion: this consecration is the perfect renewal of baptismal vows — we give ourselves entirely to Jesus through the hands of Mary.",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Opening Prayer",
-      "text": "O Holy Spirit, Sanctifier, I ask You today to complete in me the work of purification that You have been doing these thirty-one days. Search the depths of my soul as You alone can, and bring to light whatever still needs to be surrendered, confessed, healed, or offered. I am not asking for perfection before I make my consecration — de Montfort himself teaches that the imperfect are the ones most in need of it. But I ask that my offering tomorrow and the day after be made with maximum generosity, holding back nothing that I am aware of. Show me what I have been afraid to see. Give me the courage to offer what I have been reluctant to offer. And where I cannot yet let go, give me at least the willingness to be willing. Amen."
-    },
-    {
-      "id": "scripture-1",
-      "type": "scripture",
-      "reference": "Psalm 139:23-24",
-      "text": "Search me, O God, and know my heart! Try me and know my thoughts! And see if there be any wicked way in me, and lead me in the way everlasting!",
-      "note": "We return to the opening scripture of the first day, now with thirty-one days of journey behind us. The same prayer sounds different at the end of the journey than at the beginning."
-    },
-    {
-      "id": "meditation",
+      "id": "reading-imitation",
       "type": "meditation",
-      "title": "The Bride Making Ready",
-      "text": "In the Book of Revelation, the Church is depicted as the Bride of Christ making herself ready for the wedding. The tradition of thirty-three days of preparation before the Act of Consecration is a kind of spiritual bridal preparation: the soul is being purified and adorned with virtues, stripped of what does not belong to God, and prepared to give itself irrevocably and joyfully. St. Louis de Montfort describes the state of the soul just before the Act of Consecration as one of the most precious moments in a spiritual life: a moment of heightened awareness of both one's poverty and God's abundance, of both the gravity of what is being offered and the mercy of the One who receives it. On this penultimate day, he invites the soul to make a thorough act of contrition for all sins committed during the thirty-three days of preparation, to resolve to seek the sacrament of Confession if anything grave weighs upon the conscience, and to spend some time in simple, quiet prayer — not asking for anything in particular, but simply resting in God's presence as a bride rests in the presence of her beloved on the eve of the wedding. There is nothing more to do. The preparation has been made. Tomorrow is the vigil; the day after, the great gift. Rest now in the love of the One who has been drawing you here all along."
+      "title": "Imitation of Christ — Book IV, Chapter 2: Of the Great Goodness and Love of God in This Sacrament",
+      "text": "Trusting in Thy goodness and great mercy, I draw near, O Lord, as one sick to the Healer, as one hungry and thirsty to the Fountain of life, as one in need to the King of heaven, as a servant to his Lord. Behold, Thou art Holy of holies, and I am the vilest of sinners! Behold, Thou stoopest down to me, who am not worthy to look up to Thee! Behold, Thou comest to me, Thou willest to be with me, Thou invitest me to Thy table!\n\nO Lord God, how great is Thy goodness which Thou keepest for them that fear Thee! What then is it that Thou bestowest on those who love Thee, and serve Thee with their whole heart? Truly unspeakable is the sweetness of the contemplation of Thee, which Thou bestowest upon them that love Thee. In this most sweet Sacrament Thou hast indeed showed me the sweetness of Thy love, for Thou givest Thyself to me.\n\nO how great and honorable is the dignity of priests, to whom it is given to consecrate the Lord of majesty with holy words, to bless Him with the lips, to hold Him in the hands, to receive Him with their own mouth, and to administer Him to others! O how clean ought those hands to be, how pure that mouth, how holy that body, how unspotted that heart, where the Author of purity so often entereth!"
     },
     {
-      "id": "closing-prayer",
-      "type": "prayer",
-      "title": "Prayer of Final Preparation",
-      "text": "O God, two days remain. I stand before You at the threshold of the most complete act of self-offering a human soul can make, and I am aware of how unworthy I am to make it. But de Montfort reminds me that unworthiness is no reason for delay — it is precisely the reason for consecration. I offer You my unworthiness itself. I offer You my incomplete preparation, my imperfect contrition, my stumbling love. Receive these through Mary's perfect love, and let my imperfect gift be made acceptable in her. Mary, be with me in these final days of preparation. Quiet the noise in me that would distract from what is coming. Prepare my heart as you once prepared the room in Bethlehem, that when Your Son comes to dwell in me through the Act of Consecration, He finds it ready. Amen."
+      "id": "reading-true-devotion",
+      "type": "meditation",
+      "title": "True Devotion to the Blessed Virgin Mary, Nos. 243–254: The Consecration — A Perfect Renewal of Baptism",
+      "text": "This devotion is a most perfect renewal of the vows and promises of Holy Baptism. In Baptism, man ordinarily speaks through his godfather; in this consecration he speaks himself, by his own free choice and deliberate movement. In Baptism, he does not give himself to Mary, or at least not formally; in this consecration he gives himself expressly to Mary. In Baptism, he does not give to God the value of his good works; in this consecration he gives God everything without exception.\n\nThis devotion is a practice of great humility, which God loves above all other virtues. When we consecrate and sacrifice ourselves to Jesus Christ through the hands of Mary, we profess ourselves to be incapable of anything good without Mary, incapable of going to Jesus except through her, incapable of offering Jesus anything except through her hands. We believe that we are more agreeable to God when we offer ourselves to Jesus through Mary than if we offered ourselves directly to Jesus, because we humble ourselves more and honor God more.\n\nWhosoever shall have been filled with the Spirit of Mary — that is, the Spirit of profound humility, ardent charity, lively faith, blind obedience and continual prayer — will receive an abundance of graces from God, which will enable him to work great wonders in the Church."
     }
   ]
 }

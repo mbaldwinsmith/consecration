@@ -1,33 +1,16 @@
 {
   "day": 26,
-  "title": "Christ Present in the Eucharist",
-  "theme": "The Real Presence and the culmination of the Incarnation",
-  "catchupSummary": "The seven days of Christ-centered meditation culminate with the Eucharist — the mystery in which the Incarnate Christ remains present among us until the end of time. De Montfort was a great lover of the Eucharist, seeing in it the continuation of all that we have contemplated this week: the same Christ who was born of Mary, who preached and healed, who suffered and rose, is truly present — Body, Blood, Soul, and Divinity — in every tabernacle in the world.",
+  "title": "Excellence and Privileges of Mary",
+  "theme": "Second Week — Knowledge of Mary",
+  "phase": "week2",
+  "dailyPrayers": ["litany-holy-ghost", "litany-loreto", "ave-maris-stella", "prayer-to-mary", "rosary-note"],
+  "catchupSummary": "From True Devotion: the excellence of Mary — she is the masterpiece of God's hands, full of grace above all creatures, she who crushes the head of the serpent, the Mother of all the living. The week of Mary's knowledge closes — carry her lessons into the final week.",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Opening Prayer",
-      "text": "O Lord Jesus Christ, truly present in the Blessed Sacrament of the Altar — body, blood, soul, and divinity — I adore You. I adore You in every tabernacle in the world, in every Mass being celebrated at this moment, in the Hosts consecrated for the sick and dying, in the perpetual adoration chapels where Your people keep vigil before You. The Incarnation did not end in Bethlehem or Calvary or even the empty tomb; it continues in the Eucharist until the end of time. You are Emmanuel, God-with-us, and the Eucharist is the proof that You meant it forever. Let my consecration to You through Mary deepen my Eucharistic love, for it is here, above all, that I receive what the consecration promises. Amen."
-    },
-    {
-      "id": "scripture-1",
-      "type": "scripture",
-      "reference": "John 6:54-56",
-      "text": "He who eats my flesh and drinks my blood has eternal life, and I will raise him up at the last day. For my flesh is food indeed, and my blood is drink indeed. He who eats my flesh and drinks my blood abides in me, and I in him.",
-      "note": "Christ's unambiguous declaration of Real Presence, which caused many disciples to turn away — and which Peter confirmed with the great profession of faith."
-    },
-    {
-      "id": "meditation",
+      "id": "reading-true-devotion",
       "type": "meditation",
-      "title": "The Eucharist and Total Consecration",
-      "text": "St. Louis de Montfort saw an intimate connection between Eucharistic devotion and Total Consecration to Mary. Both are acts of total reception of Christ: in the Eucharist, we receive His Body and Blood into our bodies; in consecration, we receive His Spirit and grace into our souls. And in both cases, Mary is indispensable. Mary gave Christ His Eucharistic Body: the very flesh and blood He offers us in the sacrament was taken from her. When we receive Communion, we receive what Mary gave. When we go to Communion through Mary — offering our Communion to God through her hands, asking her to receive Christ in us as she received Him in her womb — we unlock a depth of Eucharistic communion that most souls never approach. De Montfort's advice to the consecrated soul is simple and powerful: at every Communion, invite Mary to receive Jesus in you. She who received Him more perfectly than any other creature, she whose interior life was the most perfect possible preparation for His coming, she can prepare your soul for Communion as no other can. She presents you to Him; she presents Him to you; she stands at the altar of every Mass as she stood at Calvary — offering, consenting, magnifying the Lord. The Eucharist is the source and summit of the consecrated life."
-    },
-    {
-      "id": "closing-prayer",
-      "type": "prayer",
-      "title": "Eucharistic Prayer",
-      "text": "O Jesus, hidden in the Blessed Sacrament, I love You. I believe that You are truly present — not as a symbol, not as a memory, but as the living Lord, as fully present as You were in Mary's arms at Bethlehem. I ask forgiveness for every Communion received carelessly, every visit to the Blessed Sacrament omitted through indifference, every genuflection made hastily without awareness of who is present. Give me a Eucharistic heart — a heart that hungers for You in this sacrament, that finds in every tabernacle the center of the universe, that is oriented always toward the altar as toward its true home. Mary, who formed the Eucharistic Christ in her womb and who first gave Him to the world, form Him ever more fully in me. Amen."
+      "title": "True Devotion to the Blessed Virgin Mary, Nos. 12–38: The Excellence and Privileges of Mary",
+      "text": "God has created a world for the dwelling place of His Son. He has chosen the Blessed Virgin as the dwelling place of His Son in time, as He is the dwelling place of His Son in eternity. God the Father gave His only Son to the world only through Mary. Whatever dispositions He had to produce His Son in himself from all eternity, He has communicated them to Mary for the production of His Son in time.\n\nGod has given to Mary, His Mother, a power over souls, over bodies, over all things in heaven and earth — a power so great that if she were not in heaven, it would be greater than any other. Even in heaven, she has a power almost as great as God Himself, for she can obtain for us everything she pleases. If she asks God for something, He grants it; if she commands Him as a son, He obeys her. So great is the power of her intercession that there is no prayer more powerful before God than hers.\n\nOf all the devotions approved by the Church, there is none more ancient, more universal, or more sanctifying than the devotion to Our Lady. All the saints without exception have had a great devotion to the Blessed Virgin. She is truly the Mother of the living and the Mother of the predestinate.\n\nMary is the Paradise of God, the earthly Paradise of the new Adam. In this living paradise — Mary — was planted and grew the tree of life which bore all the fruits of grace for the world, and the tree of the knowledge of good and evil, which gave light to the world. In her was found the most high wisdom of the Most High and the most profound humility; and in her, as in a mirror without spot, was reflected the image of the most Beautiful and most Mighty, the Alpha and Omega, the beginning and the end of all things."
     }
   ]
 }

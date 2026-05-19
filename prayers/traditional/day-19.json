@@ -1,33 +1,16 @@
 {
   "day": 19,
-  "title": "Mary, Mother and Queen",
-  "theme": "Mary's heavenly glory and her queenship over all creation",
-  "catchupSummary": "The seventh and final day of our Marian contemplation draws our eyes upward to Mary in glory. She who was humble on earth is now Queen of Heaven and Earth — not despite her humility but because of it. De Montfort exults in Mary's exaltation as the supreme confirmation that God's ways are not the world's ways: the handmaid is made Queen, the servant is enthroned, the silent pondering heart is proclaimed blessed by all generations.",
+  "title": "The Kingdom of God and the Rich Young Man",
+  "theme": "First Week — Knowledge of Self",
+  "phase": "week1",
+  "dailyPrayers": ["litany-holy-ghost", "litany-loreto", "ave-maris-stella"],
+  "catchupSummary": "From Luke: we must receive the kingdom as little children; the rich young ruler who kept all the commandments but could not renounce his possessions; what is impossible for men is possible with God. The first week closes — have we grown in self-knowledge and contrition?",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Opening Prayer",
-      "text": "O God, who exalted the humble Virgin of Nazareth to the throne of Heaven's Queen, I worship You for the beauty of Your ordering of things. You chose what is lowly and despised in the world — a poor maiden from an insignificant village — and made her the most glorious of all Your creatures, the Queen crowned with twelve stars, the Woman clothed with the sun. I praise You for Mary's glory, because her glory is the triumph of Your grace. And I dare to approach that Queen today not with terror but with filial love, knowing that she who reigns is still the same Mother who said 'Let it be done to me,' and who stands even now in your presence as our advocate and our refuge. Amen."
-    },
-    {
-      "id": "scripture-1",
+      "id": "reading-scripture",
       "type": "scripture",
-      "reference": "Revelation 12:1",
-      "text": "And a great portent appeared in heaven, a woman clothed with the sun, with the moon under her feet, and on her head a crown of twelve stars.",
-      "note": "The Church has always seen in this vision an image of Mary's heavenly glory — the fulfillment of God's promise that the Woman would triumph."
-    },
-    {
-      "id": "meditation",
-      "type": "meditation",
-      "title": "The Queen Who Is a Mother",
-      "text": "St. Louis de Montfort loves to speak of Mary as Queen, and he does not use the title lightly. She is Queen because she is the Mother of the King — a relationship that has always conferred queenship in every royal house. But she is also Queen by her own merits: by the totality of her love, the depths of her suffering, the heights of her holiness. De Montfort does not set the queenship of Mary against her motherhood; for him they are inseparable. She is a Queen whose throne is a mother's lap, whose scepter is a mother's intercession, whose crown was won by a mother's tears. The vision of Revelation shows her clothed with the sun — she is clothed with Christ Himself, radiant with His light — with the moon under her feet, with stars as her crown. Every element of the vision speaks of a glory that is derivative, received, reflected: she shines with Christ's light, she stands above what is mutable, she is crowned with the twelve apostles who preached her Son. Even in her queenship, Mary points beyond herself to God. For de Montfort, this is the ultimate reason to love and honor her: every honor given to Mary returns to God, just as every grace from God passes through her back to souls. The circle of love is complete."
-    },
-    {
-      "id": "closing-prayer",
-      "type": "prayer",
-      "title": "Prayer to Our Lady Queen",
-      "text": "Hail, Holy Queen, Mother of Mercy, our life, our sweetness, and our hope! To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, most gracious advocate, thine eyes of mercy toward us; and after this our exile, show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary. Queen and Mother, look upon this poor soul that has spent these seven days learning your name. I am still only beginning to understand what you are. Lead me forward, through the days of Christ's mysteries that await, and do not let me be content with an understanding of Mary that stops short of the love that de Montfort knew. Amen."
+      "reference": "Luke 18:15–30",
+      "text": "And they brought unto him also infants, that he might touch them. Which when the disciples saw, they rebuked them. But Jesus, calling them together, said: Suffer children to come to me, and forbid them not: for of such is the kingdom of God. Amen, I say to you: Whosoever shall not receive the kingdom of God as a child, shall not enter into it.\n\nAnd a certain ruler asked him, saying: Good master, what shall I do to possess everlasting life? And Jesus said to him: Why dost thou call me good? None is good but God alone. Thou knowest the commandments: Thou shalt not kill: Thou shalt not commit adultery: Thou shalt not steal: Thou shalt not bear false witness: Honour thy father and mother. Who said: All these things have I kept from my youth. Which when Jesus heard, he said to him: Yet one thing is wanting to thee: sell all whatever thou hast, and give to the poor, and thou shalt have treasure in heaven: and come, follow me. He having heard these things, became sorrowful: for he was very rich.\n\nAnd Jesus seeing him become sorrowful, said: How hardly shall they that have riches enter into the kingdom of God! For it is easier for a camel to pass through the eye of a needle, than for a rich man to enter into the kingdom of God. And they that heard it, said: Who then can be saved? He said to them: The things that are impossible with men, are possible with God.\n\nThen Peter said: Behold, we have left all things, and have followed thee. Who said to them: Amen, I say to you, there is no man that hath left house, or parents, or brethren, or wife, or children, for the kingdom of God's sake, Who shall not receive much more in this present time, and in the world to come life everlasting."
     }
   ]
 }

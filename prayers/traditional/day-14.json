@@ -1,33 +1,16 @@
 {
   "day": 14,
-  "title": "Mary's Humility",
-  "theme": "The first and greatest of Mary's virtues: her profound lowliness",
-  "catchupSummary": "De Montfort identifies humility as the foremost of Mary's virtues — the very virtue that attracted God to her and made her the instrument of the Incarnation. Her Magnificat proclaims that God 'regarded the lowliness of his handmaid.' Today we contemplate this radical self-emptying and how Mary's humility is the model and school for our own.",
+  "title": "Of the Obedience of One in Humble Subjection",
+  "theme": "First Week — Knowledge of Self",
+  "phase": "week1",
+  "dailyPrayers": ["litany-holy-ghost", "litany-loreto", "ave-maris-stella"],
+  "catchupSummary": "From the Imitation of Christ: Christ commands us to learn obedience and humility after His own example — He who is the Almighty subjected Himself to man for our sake. The soul that withdraws from obedience withdraws from grace.",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Opening Prayer",
-      "text": "O Lord Jesus, meek and humble of heart, make my heart like Yours. And let me learn that meekness and humility first from Your Mother, who more than any other creature embodied the lowliness that draws the Most High. I confess that pride is the sin most deeply rooted in my nature, the one I am most blind to, the one that takes the most subtle forms. Give me the grace today to see my pride clearly and to ask sincerely for the grace of humility — not the performance of humility that is itself a form of pride, but the genuine self-knowledge that sees how much I depend on God for everything. Mary, who called herself only the handmaid of the Lord, pray that I might learn to call myself nothing more. Amen."
-    },
-    {
-      "id": "scripture-1",
-      "type": "scripture",
-      "reference": "Luke 1:46-50",
-      "text": "And Mary said, 'My soul magnifies the Lord, and my spirit rejoices in God my Savior, for he has regarded the low estate of his handmaiden. For behold, henceforth all generations will call me blessed; for he who is mighty has done great things for me, and holy is his name. And his mercy is on those who fear him from generation to generation.'",
-      "note": "The Magnificat: Mary's humility does not deny the greatness of what God has done; it attributes it entirely to God, not to herself."
-    },
-    {
-      "id": "meditation",
+      "id": "reading",
       "type": "meditation",
-      "title": "The Magnet of Humility",
-      "text": "St. Louis de Montfort writes in The Secret of Mary that humility was the virtue that drew God down from Heaven into Mary's womb. It was not her beauty, though she was beautiful; not her piety, though she was most devout; not even her purity, though she was Immaculate — it was her humility that God found irresistible, because humility is the proper posture of a creature before its Creator. She who said 'I am the handmaid of the Lord' did not merely speak the words; she lived them with every breath. Mary never sought recognition, never competed for honor, never defended her reputation when misunderstood. She received the greatest dignity ever given to a human creature — the motherhood of God — and immediately set out in haste to serve her elderly cousin Elizabeth. This is the pattern of genuine humility: the greater the grace received, the more urgently it moves the soul into service. De Montfort teaches that the surest sign we have received a grace from Mary is that we become, like her, more humble, more hidden, more focused on God's glory than on our own. If our Marian devotion makes us proud or sets us above others in our own estimation, something has gone wrong. True Marian spirituality always bears the fruit of Mary's own spirit: lowliness, service, and silent magnification of God."
-    },
-    {
-      "id": "closing-prayer",
-      "type": "prayer",
-      "title": "Prayer for Humility",
-      "text": "O Mary, who found favor with God by the lowliness of your heart, I beg you to obtain for me a share in your humility. I am proud, and I know it only imperfectly — pride is always the last thing we see clearly in ourselves. But I desire to be humble, and desire is the beginning of grace. Ask your Son to strip away from me all vanity, all seeking of human praise, all tendency to compare myself favorably with others. Ask Him to give me the holy blindness to my own merits that makes room for His. Let me magnify the Lord, as you did, by making myself small. Let all generations call you blessed, and let me disappear into that blessedness, known only to God. Amen."
+      "title": "Imitation of Christ — Book III, Chapter 13: Of the Obedience of One in Humble Subjection, After the Example of Jesus Christ",
+      "text": "My son, he that endeavoreth to withdraw himself from obedience, withdraweth himself from grace; and he who seeketh for himself private benefit, loseth those which are common. He that doth not cheerfully and freely submit himself to his superior, it is a sign that his flesh is not as yet perfectly obedient unto him, but oftentimes kicketh and murmureth against him. Learn thou therefore quickly to submit thyself to thy superior, if thou desire to keep thine own flesh under the yoke. For more speedily is the outward enemy overcome, if the inward man be not laid waste. There is no worse nor more troublesome enemy to the soul than thou art unto thyself, if thou be not well in harmony with the Spirit. It is altogether necessary that thou take up a true contempt for thyself, if thou desire to prevail against flesh and blood. Because as yet thou lovest thyself too inordinately, therefore thou art afraid to resign thyself wholly to the will of others. And yet, what great matter is it, if thou, who art but dust and nothing, subject thyself to a man for God's sake, when I, the Almighty and the Most Highest who created all things of nothing, humbly subjected Myself to man for thy sake?\n\nI became of all men the most humble and the most abject, that thou mightest overcome thy pride with My humility. O dust! learn to be obedient. Learn to humble thyself, thou earth and clay, and to bow thyself down under the feet of all men. Learn to break thine own wishes, and to yield thyself to all subjection."
     }
   ]
 }

@@ -1,33 +1,16 @@
 {
   "day": 23,
-  "title": "The Passion and the Cross",
-  "theme": "The supreme act of love: Christ's sacrifice on Calvary",
-  "catchupSummary": "At the center of all Christian devotion stands the Cross. Today we enter into the mystery of the Passion — the betrayal, the agony in the garden, the scourging, the crowning with thorns, the Way of the Cross, and the three hours of crucifixion. De Montfort teaches that every grace we have ever received was purchased on Calvary, and that no meditation is more transformative than a sustained, loving contemplation of what Christ suffered for love of us.",
+  "title": "The Effects of True Devotion to Mary",
+  "theme": "Second Week — Knowledge of Mary",
+  "phase": "week2",
+  "dailyPrayers": ["litany-holy-ghost", "litany-loreto", "ave-maris-stella", "prayer-to-mary", "rosary-note"],
+  "catchupSummary": "From True Devotion: one of the signs of predestination is a true and filial devotion to Mary. Those who belong to her are truly her children, and she cares for them tenderly — more than any earthly mother. She forms Jesus in the souls of her children.",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Opening Prayer",
-      "text": "O Lord Jesus Christ, I approach the mystery of Your Passion with fear and trembling, for here I encounter not an abstraction but the specific, historical, physical reality of what my sins have cost. You were betrayed by a kiss, abandoned by Your friends, condemned by those who had no authority over You, mocked, scourged, crowned with thorns, made to carry the instrument of Your death, stripped, and nailed. Every wound is a word of love. Every drop of blood is a declaration of the worth God places on a single human soul. Let me not pass through this meditation quickly. Let me stay here long enough for the reality of Your love to pierce the armor of my indifference. Amen."
-    },
-    {
-      "id": "scripture-1",
-      "type": "scripture",
-      "reference": "Isaiah 53:3-5",
-      "text": "He was despised and rejected by men; a man of sorrows, and acquainted with grief; and as one from whom men hide their faces he was despised, and we esteemed him not. Surely he has borne our griefs and carried our sorrows; yet we esteemed him stricken, smitten by God, and afflicted. But he was wounded for our transgressions, he was bruised for our iniquities; upon him was the chastisement that made us whole, and with his stripes we are healed.",
-      "note": "Isaiah's prophecy of the Suffering Servant, written seven centuries before Christ, describes His Passion with uncanny precision."
-    },
-    {
-      "id": "meditation",
+      "id": "reading-true-devotion",
       "type": "meditation",
-      "title": "The Wood of the Cross",
-      "text": "St. Louis de Montfort was a preacher of the Cross. He erected large crosses wherever he preached, led processions of Calvary, and composed hymns and prayers that immersed the soul in the meditation of Christ's suffering. He understood, as the saints always have, that there is no greater school of love than Calvary. The Passion reveals several truths simultaneously. It reveals the gravity of sin: what did God have to endure because we refused to love? It reveals the depth of God's love: to what extremity did He go for the sake of creatures who spat in His face? And it reveals the path of salvation: not by bypassing the Cross but by going through it, as Christ Himself went through it, into resurrection. De Montfort's particular insight is that the soul consecrated to Mary stands with her at the foot of the Cross. It does not observe the Passion from a safe distance but enters into it through Mary's compassion. She who felt every blow, watched every wound, met every step of that terrible road with a mother's anguish — this is the lens through which de Montfort invites us to see Calvary. To pray the Passion through Mary is to feel it more deeply, because her love was more sensitive than ours, and her grief was more pure. Let her compassion become a doorway into the depths of Christ's love."
-    },
-    {
-      "id": "closing-prayer",
-      "type": "prayer",
-      "title": "Prayer Before the Cross",
-      "text": "O Jesus, I look upon Your Cross and I am undone. Every wound tells me something I did not want to know about myself: that this is what my sins cost, that this is how far love will go, that I was worth this to You. I do not know how to respond to such love except to offer You the only thing that matters: my will. I give You my will, Lord — the stubborn, self-serving, fear-full will that has so often turned away from You. Nail it to the Cross with Yours. Let it die there and rise with something more like Your will. Mary of Calvary, you who stood and suffered and did not run — stand with me now in my own small calvaries and teach me not to run from them. Amen."
+      "title": "True Devotion to the Blessed Virgin Mary, Nos. 120–121: Mary Forms Jesus in Her Children",
+      "text": "When the Holy Spirit, her Spouse, finds Mary in a soul, He hastens there and enters there fully, and communicates Himself to that soul abundantly, and to the full extent that that soul makes room for his Spouse. One of the reasons why the Holy Ghost does not now work striking miracles in our souls is that He does not find there a sufficiently great union with His faithful and inseparable Spouse. I say inseparable Spouse, because since that substantial love of the Father and the Son has espoused Mary to produce Jesus Christ, the Head of the elect, and Jesus Christ in the elect, He has never repudiated her, because she has always been fruitful and faithful.\n\nThis devotion is a most perfect means of consecrating oneself to Jesus Christ: for it is Mary who forms the saints. She is the mould made to form and mould the saints. Whoever is cast in this mould is quickly formed and moulded in Jesus Christ, and Jesus Christ in him, at little cost and in a short time, and will become God-like as far as that is possible for a human creature. A true devout of our Lady will be transformed into the likeness of Jesus Christ.  \n\nThe divine Mary is entirely transformed into God, or rather God is entirely in Mary, so much so, that she could be more fitly called God's-mother than God's spouse. She is the living image of God. When one has found Mary, one has found all graces. To know Mary is to know Jesus, and to know Jesus is to know the Father."
     }
   ]
 }

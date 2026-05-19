@@ -1,33 +1,22 @@
 {
   "day": 27,
-  "title": "The Total Consecration: Giving All to Mary",
-  "theme": "The nature and meaning of giving everything to God through Mary",
-  "catchupSummary": "We now enter the final seven days of preparation. Today we contemplate what Total Consecration actually means: the complete gift of everything one is and has — past, present, future; body, soul, spiritual goods, material goods — to God through the hands of Mary. De Montfort insists this is not a pious addition to one's existing spiritual life but a transformation of its entire foundation.",
+  "title": "Third Week: Knowledge of Jesus Christ",
+  "theme": "Third Week — Knowledge of Jesus Christ",
+  "phase": "week3",
+  "dailyPrayers": ["litany-holy-ghost", "ave-maris-stella", "litany-holy-name", "prayer-to-mary", "o-jesus-living-in-mary"],
+  "catchupSummary": "We enter the third and final week, focused on knowledge of Jesus Christ. From True Devotion: Jesus Christ is the last end of all things. He is the Master and Lord whom we serve through Mary. To know Him is to know the Father — and to love Him is eternal life.",
   "sections": [
     {
-      "id": "opening-prayer",
-      "type": "prayer",
-      "title": "Opening Prayer",
-      "text": "O Lord God, You who gave everything in creating us, who gave everything in redeeming us, who give everything in sanctifying us — I desire today to give everything back to You. Not partially, not conditionally, not with a mental reservation about this or that cherished area of my life — but totally, as You gave Yourself to me. I know I cannot do this in my own strength; the very desire to give everything is itself a grace from You. So I ask You to give me the grace to give — the grace to open my hands and release whatever I have been grasping, and to let it all fall into the hands of Your Mother so that she may present it to You perfected by her own love. This is the Total Consecration. Let it begin in earnest today. Amen."
-    },
-    {
-      "id": "scripture-1",
-      "type": "scripture",
-      "reference": "Romans 12:1",
-      "text": "I appeal to you therefore, brethren, by the mercies of God, to present your bodies as a living sacrifice, holy and acceptable to God, which is your spiritual worship.",
-      "note": "Paul's call for total self-offering — the whole person as a living sacrifice — is the theological foundation of Total Consecration."
-    },
-    {
-      "id": "meditation",
+      "id": "week-theme",
       "type": "meditation",
-      "title": "The Logic of Total Gift",
-      "text": "St. Louis de Montfort distinguishes Total Consecration from ordinary acts of Marian devotion. Saying a Rosary is beautiful; wearing a scapular is beautiful; visiting Marian shrines is beautiful. But Total Consecration is something different in kind: it is the giving of one's entire self — not just one's prayers, but one's merits, satisfactions, indulgences, and good works, past, present, and future — into Mary's keeping, to be used by her for the glory of God and the salvation of souls as she sees fit. This is the part that challenges many souls: the surrender of one's spiritual goods. We understand giving our sins and miseries to Mary — they are burdens we gladly lay down. But de Montfort asks us to give also our virtues, our penances, our Masses, our Communions, our merits — everything. Why? Because pride, the most persistent of sins, hides most effectively in our spiritual accomplishments. By placing even our good works in Mary's hands, we strip ourselves of the last prop of self-sufficiency. We stand before God not with our portfolio of spiritual achievements but with Mary's merits laid over our poverty like a garment of grace. This is not spiritual laziness but the deepest act of humility: recognizing that even our best good works are less than God deserves, and that Mary's perfection can supply what we lack."
+      "title": "Theme for the Third Week: Knowledge of Jesus Christ",
+      "text": "During the third week, the prayers and pious exercises of the day should all be employed to ask for a knowledge of Jesus Christ. We should meditate on the mysteries of His life and His holy Incarnation; we should unite all our good works to the intention of obtaining this knowledge.\n\nOf all the forms of devotion, this is the most excellent, the most sublime, the most agreeable to God and to the angels, the most admirable for the saints, the most salutary to us, and the most holy. This consecration is the most perfect means of consecrating ourselves to Jesus Christ, for it is the most perfect means of abandoning ourselves to God.\n\nJesus Christ, our Saviour, true God and true man, ought to be the last end of all our devotions; otherwise, they would be false and deceptive. He is Alpha and Omega, the beginning and the end of all things. We labor, says the Apostle, only to render every man perfect in Jesus Christ; for it is in him alone that all the fullness of the divinity dwells, with all the other fullnesses of graces, virtues, and perfections."
     },
     {
-      "id": "closing-prayer",
-      "type": "prayer",
-      "title": "Prayer of Total Gift",
-      "text": "O Mary, I come to you with full hands and empty hands at once: full of sins and miseries, empty of any real virtue I can call my own. I want to give you everything — not just my failures and weaknesses but also whatever good God has worked in me, that you may present it purified to your Son. Take my prayers and make them worthy. Take my sacrifices and make them fruitful. Take my merits — such as they are — and lay them with your own at the feet of Jesus. And in return, give me your virtues to carry before God: your humility, your faith, your love, your purity. Let this exchange be the beginning of a new life — a life no longer lived for myself but for God, in you, through you, with you. Amen."
+      "id": "reading-true-devotion",
+      "type": "meditation",
+      "title": "True Devotion to the Blessed Virgin Mary, Nos. 61–62: Jesus Christ, Last End of All Things",
+      "text": "It is Jesus Christ alone whom we must aim at and love. He is the perfect means of going to God our Father, and without Him there is no true access to God. He is, in the most perfect sense, the Way, the Truth, and the Life.\n\nSince Jesus Christ is God himself, and is our Saviour, our Mediator, and our Model, He is the sovereign Being in whom all our devotion should center, to whom all our prayers should be addressed, in whom all our actions should be performed, with whom all our sacrifices should be united, and for whom all our good works should be offered. He is the only Way that can lead us to God — by going to Him through Mary — without any danger of error or illusion.\n\nThe devotion which we now teach is not a new devotion. Our Lady has always led souls to Jesus. But the grace to understand and to practice this devotion is a special gift of the latter days, which God has kept in reserve for the remnant who will overcome the world and its spirit and whom He will use to establish the reign of His Son."
     }
   ]
 }
