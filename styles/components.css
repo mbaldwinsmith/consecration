@@ -13,6 +13,7 @@
   align-items: center;
   gap: var(--space-xs);
   padding: var(--space-sm) var(--space-md);
+  min-height: 2.75rem;    /* ≥44px touch target (WCAG 2.5.8 / Apple HIG) */
   border-radius: var(--radius-sm);
   cursor: pointer;
   font-size: var(--text-base);
@@ -21,9 +22,6 @@
   border: 1px solid transparent;
   text-decoration: none;
   line-height: 1.4;
-  @media (prefers-reduced-motion: no-preference) {
-    transition: background-color 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
-  }
 }
 
 .btn:disabled,
@@ -53,16 +51,17 @@
 
 .btn--ghost:hover:not(:disabled),
 .btn--ghost:focus-visible:not(:disabled) {
-  background: color-mix(in srgb, var(--color-accent) 10%, transparent);
+  background: rgba(122, 92, 16, 0.10);                                       /* fallback */
+  background: color-mix(in srgb, var(--color-accent) 10%, transparent);      /* modern */
 }
 
-/* Square icon-only button */
+/* Square icon-only button — 2.75rem = 44px at 16px base */
 .btn--icon {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 2.5rem;
-  height: 2.5rem;
+  width: 2.75rem;
+  height: 2.75rem;
   padding: 0;
   background: transparent;
   border-color: transparent;
@@ -70,13 +69,11 @@
   font-size: var(--text-lg);
   cursor: pointer;
   font-family: inherit;
-  @media (prefers-reduced-motion: no-preference) {
-    transition: background-color 0.15s ease;
-  }
 }
 
 .btn--icon:hover:not(:disabled) {
-  background: color-mix(in srgb, var(--color-text-primary) 8%, transparent);
+  background: rgba(26, 26, 46, 0.08);                                              /* fallback */
+  background: color-mix(in srgb, var(--color-text-primary) 8%, transparent);      /* modern */
 }
 
 /* ===== Prayer Section Types ===== */
@@ -170,9 +167,6 @@
   align-items: center;
   justify-content: center;
   padding: var(--space-md);
-  @media (prefers-reduced-motion: no-preference) {
-    animation: fadeIn 0.2s ease both;
-  }
 }
 
 .modal {
@@ -183,9 +177,6 @@
   width: 100%;
   box-shadow: var(--shadow-md);
   border: 1px solid var(--color-border);
-  @media (prefers-reduced-motion: no-preference) {
-    animation: fadeUp 0.3s ease both;
-  }
 }
 
 .modal h2 {
@@ -327,7 +318,8 @@ article > header h1 {
   align-items: center;
   gap: var(--space-sm);
   padding: var(--space-sm) var(--space-md);
-  background: color-mix(in srgb, var(--color-accent) 12%, var(--color-bg));
+  background: rgba(122, 92, 16, 0.12);                                              /* fallback */
+  background: color-mix(in srgb, var(--color-accent) 12%, var(--color-bg));         /* modern */
   border-bottom: 1px solid var(--color-border);
   font-size: var(--text-sm);
 }
@@ -344,8 +336,8 @@ article > header h1 {
 
 .catchup-banner__dismiss {
   margin-left: auto;
-  width: 1.75rem;
-  height: 1.75rem;
+  width: 2.75rem;
+  height: 2.75rem;
   font-size: var(--text-base);
 }
 
@@ -366,7 +358,8 @@ button.calendar-grid__cell {
 
 button.calendar-grid__cell:hover:not(:disabled),
 button.calendar-grid__cell:focus-visible {
-  background: color-mix(in srgb, var(--color-accent) 12%, transparent);
+  background: rgba(122, 92, 16, 0.12);                                         /* fallback */
+  background: color-mix(in srgb, var(--color-accent) 12%, transparent);        /* modern */
 }
 
 button.calendar-grid__cell--completed {
@@ -395,7 +388,8 @@ button.calendar-grid__cell--completed {
 }
 
 .settings-section--danger {
-  border-color: color-mix(in srgb, #c0392b 30%, var(--color-border));
+  border-color: #c0392b;                                                             /* fallback */
+  border-color: color-mix(in srgb, #c0392b 30%, var(--color-border));               /* modern */
 }
 
 .settings-fieldset {
@@ -464,7 +458,8 @@ button.calendar-grid__cell--completed {
 
 .settings-reset-btn:hover:not(:disabled),
 .settings-reset-btn:focus-visible:not(:disabled) {
-  background: color-mix(in srgb, #c0392b 10%, transparent);
+  background: rgba(192, 57, 43, 0.10);                                           /* fallback */
+  background: color-mix(in srgb, #c0392b 10%, transparent);                     /* modern */
 }
 
 .settings-back {
@@ -481,8 +476,32 @@ button.calendar-grid__cell--completed {
 
 .progress-bar__fill {
   height: 100%;
+  width: 0%;
   background: var(--color-accent);
-  @media (prefers-reduced-motion: no-preference) {
+}
+
+/* ===== Motion-dependent transitions & animations ===== */
+/* Kept as top-level @media blocks for maximum browser compatibility.     */
+/* CSS nesting (@media inside a selector) requires Chrome 112+/Firefox    */
+/* 117+/Safari 16.5+; top-level blocks work in all browsers.              */
+@media (prefers-reduced-motion: no-preference) {
+  .btn {
+    transition: background-color 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  }
+
+  .btn--icon {
+    transition: background-color 0.15s ease;
+  }
+
+  .modal-overlay {
+    animation: fadeIn 0.2s ease both;
+  }
+
+  .modal {
+    animation: fadeUp 0.3s ease both;
+  }
+
+  .progress-bar__fill {
     transition: width 0.4s ease;
   }
 }

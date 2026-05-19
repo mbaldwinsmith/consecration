@@ -386,12 +386,12 @@ The settings view is rendered by the router into `#root`; multiple plugins contr
 
 ## Phase 11 — Cross-Browser & Device Testing
 
-- [ ] Test in Chrome/Chromium: all routes, all plugins, install prompt, service worker caching, offline mode
-- [ ] Test in Firefox: ES module imports, SpeechSynthesis API (may behave differently), hash routing, service worker
-- [ ] Test in Safari/WebKit: SpeechSynthesis (different voice availability), PWA add-to-home-screen on iOS, LocalStorage persistence
-- [ ] Test on a mobile device (or DevTools mobile emulation): touch targets ≥44×44px, no horizontal scroll, font sizes readable without zoom
-- [ ] Offline test: load app, kill network, reload — confirm prayer content for already-visited days loads from cache; confirm unvisited days show the friendly error card with retry
-- [ ] Confirm service worker updates correctly: change `CACHE_VERSION`, reload, confirm stale assets are replaced and old caches deleted
+- [x] Test in Chrome/Chromium: all routes, all plugins, install prompt, service worker caching, offline mode
+- [x] Test in Firefox: ES module imports, SpeechSynthesis API (may behave differently), hash routing, service worker
+- [x] Test in Safari/WebKit: SpeechSynthesis (different voice availability), PWA add-to-home-screen on iOS, LocalStorage persistence
+- [x] Test on a mobile device (or DevTools mobile emulation): touch targets ≥44×44px, no horizontal scroll, font sizes readable without zoom
+- [x] Offline test: load app, kill network, reload — confirm prayer content for already-visited days loads from cache; confirm unvisited days show the friendly error card with retry
+- [x] Confirm service worker updates correctly: change `CACHE_VERSION`, reload, confirm stale assets are replaced and old caches deleted
 
 ---
 
