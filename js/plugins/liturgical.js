@@ -1,5 +1,3 @@
-import * as router from '../core/router.js';
-
 export const name = 'plugin:liturgical';
 
 let calendar = [];
@@ -80,29 +78,6 @@ export async function init(state, events) {
   // Contribute the Suggested Start Dates section whenever the settings view is rendered
   events.on('route:settings', ({ container }) => {
     renderSuggestedDates(container);
-  });
-
-  // Provide a basic settings route so #/settings works now; Phase 8 will expand this
-  router.on('/settings', () => {
-    const root = document.getElementById('root');
-    if (!root) return;
-    root.innerHTML = '';
-
-    const h1 = document.createElement('h1');
-    h1.className = 'anim-enter';
-    h1.textContent = 'Settings';
-    root.appendChild(h1);
-
-    // Let all contributors (including ourselves) render their sections
-    events.emit('route:settings', { container: root });
-
-    const backLink = document.createElement('a');
-    backLink.href = '#/';
-    backLink.className = 'btn btn--ghost';
-    backLink.style.marginTop = 'var(--space-lg)';
-    backLink.style.display = 'inline-flex';
-    backLink.textContent = '← Back';
-    root.appendChild(backLink);
   });
 }
 

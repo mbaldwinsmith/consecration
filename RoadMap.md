@@ -349,12 +349,12 @@ The reader and theme plugins form the visible skeleton of the app.
 
 The settings view is rendered by the router into `#root`; multiple plugins contribute sections to it.
 
-- [ ] Router `#/settings` handler in `reader.js` (or a dedicated `settings.js` plugin): clear `#root`, render a `<main>` with `<h1>Settings</h1>`
-- [ ] Mode selection section: render a `<fieldset>` with `<legend>Consecration Mode</legend>` and a `<label>`/`<input type="radio">` for each registered mode; current mode pre-selected; on change: `state.set(KEYS.MODE, newModeId)`, emit `mode:changed`; navigate back to `#/`
-- [ ] Reminder time section (only rendered if `KEYS.REMINDERS` is true): `<input type="time">` pre-populated with `reminderTime`; on change: update `state.set(KEYS.REMINDER_TIME, value)`, message service worker with updated schedule
-- [ ] Reset progress section: "Reset all progress" button — show a confirmation modal first; on confirm: `state.reset()`, navigate to `#/` (onboarding will show)
-- [ ] Liturgical plugin contributes its "Suggested Start Dates" section here (Phase 6.6)
-- [ ] "Back" link to `#/`
+- [x] Router `#/settings` handler in `reader.js` (or a dedicated `settings.js` plugin): clear `#root`, render a `<main>` with `<h1>Settings</h1>`
+- [x] Mode selection section: render a `<fieldset>` with `<legend>Consecration Mode</legend>` and a `<label>`/`<input type="radio">` for each registered mode; current mode pre-selected; on change: `state.set(KEYS.MODE, newModeId)`, emit `mode:changed`; navigate back to `#/`
+- [x] Reminder time section (only rendered if `KEYS.REMINDERS` is true): `<input type="time">` pre-populated with `reminderTime`; on change: update `state.set(KEYS.REMINDER_TIME, value)`, message service worker with updated schedule
+- [x] Reset progress section: "Reset all progress" button — show a confirmation modal first; on confirm: `state.reset()`, navigate to `#/` (onboarding will show)
+- [x] Liturgical plugin contributes its "Suggested Start Dates" section here (Phase 6.6)
+- [x] "Back" link to `#/`
 
 ---
 
