@@ -362,9 +362,9 @@ The settings view is rendered by the router into `#root`; multiple plugins contr
 
 ### 9.1 `data/liturgical-calendar.json`
 
-- [ ] Create `data/liturgical-calendar.json` with at minimum these entries (all fixed dates): Annunciation (Mar 25), Visitation (May 31), Assumption (Aug 15), Birth of Mary (Sep 8), Our Lady of the Rosary (Oct 7), Presentation of Mary (Nov 21), Immaculate Conception (Dec 8), Our Lady of Guadalupe (Dec 12), Solemnity of Mary (Jan 1), Our Lady of Lourdes (Feb 11), St. Joseph (Mar 19), St. Joseph the Worker (May 1)
-- [ ] Each entry: `{ "feast": "<name>", "month": <1-12>, "day": <1-31> }` — no year field; liturgical.js computes dates for the rolling window dynamically
-- [ ] Verify: load the file, call `getSuggestedStartDates(365)` and confirm it returns correct start dates (feastDate - 33 days) with no off-by-one errors
+- [x] Create `data/liturgical-calendar.json` with at minimum these entries (all fixed dates): Annunciation (Mar 25), Visitation (May 31), Assumption (Aug 15), Birth of Mary (Sep 8), Our Lady of the Rosary (Oct 7), Presentation of Mary (Nov 21), Immaculate Conception (Dec 8), Our Lady of Guadalupe (Dec 12), Solemnity of Mary (Jan 1), Our Lady of Lourdes (Feb 11), St. Joseph (Mar 19), St. Joseph the Worker (May 1)
+- [x] Each entry: `{ "feast": "<name>", "month": <1-12>, "day": <1-31> }` — no year field; liturgical.js computes dates for the rolling window dynamically
+- [x] Verify: load the file, call `getSuggestedStartDates(365)` and confirm it returns correct start dates (feastDate - 33 days) with no off-by-one errors
 
 ---
 
