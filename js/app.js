@@ -12,6 +12,7 @@ import * as reminders from './plugins/reminders.js';
 import * as install from './plugins/install.js';
 import * as liturgical from './plugins/liturgical.js';
 import * as reftagger from './plugins/reftagger.js';
+import * as settings from './plugins/settings.js';
 
 import * as traditional from './modes/traditional.js';
 import * as contemporary from './modes/contemporary.js';
@@ -32,6 +33,7 @@ plugin.register(reminders);
 plugin.register(install);
 plugin.register(liturgical);
 plugin.register(reftagger);
+plugin.register(settings);
 
 await plugin.init(state, events);
 router.init();

@@ -30,6 +30,7 @@ const SHELL_ASSETS = [
   '/js/plugins/reader.js',
   '/js/plugins/reftagger.js',
   '/js/plugins/reminders.js',
+  '/js/plugins/settings.js',
   '/js/plugins/streaks.js',
   '/js/plugins/theme.js',
   '/manifest.json',
