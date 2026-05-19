@@ -11,5 +11,4 @@ export function prayerPath(day) {
 export async function init(state, events) {
   register({ name, label, totalDays, prayerPath });
   events.emit('mode:registered', { name });
-  console.log(`[${name}] registered`);
 }
