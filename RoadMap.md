@@ -370,17 +370,17 @@ The settings view is rendered by the router into `#root`; multiple plugins contr
 
 ## Phase 10 — Accessibility Hardening
 
-- [ ] Run a full audit with a screen reader (or simulate with `aria-*` inspection in DevTools Accessibility tree): confirm all buttons have meaningful `aria-label`, all headings are in correct hierarchy (`h1 → h2 → h3`), no skipped heading levels
-- [ ] Keyboard navigation audit: tab through every interactive element on every route; confirm logical tab order, no focus traps except inside modals, modals return focus to trigger on close
-- [ ] Calendar grid keyboard: arrow keys move between cells, Enter/Space selects, focus management correct after navigation
-- [ ] Day navigation buttons: `aria-label="Previous day"` / `"Next day"` (not just icon text)
-- [ ] "Complete Day" button: `aria-pressed` or `aria-disabled` reflects current state
-- [ ] Audio controls: `aria-label` updates dynamically ("Play narration" ↔ "Pause narration"); `aria-live="polite"` region in `#root` announces playback status
-- [ ] Progress bar: `<progress value="12" max="33" aria-label="Day 12 of 33">` or equivalent ARIA
-- [ ] Confirm `prefers-reduced-motion` disables all CSS animations and transitions — test by enabling the OS/browser setting
-- [ ] Verify WCAG AA contrast in light and dark themes for all text/background combinations (use browser DevTools contrast checker or axe-core)
-- [ ] No content conveyed by colour alone: streak counter, completed day indicators, and catch-up banners all have text labels not just colour
-- [ ] Add `<meta name="viewport" content="width=device-width, initial-scale=1">` in `index.html` if not already present (required for accessible mobile zoom)
+- [x] Run a full audit with a screen reader (or simulate with `aria-*` inspection in DevTools Accessibility tree): confirm all buttons have meaningful `aria-label`, all headings are in correct hierarchy (`h1 → h2 → h3`), no skipped heading levels
+- [x] Keyboard navigation audit: tab through every interactive element on every route; confirm logical tab order, no focus traps except inside modals, modals return focus to trigger on close
+- [x] Calendar grid keyboard: arrow keys move between cells, Enter/Space selects, focus management correct after navigation
+- [x] Day navigation buttons: `aria-label="Previous day"` / `"Next day"` (not just icon text)
+- [x] "Complete Day" button: `aria-pressed` or `aria-disabled` reflects current state
+- [x] Audio controls: `aria-label` updates dynamically ("Play narration" ↔ "Pause narration"); `aria-live="polite"` region in `#root` announces playback status
+- [x] Progress bar: `<progress value="12" max="33" aria-label="Day 12 of 33">` or equivalent ARIA
+- [x] Confirm `prefers-reduced-motion` disables all CSS animations and transitions — test by enabling the OS/browser setting
+- [x] Verify WCAG AA contrast in light and dark themes for all text/background combinations (use browser DevTools contrast checker or axe-core)
+- [x] No content conveyed by colour alone: streak counter, completed day indicators, and catch-up banners all have text labels not just colour
+- [x] Add `<meta name="viewport" content="width=device-width, initial-scale=1">` in `index.html` if not already present (required for accessible mobile zoom)
 
 ---
 

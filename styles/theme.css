@@ -18,6 +18,9 @@
   --color-accent: #7a5c10;
   --color-accent-hover: #5d4509;
 
+  /* Text on accent background: white on dark gold → contrast ~5.9:1 ✓ (AA) */
+  --color-on-accent: #ffffff;
+
   /* Border */
   --color-border: #d4c9b8;
 
@@ -44,6 +47,9 @@
   --color-accent: #d4a843;
   --color-accent-hover: #e8bf5a;
 
+  /* Text on accent background: dark navy on bright gold → contrast ~8.9:1 ✓ (AA + AAA) */
+  --color-on-accent: #0f0f1a;
+
   /* Border */
   --color-border: #2e2e4a;
 
@@ -62,6 +68,7 @@
     --color-text-secondary: #a8a0b8;
     --color-accent: #d4a843;
     --color-accent-hover: #e8bf5a;
+    --color-on-accent: #0f0f1a;
     --color-border: #2e2e4a;
     --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.30), 0 1px 2px rgba(0, 0, 0, 0.20);
     --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.40), 0 2px 4px rgba(0, 0, 0, 0.24);

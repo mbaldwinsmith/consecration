@@ -33,6 +33,9 @@
   /* Shadow tokens */
   --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.06);
   --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.10), 0 2px 4px rgba(0, 0, 0, 0.06);
+
+  /* Text colour for use on the accent background (passes WCAG AA in both themes) */
+  --color-on-accent: #ffffff;
 }
 
 /* ===== Modern CSS Reset ===== */

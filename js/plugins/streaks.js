@@ -121,6 +121,10 @@ function renderCalendar(completedDays) {
   container.appendChild(backLink);
 
   root.appendChild(container);
+
+  // Move keyboard focus to the first day cell so arrow-key navigation works immediately
+  const firstCell = slots.find(s => s !== null);
+  if (firstCell) firstCell.focus();
 }
 
 export async function init(state, events) {

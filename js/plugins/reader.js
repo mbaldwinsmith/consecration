@@ -242,7 +242,7 @@ function renderError(dayNumber, modeName) {
 
   const card = document.createElement('div');
   card.className = 'card';
-  const h2 = document.createElement('h2');
+  const h2 = document.createElement('h1');
   h2.textContent = `Unable to load Day ${dayNumber}`;
   const p = document.createElement('p');
   p.className = 'prose';

@@ -8,6 +8,22 @@ let stateRef = null;
 let eventsRef = null;
 let settingsBtn = null;
 
+function trapFocus(modal) {
+  const selector = 'button:not([disabled]), [href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+  modal.addEventListener('keydown', (e) => {
+    if (e.key !== 'Tab') return;
+    const focusable = Array.from(modal.querySelectorAll(selector));
+    if (!focusable.length) { e.preventDefault(); return; }
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (e.shiftKey) {
+      if (document.activeElement === first) { e.preventDefault(); last.focus(); }
+    } else {
+      if (document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+}
+
 function messageServiceWorker(data) {
   if (!navigator.serviceWorker) return;
   navigator.serviceWorker.ready
@@ -56,6 +72,7 @@ function showConfirmModal(message, onConfirm) {
   modal.append(h2, p, actions);
   overlay.appendChild(modal);
   document.body.appendChild(overlay);
+  trapFocus(modal);
   cancelBtn.focus();
 
   overlay.addEventListener('click', (e) => {
