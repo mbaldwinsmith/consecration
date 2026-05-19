@@ -28,6 +28,26 @@ function isTodayCompleted(completedDays) {
   return Array.isArray(completedDays) && completedDays.includes(getToday());
 }
 
+// ── Route Fade ────────────────────────────────────────────────────────
+
+function fadeOutRoot() {
+  const root = document.getElementById('root');
+  if (!root || !window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+    return Promise.resolve();
+  }
+  root.setAttribute('data-fading', '');
+  return new Promise((r) => setTimeout(r, 150));
+}
+
+function clearRoot() {
+  const root = document.getElementById('root');
+  if (!root) return null;
+  root.removeAttribute('data-fading');
+  if (observer) { observer.disconnect(); observer = null; }
+  root.innerHTML = '';
+  return root;
+}
+
 // ── Fetch ─────────────────────────────────────────────────────────────
 
 async function fetchDay(modeName, dayNumber) {
@@ -161,11 +181,10 @@ function renderDayNav(day) {
 // ── Render Day ────────────────────────────────────────────────────────
 
 function renderDay(dayData) {
-  const root = document.getElementById('root');
+  const root = clearRoot();
   if (!root) return;
 
-  if (observer) { observer.disconnect(); observer = null; }
-  root.innerHTML = '';
+  document.title = `Consecration — Day ${dayData.day}`;
 
   const completedDays = stateRef.get(KEYS.COMPLETED_DAYS);
   const article = document.createElement('article');
@@ -235,10 +254,10 @@ function renderDay(dayData) {
 // ── Error View ────────────────────────────────────────────────────────
 
 function renderError(dayNumber, modeName) {
-  const root = document.getElementById('root');
+  const root = clearRoot();
   if (!root) return;
-  if (observer) { observer.disconnect(); observer = null; }
-  root.innerHTML = '';
+
+  document.title = 'Consecration';
 
   const card = document.createElement('div');
   card.className = 'card';
@@ -275,12 +294,13 @@ async function showDay(dayNumber) {
 // ── Onboarding ────────────────────────────────────────────────────────
 
 function renderOnboarding() {
-  const root = document.getElementById('root');
+  const root = clearRoot();
   if (!root) return;
-  if (observer) { observer.disconnect(); observer = null; }
+
+  document.title = 'Consecration';
+
   const nav = document.querySelector('.nav-day');
   if (nav) nav.innerHTML = '';
-  root.innerHTML = '';
 
   const modes = modeRegistry.all();
   const currentMode = stateRef.get(KEYS.MODE) || 'mode:traditional';
@@ -328,10 +348,14 @@ function renderOnboarding() {
 
 async function handleRoute(params = {}) {
   const startDate = stateRef.get(KEYS.START_DATE);
+  const fadePromise = fadeOutRoot();
+
   if (!startDate) {
+    await fadePromise;
     renderOnboarding();
     return;
   }
+
   let day;
   if (params.n !== undefined) {
     const n = parseInt(params.n, 10);
@@ -339,7 +363,17 @@ async function handleRoute(params = {}) {
   } else {
     day = computeCurrentDay(startDate);
   }
-  await showDay(day);
+
+  const modeName = stateRef.get(KEYS.MODE) || 'mode:traditional';
+  const fetchPromise = fetchDay(modeName, day).catch((err) => ({ __error: true, err }));
+  const [result] = await Promise.all([fetchPromise, fadePromise]);
+
+  if (result?.__error) {
+    console.error('[plugin:reader] failed to load day:', result.err);
+    renderError(day, modeName);
+  } else {
+    renderDay(result);
+  }
 }
 
 // ── Plugin Lifecycle ──────────────────────────────────────────────────

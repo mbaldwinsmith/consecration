@@ -91,6 +91,8 @@ async function fetchDaySummary(dayNumber) {
 async function renderCatchup() {
   const root = document.getElementById('root');
   if (!root) return;
+
+  document.title = 'Consecration — Catch Up';
   root.innerHTML = '';
 
   const missed = getMissedDays();

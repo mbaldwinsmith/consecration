@@ -63,3 +63,14 @@
     transform: none;
   }
 }
+
+/* ===== Route Transition ===== */
+@media (prefers-reduced-motion: no-preference) {
+  #root {
+    transition: opacity 0.15s ease;
+  }
+
+  #root[data-fading] {
+    opacity: 0;
+  }
+}
