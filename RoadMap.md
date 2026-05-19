@@ -293,7 +293,7 @@ The reader and theme plugins form the visible skeleton of the app.
 - [x] On 🔕 click (enabling): call `Notifications.requestPermission()`; on `'granted'`: set `state.set(KEYS.REMINDERS, true)`, set default `reminderTime` to `'08:00'`, message service worker with `{ type: 'SCHEDULE_REMINDER', time: reminderTime }`, update button to 🔔
 - [x] On 🔔 click (disabling): `state.set(KEYS.REMINDERS, false)`, message service worker with `{ type: 'CANCEL_REMINDER' }`, update button to 🔕
 - [x] If `Notification.permission === 'denied'` or `'unsupported'`: hide the button entirely
-- [ ] Service worker side (in `sw.js`): handle `message` event for `SCHEDULE_REMINDER` — use `setTimeout` loop (or Periodic Background Sync if available) to call `self.registration.showNotification('Consecration', { body: 'Your daily reading is waiting.' })` at the scheduled time; handle `CANCEL_REMINDER` by clearing the timer
+- [x] Service worker side (in `sw.js`): handle `message` event for `SCHEDULE_REMINDER` — use `setTimeout` loop (or Periodic Background Sync if available) to call `self.registration.showNotification('Consecration', { body: 'Your daily reading is waiting.' })` at the scheduled time; handle `CANCEL_REMINDER` by clearing the timer
 - [x] Export `destroy()` — removes the button
 
 ### 6.5 `js/plugins/install.js`
@@ -325,23 +325,23 @@ The reader and theme plugins form the visible skeleton of the app.
 
 ### 7.1 `sw.js` — Service Worker
 
-- [ ] Define `CACHE_VERSION` constant (e.g. `'v1'`) and `SHELL_CACHE` / `CONTENT_CACHE` / `DATA_CACHE` cache names constructed from it
-- [ ] `install` event: pre-cache app shell assets — `index.html`, all five CSS files, all `js/**` files, `manifest.json`, all three icons; call `skipWaiting()`
-- [ ] `activate` event: delete old caches whose names don't match current version strings; call `clients.claim()`
-- [ ] `fetch` handler — app shell assets (`index.html`, `*.css`, `js/**`): cache-first strategy
-- [ ] `fetch` handler — prayer JSON (`prayers/**`): network-first, fall back to cache
-- [ ] `fetch` handler — `data/liturgical-calendar.json`: cache-first, stale-while-revalidate (update cache in background)
-- [ ] `fetch` handler — icons and manifest: cache-first
-- [ ] `fetch` handler — external scripts (Reftagger CDN): network-only, no caching, fail silently if offline
-- [ ] `message` handler: receive `SCHEDULE_REMINDER` / `CANCEL_REMINDER` from the reminders plugin; implement a timer-based daily notification as described in Phase 6.4
-- [ ] Register service worker in `index.html` via an inline `<script>`: `if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js')`
+- [x] Define `CACHE_VERSION` constant (e.g. `'v1'`) and `SHELL_CACHE` / `CONTENT_CACHE` / `DATA_CACHE` cache names constructed from it
+- [x] `install` event: pre-cache app shell assets — `index.html`, all five CSS files, all `js/**` files, `manifest.json`, all three icons; call `skipWaiting()`
+- [x] `activate` event: delete old caches whose names don't match current version strings; call `clients.claim()`
+- [x] `fetch` handler — app shell assets (`index.html`, `*.css`, `js/**`): cache-first strategy
+- [x] `fetch` handler — prayer JSON (`prayers/**`): network-first, fall back to cache
+- [x] `fetch` handler — `data/liturgical-calendar.json`: cache-first, stale-while-revalidate (update cache in background)
+- [x] `fetch` handler — icons and manifest: cache-first
+- [x] `fetch` handler — external scripts (Reftagger CDN): network-only, no caching, fail silently if offline
+- [x] `message` handler: receive `SCHEDULE_REMINDER` / `CANCEL_REMINDER` from the reminders plugin; implement a timer-based daily notification as described in Phase 6.4
+- [x] Register service worker in `index.html` via an inline `<script>`: `if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js')`
 
 ### 7.2 `manifest.json` — Verification
 
-- [ ] Confirm manifest is valid JSON, all icon paths resolve, `start_url` is `/`, `display` is `standalone`
-- [ ] Add `"scope": "/"` and `"lang": "en"` fields
-- [ ] Add `"description"` field with a one-sentence app description
-- [ ] Add `"categories": ["lifestyle", "education"]`
+- [x] Confirm manifest is valid JSON, all icon paths resolve, `start_url` is `/`, `display` is `standalone`
+- [x] Add `"scope": "/"` and `"lang": "en"` fields
+- [x] Add `"description"` field with a one-sentence app description
+- [x] Add `"categories": ["lifestyle", "education"]`
 
 ---
 
