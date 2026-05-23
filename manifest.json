@@ -2,6 +2,7 @@
   "name": "Consecration",
   "short_name": "Consecration",
   "description": "A guided 33-day Marian consecration app for daily prayer and reflection.",
+  "id": "https://consecration.live/",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

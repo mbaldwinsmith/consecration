@@ -1,5 +1,7 @@
 # Consecration
 
+**[consecration.live](https://consecration.live)**
+
 A guided 33-day Marian consecration progressive web app (PWA) for daily prayer and reflection. Built with vanilla JavaScript ES modules, zero build tools, and zero dependencies.
 
 ---
