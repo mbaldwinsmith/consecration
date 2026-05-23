@@ -364,16 +364,38 @@ function renderOnboarding() {
   }
   modeGroup.append(modeLabel, modeSelect);
 
+  const dayGroup = document.createElement('div');
+  dayGroup.className = 'onboarding-day';
+  const dayLabel = document.createElement('label');
+  dayLabel.setAttribute('for', 'day-select');
+  dayLabel.textContent = 'Starting Day';
+  const daySelect = document.createElement('select');
+  daySelect.id = 'day-select';
+  daySelect.className = 'day-select';
+  for (let i = 1; i <= 33; i++) {
+    const opt = document.createElement('option');
+    opt.value = String(i);
+    opt.textContent = i === 1 ? 'Day 1 — Start from the beginning' : `Day ${i}`;
+    daySelect.appendChild(opt);
+  }
+  const dayHint = document.createElement('p');
+  dayHint.className = 'onboarding-day__hint';
+  dayHint.textContent = 'Joining partway through? Select the day you are currently on.';
+  dayGroup.append(dayLabel, daySelect, dayHint);
+
   const startBtn = document.createElement('button');
   startBtn.className = 'btn btn--primary';
   startBtn.textContent = 'Start Today';
   startBtn.addEventListener('click', () => {
     stateRef.set(KEYS.MODE, modeSelect.value || 'mode:traditional');
-    stateRef.set(KEYS.START_DATE, new Date().toISOString().slice(0, 10));
+    const selectedDay = Math.max(1, Math.min(33, parseInt(daySelect.value, 10) || 1));
+    const d = new Date();
+    d.setDate(d.getDate() - (selectedDay - 1));
+    stateRef.set(KEYS.START_DATE, d.toISOString().slice(0, 10));
     router.navigate('#/');
   });
 
-  card.append(h1, intro, modeGroup, startBtn);
+  card.append(h1, intro, modeGroup, dayGroup, startBtn);
   root.appendChild(card);
 }
 

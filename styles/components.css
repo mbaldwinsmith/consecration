@@ -268,20 +268,30 @@ article > header h1 {
 }
 
 /* ===== Onboarding ===== */
-.onboarding-mode {
+.onboarding-mode,
+.onboarding-day {
   display: flex;
   flex-direction: column;
   gap: var(--space-xs);
   margin-block: var(--space-lg);
 }
 
-.onboarding-mode label {
+.onboarding-mode label,
+.onboarding-day label {
   font-weight: 600;
   font-size: var(--text-sm);
   color: var(--color-text-secondary);
 }
 
-.mode-select {
+.onboarding-day__hint {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.mode-select,
+.day-select,
+.settings-day-select {
   padding: var(--space-sm) var(--space-md);
   border-radius: var(--radius-sm);
   border: 1px solid var(--color-border);
@@ -292,9 +302,15 @@ article > header h1 {
   cursor: pointer;
 }
 
-.mode-select:focus-visible {
+.mode-select:focus-visible,
+.day-select:focus-visible,
+.settings-day-select:focus-visible {
   outline: 2px solid var(--color-accent);
   outline-offset: 3px;
+}
+
+.settings-day-select {
+  margin-bottom: var(--space-md);
 }
 
 /* ===== Day Navigation Strip ===== */

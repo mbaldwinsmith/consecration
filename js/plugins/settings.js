@@ -144,6 +144,52 @@ function renderSettings() {
   modeSection.appendChild(fieldset);
   root.appendChild(modeSection);
 
+  // ── Current Day ─────────────────────────────────────────────────────
+  const daySection = document.createElement('section');
+  daySection.className = 'card settings-section anim-enter';
+
+  const dayH2 = document.createElement('h2');
+  dayH2.textContent = 'Current Day';
+
+  const dayP = document.createElement('p');
+  dayP.className = 'prose';
+  dayP.textContent = 'Joined partway through the consecration? Update which day you are currently on.';
+
+  const dayLabel = document.createElement('label');
+  dayLabel.setAttribute('for', 'settings-day-select');
+  dayLabel.className = 'settings-label';
+  dayLabel.textContent = 'I am currently on';
+
+  const startDate = stateRef.get(KEYS.START_DATE);
+  const currentDay = startDate
+    ? Math.min(33, Math.floor((Date.now() - new Date(startDate).getTime()) / (1000 * 60 * 60 * 24)) + 1)
+    : 1;
+
+  const daySelect = document.createElement('select');
+  daySelect.id = 'settings-day-select';
+  daySelect.className = 'settings-day-select';
+  for (let i = 1; i <= 33; i++) {
+    const opt = document.createElement('option');
+    opt.value = String(i);
+    opt.textContent = `Day ${i}`;
+    if (i === currentDay) opt.selected = true;
+    daySelect.appendChild(opt);
+  }
+
+  const dayUpdateBtn = document.createElement('button');
+  dayUpdateBtn.className = 'btn btn--primary';
+  dayUpdateBtn.textContent = 'Update Day';
+  dayUpdateBtn.addEventListener('click', () => {
+    const day = Math.max(1, Math.min(33, parseInt(daySelect.value, 10) || 1));
+    const d = new Date();
+    d.setDate(d.getDate() - (day - 1));
+    stateRef.set(KEYS.START_DATE, d.toISOString().slice(0, 10));
+    router.navigate('#/');
+  });
+
+  daySection.append(dayH2, dayP, dayLabel, daySelect, dayUpdateBtn);
+  root.appendChild(daySection);
+
   // ── Reminder Time (only when reminders are enabled) ─────────────────
   if (stateRef.get(KEYS.REMINDERS)) {
     const reminderSection = document.createElement('section');
