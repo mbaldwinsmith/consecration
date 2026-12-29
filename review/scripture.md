@@ -1,160 +1,164 @@
-# Scripture review · The Fiat Edition
+# Scripture in the Fiat Edition
 
-**29 December 2026 · Editorial comparison, pending provenance and rights decisions**
+Every daily Scripture reading and optional verse lookup uses the **Douay–Rheims American Edition (1899)**. The English College at Douai translated the Bible from the Latin Vulgate. The text is in the public domain, courtesy of [eBible.org](https://ebible.org/details.php?id=engDRA). See the [edition index](https://ebible.org/engDRA/).
 
-The four pathways contain 110 Scripture sections. Comparing each against the passage boundaries of an identified English edition yielded 96 continuous readings, four selections from separated verses and ten excerpts from within verses. This register covers the daily Scripture sections, not biblical allusions in meditations, hymns or other prayers.
+The 110 readings draw on 275 distinct verse addresses. The four pathways share one edition. The app also stores 22 local lookups for references in the notes and meditations. No external Bible script is loaded.
 
-## What the comparisons mean
+## Editorial choices
 
-Each row links to a comparison passage or chapter on Bible Gateway. Start and end points and the sequence of words were checked against the supplied text. For word comparisons, verse numbers, publisher footnote markers, headings, punctuation, capitalisation, apostrophes, pronunciation marks and spacing were set aside. A match does not establish which translation was copied, determine a printing or certify permission. A difference can reflect another translation, a minor edit or a paraphrase. Comparisons retain the app's English numbering unless noted.
+- Preserve the selection for each day, including short excerpts and discontinuous readings. Paragraphs separate verse groups and break up longer readings. Footnotes, lexical tags and headings are omitted. Words in the main Scripture sections follow the source, including its historical spelling, punctuation and capitalisation.
+- Use the edition’s Psalm numbers in the reader. The source notes give the corresponding modern numbers. Psalm 129:4–6 includes the waiting and morning watch imagery of modern Psalm 130:5–6, distributed differently across the verses.
+- On St Joseph Day 15 begin with “Israel was a child” in Hosea 11:1. The electronic text joins the preceding clause to these words, duplicating “Israel”. Compare [Osee 11](https://www.drbo.org/chapter/33011.htm).
+- On St Joseph Day 23 both archive formats omit the second half of Psalm 127:3. Restore the line about children at the table from the [Douay–Rheims text of Psalm 127:3](https://www.drbo.org/chapter/21127.htm#3). The reader and the verification script identify this supplement.
+- Align direct biblical quotations in the surrounding notes, meditations and prayers with the edition. Quoted fragments may begin with a capital letter or end with sentence punctuation. St Joseph Day 21 now distinguishes Pharaoh’s direction to the Egyptians in Genesis 41:55 from Mary’s direction to the servants at Cana in John 2:5.
+- The public-domain designation applies to this biblical text. The [separate devotional source review](sources.md) covers other translations, prayers and Acts.
 
-The register uses 11 Douay–Rheims 1899 American Edition (DRA), 60 Revised Standard Version Catholic Edition (RSVCE) and 39 English Standard Version (ESV) comparisons. These totals count uses, including repeated readings. They are **not** rights counts for those versions. For instance, the two St Joseph readings of Matthew 1:18–20 are not identical. The same short verse can also agree with multiple versions.
+## Reproduce the comparison
 
-## Reference and extent decisions
+The same eBible source was encoded twice. The two files offer a check on extraction errors but can share omissions. Use the archives pinned in [Empyreum’s source register](https://github.com/mbaldwinsmith/empyreum/blob/dce0193d2922e16d6b5e6517863f0583743a6328/sources/editions.json).
 
-- Traditional Day 28 includes verse 2, which was missing from its heading. The other two blocks are Matthew 26:26–29 and 36–46.
-- Contemporary Day 2 moves directly from Luke 1:31 to 1:38. The heading should identify both blocks.
-- Lite Day 32 continues from Psalm 130:5 into the first part of verse 6. The app's rendering differs from the ESV at that point.
-- The opening of [Psalm 46:11 in the NABRE](https://bible.usccb.org/bible/psalms/46) corresponds to the opening of 46:10 in the ESV. [Micah 5:1–2 in the NABRE](https://bible.usccb.org/bible/micah/5) corresponds to 5:2–3 in the RSVCE. These are numbering differences. Use the edition's own reference when following a link.
+| Format | Pinned copy | Publisher archive |
+|---|---|---|
+| USFX | [engDRA.xml.zip](https://github.com/mbaldwinsmith/empyreum/blob/dce0193d2922e16d6b5e6517863f0583743a6328/dev/import-kit/engDRA.xml.zip) | [eBible USFX](https://ebible.org/Scriptures/engDRA_usfx.zip) |
+| USFM | [engDRA.zip](https://github.com/mbaldwinsmith/empyreum/blob/dce0193d2922e16d6b5e6517863f0583743a6328/dev/import-kit/engDRA.zip) | [eBible USFM](https://ebible.org/Scriptures/engDRA_usfm.zip) |
 
-## Publication checks
+From the project root, with both pinned files in the parent folder, run
 
-| Comparison | Evidence and action before release |
-|---|---|
-| DRA | [Edition information](https://www.biblegateway.com/versions/Douay-Rheims-1899-American-Edition-DRA-Bible/) identifies the 1899 American Edition as public domain. Keep the edition reference and document the spelling and wording variants on Traditional Days 18 and 19. |
-| RSVCE | [Friendship Press](https://www.friendshippress.org/pages/nrsvue-quick-faq) distinguishes online quotations from downloadable software and mobile apps. Its digital policy calls for special permission or licensing for app uses. Verify actual source, rights holder and written clearance for offline distribution before treating a match as licensed. RSV-2CE has a separate permissions contact. |
-| ESV | [Crossway digital permissions](https://www.crossway.org/permissions/) set conditions beyond a 500-verse ceiling, including book and work proportions, work type, notices and treatment of the text. Verify actual translation, whether the app qualifies, required credit and offline use. A verse count alone is insufficient. |
+```sh
+python tests/douay.py ../engDRA.xml.zip ../engDRA.zip
+```
 
-**Open decision.** Supply documented sources and permissions where available. For unresolved items, seek publisher clarification or approve a separate, reviewed replacement from a suitable public-domain edition. No passage is silently reassigned or replaced here. Short matches alone do not demonstrate infringement or the need for a licence.
+The test checks both archive digests, compares all 35,811 addresses and their text, then verifies the readings, excerpt boundaries, notes and inline lookups. The archives are test inputs only. The app does not download them.
 
-## Reading register
+## Daily register
+
 
 ### Contemporary
 
-| Day | Comparison | Extent | Finding |
-|---:|---|---|---|
-| 1 | [Ephesians 1:3–5 · RSVCE](https://www.biblegateway.com/passage/?search=Ephesians%201%3A3-5&version=RSVCE) | Continuous | Wording differs from the RSVCE at verse 5. The app expands the reference to adoption. |
-| 2 | [Luke 1:26–31, 38 · RSVCE](https://www.biblegateway.com/passage/?search=Luke%201%3A26-31%2C%2038&version=RSVCE) | Selection | Selected verses 26–31 and 38 only. The words in those verses follow the RSVCE. |
-| 3 | [Luke 1:46–55 · RSVCE](https://www.biblegateway.com/passage/?search=Luke%201%3A46-55&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 4 | [Luke 1:39–45 · RSVCE](https://www.biblegateway.com/passage/?search=Luke%201%3A39-45&version=RSVCE) | Continuous | The words follow the RSVCE, with a spelling variant in verse 45. |
-| 5 | [Luke 2:51–52 · RSVCE](https://www.biblegateway.com/passage/?search=Luke%202%3A51-52&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 6 | [John 2:1–5 · RSVCE](https://www.biblegateway.com/passage/?search=John%202%3A1-5&version=RSVCE) | Continuous | Compare the RSVCE. The wording of verse 3 differs. |
-| 7 | [John 19:25–27 · RSVCE](https://www.biblegateway.com/passage/?search=John%2019%3A25-27&version=RSVCE) | Excerpt | Excerpt. The reading begins partway through verse 25 in the RSVCE. |
-| 8 | [Acts 1:12–14 · RSVCE](https://www.biblegateway.com/passage/?search=Acts%201%3A12-14&version=RSVCE) | Continuous | The final kinship term differs from the RSVCE. |
-| 9 | [Revelation 12:1 · RSVCE](https://www.biblegateway.com/passage/?search=Revelation%2012%3A1&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 10 | [Romans 8:28 · RSVCE](https://www.biblegateway.com/passage/?search=Romans%208%3A28&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 11 | [Luke 11:27–28 · RSVCE](https://www.biblegateway.com/passage/?search=Luke%2011%3A27-28&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 12 | [Genesis 3:15 · RSVCE](https://www.biblegateway.com/passage/?search=Genesis%203%3A15&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 13 | [Luke 1:39–45 · RSVCE](https://www.biblegateway.com/passage/?search=Luke%201%3A39-45&version=RSVCE) | Continuous | The words follow the RSVCE, with a spelling variant in verse 45. |
-| 14 | [Romans 5:18–19 · RSVCE](https://www.biblegateway.com/passage/?search=Romans%205%3A18-19&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 15 | [Luke 1:45 · ESV](https://www.biblegateway.com/passage/?search=Luke%201%3A45&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 16 | [Philippians 4:6–7 · RSVCE](https://www.biblegateway.com/passage/?search=Philippians%204%3A6-7&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 17 | [1 John 4:18 · RSVCE](https://www.biblegateway.com/passage/?search=1%20John%204%3A18&version=RSVCE) | Continuous | The closing verb differs from the RSVCE. |
-| 18 | [Luke 1:46–49 · RSVCE](https://www.biblegateway.com/passage/?search=Luke%201%3A46-49&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 19 | [Isaiah 7:14 · RSVCE](https://www.biblegateway.com/passage/?search=Isaiah%207%3A14&version=RSVCE) | Continuous | The rendering of the mother differs from the main RSVCE text. Translation unconfirmed. |
-| 20 | [Luke 2:19 · RSVCE](https://www.biblegateway.com/passage/?search=Luke%202%3A19&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 21 | [Luke 1:35 · RSVCE](https://www.biblegateway.com/passage/?search=Luke%201%3A35&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 22 | [John 19:26–27 · RSVCE](https://www.biblegateway.com/passage/?search=John%2019%3A26-27&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 23 | [Romans 12:1 · RSVCE](https://www.biblegateway.com/passage/?search=Romans%2012%3A1&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 24 | [Philippians 4:6–7 · RSVCE](https://www.biblegateway.com/passage/?search=Philippians%204%3A6-7&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 25 | [Micah 5:2–3 · RSVCE](https://www.biblegateway.com/passage/?search=Micah%205%3A2-3&version=RSVCE) | Excerpt | Excerpt. Verse 3 stops at the birth. Compare the RSVCE and the different numbering in the NABRE, Micah 5:1–2. |
-| 26 | [Luke 1:52–53 · RSVCE](https://www.biblegateway.com/passage/?search=Luke%201%3A52-53&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 27 | [Psalm 131:1–2 · RSVCE](https://www.biblegateway.com/passage/?search=Psalm%20131%3A1-2&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 28 | [Romans 6:3–4 · RSVCE](https://www.biblegateway.com/passage/?search=Romans%206%3A3-4&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 29 | [Hebrews 12:1–2 · RSVCE](https://www.biblegateway.com/passage/?search=Hebrews%2012%3A1-2&version=RSVCE) | Excerpt | Excerpt. The wording follows the RSVCE through the opening of verse 2. |
-| 30 | [Revelation 5:8 · RSVCE](https://www.biblegateway.com/passage/?search=Revelation%205%3A8&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 31 | [1 John 1:8–9 · RSVCE](https://www.biblegateway.com/passage/?search=1%20John%201%3A8-9&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 32 | [Isaiah 40:31 · RSVCE](https://www.biblegateway.com/passage/?search=Isaiah%2040%3A31&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 33 | [John 19:27 · RSVCE](https://www.biblegateway.com/passage/?search=John%2019%3A27&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
+| Day | Douay–Rheims | Extent |
+|---:|---|---|
+| [1](../prayers/contemporary/day-01.json) | Ephesians 1:3–5 | Continuous |
+| [2](../prayers/contemporary/day-02.json) | Luke 1:26–31, 38 | Selected verses |
+| [3](../prayers/contemporary/day-03.json) | Luke 1:46–55 | Continuous |
+| [4](../prayers/contemporary/day-04.json) | Luke 1:39–45 | Continuous |
+| [5](../prayers/contemporary/day-05.json) | Luke 2:51–52 | Continuous |
+| [6](../prayers/contemporary/day-06.json) | John 2:1–5 | Continuous |
+| [7](../prayers/contemporary/day-07.json) | John 19:25–27 | Continuous |
+| [8](../prayers/contemporary/day-08.json) | Acts 1:12–14 | Continuous |
+| [9](../prayers/contemporary/day-09.json) | Revelation 12:1 | Continuous |
+| [10](../prayers/contemporary/day-10.json) | Romans 8:28 | Continuous |
+| [11](../prayers/contemporary/day-11.json) | Luke 11:27–28 | Continuous |
+| [12](../prayers/contemporary/day-12.json) | Genesis 3:15 | Continuous |
+| [13](../prayers/contemporary/day-13.json) | Luke 1:39–45 | Continuous |
+| [14](../prayers/contemporary/day-14.json) | Romans 5:18–19 | Continuous |
+| [15](../prayers/contemporary/day-15.json) | Luke 1:45 | Continuous |
+| [16](../prayers/contemporary/day-16.json) | Philippians 4:6–7 | Continuous |
+| [17](../prayers/contemporary/day-17.json) | 1 John 4:18 | Continuous |
+| [18](../prayers/contemporary/day-18.json) | Luke 1:46–49 | Continuous |
+| [19](../prayers/contemporary/day-19.json) | Isaiah 7:14 | Continuous |
+| [20](../prayers/contemporary/day-20.json) | Luke 2:19 | Continuous |
+| [21](../prayers/contemporary/day-21.json) | Luke 1:35 | Continuous |
+| [22](../prayers/contemporary/day-22.json) | John 19:26–27 | Continuous |
+| [23](../prayers/contemporary/day-23.json) | Romans 12:1 | Continuous |
+| [24](../prayers/contemporary/day-24.json) | Philippians 4:6–7 | Continuous |
+| [25](../prayers/contemporary/day-25.json) | Micah 5:2–3 | Excerpt |
+| [26](../prayers/contemporary/day-26.json) | Luke 1:52–53 | Continuous |
+| [27](../prayers/contemporary/day-27.json) | Psalm 130:1–2 | Continuous · modern Psalm 131:1–2 |
+| [28](../prayers/contemporary/day-28.json) | Romans 6:3–4 | Continuous |
+| [29](../prayers/contemporary/day-29.json) | Hebrews 12:1–2 | Excerpt |
+| [30](../prayers/contemporary/day-30.json) | Revelation 5:8 | Continuous |
+| [31](../prayers/contemporary/day-31.json) | 1 John 1:8–9 | Continuous |
+| [32](../prayers/contemporary/day-32.json) | Isaiah 40:31 | Continuous |
+| [33](../prayers/contemporary/day-33.json) | John 19:27 | Continuous |
 
 ### St Joseph
 
-| Day | Comparison | Extent | Finding |
-|---:|---|---|---|
-| 1 | [Matthew 1:18–20 · ESV](https://www.biblegateway.com/passage/?search=Matthew%201%3A18-20&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 2 | [Matthew 1:19 · ESV](https://www.biblegateway.com/passage/?search=Matthew%201%3A19&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 3 | [Matthew 2:13–14 · ESV](https://www.biblegateway.com/passage/?search=Matthew%202%3A13-14&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 4 | [Matthew 1:24–25 · ESV](https://www.biblegateway.com/passage/?search=Matthew%201%3A24-25&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 5 | [Matthew 2:13–15 · ESV](https://www.biblegateway.com/passage/?search=Matthew%202%3A13-15&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 6 | [Sirach 44:1 · RSVCE](https://www.biblegateway.com/passage/?search=Sirach%2044&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 7 | [Sirach 44:7 · RSVCE](https://www.biblegateway.com/passage/?search=Sirach%2044&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 8 | [Matthew 1:18–20 · RSVCE](https://www.biblegateway.com/passage/?search=Matthew%201%3A18-20&version=RSVCE) | Continuous | The wording differs from both the RSVCE and ESV. Compare Day 1 in this pathway. |
-| 9 | [Matthew 5:8 · RSVCE](https://www.biblegateway.com/passage/?search=Matthew%205%3A8&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 10 | [Luke 2:4–5 · RSVCE](https://www.biblegateway.com/passage/?search=Luke%202&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 11 | [Proverbs 3:5–6 · RSVCE](https://www.biblegateway.com/passage/?search=Proverbs%203%3A5-6&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 12 | [Luke 2:6–7 · RSVCE](https://www.biblegateway.com/passage/?search=Luke%202%3A6-7&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 13 | [Luke 2:28–35 · RSVCE](https://www.biblegateway.com/passage/?search=Luke%202&version=RSVCE) | Continuous | The canticle uses modern pronouns where the RSVCE uses older forms. |
-| 14 | [Luke 2:51–52 · RSVCE](https://www.biblegateway.com/passage/?search=Luke%202%3A51-52&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 15 | [Hosea 11:1–3 · RSVCE](https://www.biblegateway.com/passage/?search=Hosea%2011%3A1-3&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 16 | [Matthew 2:13–14 · ESV](https://www.biblegateway.com/passage/?search=Matthew%202%3A13-14&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 17 | [Luke 2:39–40 · RSVCE](https://www.biblegateway.com/passage/?search=Luke%202&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 18 | [Mark 6:3 · RSVCE](https://www.biblegateway.com/passage/?search=Mark%206%3A3&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 19 | [Luke 2:48–49 · RSVCE](https://www.biblegateway.com/passage/?search=Luke%202%3A48-49&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 20 | [Psalm 116:15 · RSVCE](https://www.biblegateway.com/passage/?search=Psalm%20116%3A15&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 21 | [Genesis 45:7–9 · RSVCE](https://www.biblegateway.com/passage/?search=Genesis%2045%3A7-9&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 22 | [Isaiah 22:22 · RSVCE](https://www.biblegateway.com/passage/?search=Isaiah%2022%3A22&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 23 | [Psalm 128:1–3 · RSVCE](https://www.biblegateway.com/passage/?search=Psalm%20128%3A1-3&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 24 | [Romans 4:18 · RSVCE](https://www.biblegateway.com/passage/?search=Romans%204%3A18&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 25 | [Psalm 105:17–21 · RSVCE](https://www.biblegateway.com/passage/?search=Psalm%20105&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 26 | [John 2:5 · RSVCE](https://www.biblegateway.com/passage/?search=John%202%3A5&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 27 | [Philippians 1:21–23 · RSVCE](https://www.biblegateway.com/passage/?search=Philippians%201%3A21-23&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 28 | [Joshua 24:15 · ESV](https://www.biblegateway.com/passage/?search=Joshua%2024%3A15&version=ESV) | Excerpt | Excerpt. Only the closing declaration of verse 15 is given. Compare the RSVCE. |
-| 29 | [Genesis 39:2–4 · RSVCE](https://www.biblegateway.com/passage/?search=Genesis%2039%3A2-4&version=RSVCE) | Continuous | Compare the RSVCE. The opening of verse 3 differs. |
-| 30 | [James 1:5 · RSVCE](https://www.biblegateway.com/passage/?search=James%201%3A5&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 31 | [Lamentations 3:22–23 · ESV](https://www.biblegateway.com/passage/?search=Lamentations%203%3A22-23&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 32 | [Matthew 25:1–4 · RSVCE](https://www.biblegateway.com/passage/?search=Matthew%2025&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 33 | [Matthew 1:24–25 · RSVCE](https://www.biblegateway.com/passage/?search=Matthew%201%3A24-25&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
+| Day | Douay–Rheims | Extent |
+|---:|---|---|
+| [1](../prayers/joseph/day-01.json) | Matthew 1:18–20 | Continuous |
+| [2](../prayers/joseph/day-02.json) | Matthew 1:19 | Continuous |
+| [3](../prayers/joseph/day-03.json) | Matthew 2:13–14 | Continuous |
+| [4](../prayers/joseph/day-04.json) | Matthew 1:24–25 | Continuous |
+| [5](../prayers/joseph/day-05.json) | Matthew 2:13–15 | Continuous |
+| [6](../prayers/joseph/day-06.json) | Sirach 44:1 | Continuous |
+| [7](../prayers/joseph/day-07.json) | Sirach 44:7 | Continuous |
+| [8](../prayers/joseph/day-08.json) | Matthew 1:18–20 | Continuous |
+| [9](../prayers/joseph/day-09.json) | Matthew 5:8 | Continuous |
+| [10](../prayers/joseph/day-10.json) | Luke 2:4–5 | Continuous |
+| [11](../prayers/joseph/day-11.json) | Proverbs 3:5–6 | Continuous |
+| [12](../prayers/joseph/day-12.json) | Luke 2:6–7 | Continuous |
+| [13](../prayers/joseph/day-13.json) | Luke 2:28–35 | Continuous |
+| [14](../prayers/joseph/day-14.json) | Luke 2:51–52 | Continuous |
+| [15](../prayers/joseph/day-15.json) | Hosea 11:1–3 | Excerpt |
+| [16](../prayers/joseph/day-16.json) | Matthew 2:13–14 | Continuous |
+| [17](../prayers/joseph/day-17.json) | Luke 2:39–40 | Continuous |
+| [18](../prayers/joseph/day-18.json) | Mark 6:3 | Continuous |
+| [19](../prayers/joseph/day-19.json) | Luke 2:48–49 | Continuous |
+| [20](../prayers/joseph/day-20.json) | Psalm 115:6 | Continuous · modern Psalm 116:15 |
+| [21](../prayers/joseph/day-21.json) | Genesis 45:7–9 | Continuous |
+| [22](../prayers/joseph/day-22.json) | Isaiah 22:22 | Continuous |
+| [23](../prayers/joseph/day-23.json) | Psalm 127:1–3 | Continuous · modern Psalm 128:1–3 · supplemented as above |
+| [24](../prayers/joseph/day-24.json) | Romans 4:18 | Continuous |
+| [25](../prayers/joseph/day-25.json) | Psalm 104:17–21 | Continuous · modern Psalm 105:17–21 |
+| [26](../prayers/joseph/day-26.json) | John 2:5 | Continuous |
+| [27](../prayers/joseph/day-27.json) | Philippians 1:21–23 | Continuous |
+| [28](../prayers/joseph/day-28.json) | Joshua 24:15 | Excerpt |
+| [29](../prayers/joseph/day-29.json) | Genesis 39:2–4 | Continuous |
+| [30](../prayers/joseph/day-30.json) | James 1:5 | Continuous |
+| [31](../prayers/joseph/day-31.json) | Lamentations 3:22–23 | Continuous |
+| [32](../prayers/joseph/day-32.json) | Matthew 25:1–4 | Continuous |
+| [33](../prayers/joseph/day-33.json) | Matthew 1:24–25 | Continuous |
 
 ### Lite
 
-| Day | Comparison | Extent | Finding |
-|---:|---|---|---|
-| 1 | [Luke 1:38 · RSVCE](https://www.biblegateway.com/passage/?search=Luke%201%3A38&version=RSVCE) | Excerpt | Excerpt. Mary’s reply follows the RSVCE. The angel’s departure is omitted. |
-| 2 | [Micah 6:8 · ESV](https://www.biblegateway.com/passage/?search=Micah%206%3A8&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 3 | [1 John 4:19 · ESV](https://www.biblegateway.com/passage/?search=1%20John%204%3A19&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 4 | [Luke 10:42 · ESV](https://www.biblegateway.com/passage/?search=Luke%2010%3A42&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 5 | [Romans 8:1 · ESV](https://www.biblegateway.com/passage/?search=Romans%208%3A1&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 6 | [Luke 1:28 · RSVCE](https://www.biblegateway.com/passage/?search=Luke%201%3A28&version=RSVCE) | Continuous | The words match the RSVCE after punctuation and case are set aside. |
-| 7 | [Luke 1:45 · ESV](https://www.biblegateway.com/passage/?search=Luke%201%3A45&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 8 | [Luke 1:39–40 · ESV](https://www.biblegateway.com/passage/?search=Luke%201%3A39-40&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 9 | [John 19:27 · ESV](https://www.biblegateway.com/passage/?search=John%2019%3A27&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 10 | [John 1:14 · ESV](https://www.biblegateway.com/passage/?search=John%201%3A14&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 11 | [John 14:6 · ESV](https://www.biblegateway.com/passage/?search=John%2014%3A6&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 12 | [John 19:25 · ESV](https://www.biblegateway.com/passage/?search=John%2019%3A25&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 13 | [Luke 2:19 · ESV](https://www.biblegateway.com/passage/?search=Luke%202%3A19&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 14 | [Romans 8:28 · ESV](https://www.biblegateway.com/passage/?search=Romans%208%3A28&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 15 | [John 2:5 · ESV](https://www.biblegateway.com/passage/?search=John%202%3A5&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 16 | [Philippians 4:6–7 · ESV](https://www.biblegateway.com/passage/?search=Philippians%204%3A6-7&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 17 | [Luke 1:46–47 · ESV](https://www.biblegateway.com/passage/?search=Luke%201%3A46-47&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 18 | [Matthew 6:14 · ESV](https://www.biblegateway.com/passage/?search=Matthew%206%3A14&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 19 | [Luke 18:1 · ESV](https://www.biblegateway.com/passage/?search=Luke%2018%3A1&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 20 | [Hebrews 12:1 · ESV](https://www.biblegateway.com/passage/?search=Hebrews%2012%3A1&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 21 | [Luke 1:35 · ESV](https://www.biblegateway.com/passage/?search=Luke%201%3A35&version=ESV) | Excerpt | Excerpt. The first part of verse 35 follows the ESV. |
-| 22 | [Revelation 12:1 · ESV](https://www.biblegateway.com/passage/?search=Revelation%2012%3A1&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 23 | [Deuteronomy 30:19 · ESV](https://www.biblegateway.com/passage/?search=Deuteronomy%2030%3A19&version=ESV) | Excerpt | Excerpt. The opening invocation of witnesses is omitted. Compare the ESV. |
-| 24 | [Romans 12:1 · ESV](https://www.biblegateway.com/passage/?search=Romans%2012%3A1&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 25 | [Psalm 91:11 · ESV](https://www.biblegateway.com/passage/?search=Psalm%2091%3A11&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 26 | [Colossians 3:17 · ESV](https://www.biblegateway.com/passage/?search=Colossians%203%3A17&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 27 | [Lamentations 3:22–23 · ESV](https://www.biblegateway.com/passage/?search=Lamentations%203%3A22-23&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 28 | [Joshua 24:15 · RSVCE](https://www.biblegateway.com/passage/?search=Joshua%2024%3A15&version=RSVCE) | Excerpt | Excerpt. Only the closing declaration of verse 15 is given. Compare the ESV. |
-| 29 | [Isaiah 41:10 · ESV](https://www.biblegateway.com/passage/?search=Isaiah%2041%3A10&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 30 | [Luke 11:28 · ESV](https://www.biblegateway.com/passage/?search=Luke%2011%3A28&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
-| 31 | [Psalm 46:10 · ESV](https://www.biblegateway.com/passage/?search=Psalm%2046%3A10&version=ESV) | Excerpt | Excerpt. Only the opening of verse 10 is given. Compare the ESV and the numbering in the NABRE, Psalm 46:11. |
-| 32 | [Psalm 130:5–6 · ESV](https://www.biblegateway.com/passage/?search=Psalm%20130%3A5-6&version=ESV) | Excerpt | Excerpt. The reading includes verse 5 and part of verse 6, with wording that differs from the ESV. |
-| 33 | [Proverbs 23:26 · ESV](https://www.biblegateway.com/passage/?search=Proverbs%2023%3A26&version=ESV) | Continuous | The words match the ESV after punctuation and case are set aside. |
+| Day | Douay–Rheims | Extent |
+|---:|---|---|
+| [1](../prayers/lite/day-01.json) | Luke 1:38 | Excerpt |
+| [2](../prayers/lite/day-02.json) | Micah 6:8 | Continuous |
+| [3](../prayers/lite/day-03.json) | 1 John 4:19 | Continuous |
+| [4](../prayers/lite/day-04.json) | Luke 10:42 | Continuous |
+| [5](../prayers/lite/day-05.json) | Romans 8:1 | Continuous |
+| [6](../prayers/lite/day-06.json) | Luke 1:28 | Continuous |
+| [7](../prayers/lite/day-07.json) | Luke 1:45 | Continuous |
+| [8](../prayers/lite/day-08.json) | Luke 1:39–40 | Continuous |
+| [9](../prayers/lite/day-09.json) | John 19:27 | Continuous |
+| [10](../prayers/lite/day-10.json) | John 1:14 | Continuous |
+| [11](../prayers/lite/day-11.json) | John 14:6 | Continuous |
+| [12](../prayers/lite/day-12.json) | John 19:25 | Continuous |
+| [13](../prayers/lite/day-13.json) | Luke 2:19 | Continuous |
+| [14](../prayers/lite/day-14.json) | Romans 8:28 | Continuous |
+| [15](../prayers/lite/day-15.json) | John 2:5 | Continuous |
+| [16](../prayers/lite/day-16.json) | Philippians 4:6–7 | Continuous |
+| [17](../prayers/lite/day-17.json) | Luke 1:46–47 | Continuous |
+| [18](../prayers/lite/day-18.json) | Matthew 6:14 | Continuous |
+| [19](../prayers/lite/day-19.json) | Luke 18:1 | Continuous |
+| [20](../prayers/lite/day-20.json) | Hebrews 12:1 | Continuous |
+| [21](../prayers/lite/day-21.json) | Luke 1:35 | Excerpt |
+| [22](../prayers/lite/day-22.json) | Revelation 12:1 | Continuous |
+| [23](../prayers/lite/day-23.json) | Deuteronomy 30:19 | Excerpt |
+| [24](../prayers/lite/day-24.json) | Romans 12:1 | Continuous |
+| [25](../prayers/lite/day-25.json) | Psalm 90:11 | Continuous · modern Psalm 91:11 |
+| [26](../prayers/lite/day-26.json) | Colossians 3:17 | Continuous |
+| [27](../prayers/lite/day-27.json) | Lamentations 3:22–23 | Continuous |
+| [28](../prayers/lite/day-28.json) | Joshua 24:15 | Excerpt |
+| [29](../prayers/lite/day-29.json) | Isaiah 41:10 | Continuous |
+| [30](../prayers/lite/day-30.json) | Luke 11:28 | Continuous |
+| [31](../prayers/lite/day-31.json) | Psalm 45:11 | Excerpt · modern Psalm 46:10 |
+| [32](../prayers/lite/day-32.json) | Psalm 129:4–6 | Excerpt · modern Psalm 130:5–6 |
+| [33](../prayers/lite/day-33.json) | Proverbs 23:26 | Continuous |
 
 ### Traditional
 
-| Day | Comparison | Extent | Finding |
-|---:|---|---|---|
-| 1 | [Matthew 5:1–19 · DRA](https://www.biblegateway.com/passage/?search=Matthew%205&version=DRA) | Continuous | The words match the Douay–Rheims 1899 American Edition after punctuation and case are set aside. |
-| 2 | [Matthew 5:48; 6:1–15 · DRA](https://www.biblegateway.com/passage/?search=Matthew%205&version=DRA) • [chapter 6](https://www.biblegateway.com/passage/?search=Matthew%206&version=DRA) | Selection | The words match the Douay–Rheims 1899 American Edition after punctuation and case are set aside. |
-| 3 | [Matthew 7:1–14 · DRA](https://www.biblegateway.com/passage/?search=Matthew%207&version=DRA) | Continuous | The words match the Douay–Rheims 1899 American Edition after punctuation and case are set aside. |
-| 13 | [Luke 11:1–10 · DRA](https://www.biblegateway.com/passage/?search=Luke%2011&version=DRA) | Continuous | The words match the Douay–Rheims 1899 American Edition after punctuation and case are set aside. |
-| 15 | [Luke 13:1–5 · DRA](https://www.biblegateway.com/passage/?search=Luke%2013&version=DRA) | Continuous | The words match the Douay–Rheims 1899 American Edition after punctuation and case are set aside. |
-| 17 | [Luke 16:1–8 · DRA](https://www.biblegateway.com/passage/?search=Luke%2016&version=DRA) | Continuous | The words match the Douay–Rheims 1899 American Edition after punctuation and case are set aside. |
-| 18 | [Luke 17:1–10 · DRA](https://www.biblegateway.com/passage/?search=Luke%2017&version=DRA) | Continuous | The wording follows the Douay–Rheims 1899 American Edition with a spelling variant in verse 7. |
-| 19 | [Luke 18:15–30 · DRA](https://www.biblegateway.com/passage/?search=Luke%2018&version=DRA) | Continuous | The wording differs slightly from the Douay–Rheims 1899 American Edition in verse 22. |
-| 20 | [Luke 2:16–21, 45–52 · DRA](https://www.biblegateway.com/passage/?search=Luke%202&version=DRA) | Selection | The words match the Douay–Rheims 1899 American Edition after punctuation and case are set aside. |
-| 28 | [Matthew 26:1–2, 26–29, 36–46 · DRA](https://www.biblegateway.com/passage/?search=Matthew%2026&version=DRA) | Selection | Selected verses 1–2, 26–29 and 36–46. The wording follows the Douay–Rheims 1899 American Edition. |
-| 30 | [Matthew 27:36–44 · DRA](https://www.biblegateway.com/passage/?search=Matthew%2027&version=DRA) | Continuous | The words match the Douay–Rheims 1899 American Edition after punctuation and case are set aside. |
+| Day | Douay–Rheims | Extent |
+|---:|---|---|
+| [1](../prayers/traditional/day-01.json) | Matthew 5:1–19 | Continuous |
+| [2](../prayers/traditional/day-02.json) | Matthew 5:48; 6:1–15 | Continuous |
+| [3](../prayers/traditional/day-03.json) | Matthew 7:1–14 | Continuous |
+| [13](../prayers/traditional/day-13.json) | Luke 11:1–10 | Continuous |
+| [15](../prayers/traditional/day-15.json) | Luke 13:1–5 | Continuous |
+| [17](../prayers/traditional/day-17.json) | Luke 16:1–8 | Continuous |
+| [18](../prayers/traditional/day-18.json) | Luke 17:1–10 | Continuous |
+| [19](../prayers/traditional/day-19.json) | Luke 18:15–30 | Continuous |
+| [20](../prayers/traditional/day-20.json) | Luke 2:16–21, 45–52 | Selected verses |
+| [28](../prayers/traditional/day-28.json) | Matthew 26:1–2, 26–29, 36–46 | Selected verses |
+| [30](../prayers/traditional/day-30.json) | Matthew 27:36–44 | Continuous |

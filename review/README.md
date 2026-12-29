@@ -4,7 +4,7 @@
 
 All twelve independent critics scored this edition at least 9/10 on desktop and mobile. The four approved changes are implemented on the development branch. Deployment remains a separate decision.
 
-[Calendar evidence](calendar.md) · [110 Scripture comparisons](scripture.md) · [Devotional sources and permissions](sources.md)
+[Calendar evidence](calendar.md) · [110 Scripture readings](scripture.md) · [Devotional sources and permissions](sources.md)
 
 ![Desktop welcome with pathway guidance and word count](welcome.png)
 
@@ -34,7 +34,7 @@ These examples use the England and Wales calendar, including the transferred Ann
 
 ## C · Checking the readings
 
-The [Scripture register](scripture.md) distinguishes 96 continuous readings, four selections and ten excerpts. Corrections to the headings on Traditional Day 28, Contemporary Day 2 and Lite Day 32 identify the verses actually present. No Scripture wording has changed.
+The [Scripture register](scripture.md) records the public-domain Douay–Rheims edition, passage boundaries, Psalm numbering and verification steps. All 110 readings and the offline reference cards use this edition.
 
 The [devotional review](sources.md) covers the Traditional readings, all ten shared prayers or directions and the four Acts. Source notes distinguish extracts, composites, adaptations and editorial reflections. Among the corrections are the references to baptismal renewal on Day 31 and the freedom of the children of God on Day 32. The English edition used for comparison does not necessarily identify the edition originally used in the app.
 
@@ -44,11 +44,11 @@ Each pathway now describes its purpose before the reader begins. St Joseph has i
 
 ## Follow-up revisions
 
-[Traditional Day 15](../prayers/traditional/day-15.json) and [Day 16](../prayers/traditional/day-16.json) now use original meditations with new summaries. The notes identify the themes drawn from *True Devotion*. The Scripture reading, the separate Thomas à Kempis reading and the shared prayers remain unchanged. [St Joseph Day 30](../prayers/joseph/day-30.json) now places the Act on Day 33. The scores below describe the earlier review, before these follow-up revisions.
+[Traditional Day 15](../prayers/traditional/day-15.json) and [Day 16](../prayers/traditional/day-16.json) now use original meditations with new summaries. The notes identify the themes drawn from *True Devotion*. Those changes preserved the separate Thomas à Kempis reading and the shared prayers. [St Joseph Day 30](../prayers/joseph/day-30.json) now places the Act on Day 33. The scores below describe the earlier review, before these follow-up revisions.
 
 ## Decisions before publication
 
-- **Translations and other devotional material.** Confirm the edition and applicable permissions for downloadable Scripture, translated hymns, readings and Acts. The [register](scripture.md) identifies the evidence for each comparison. Short matches can occur in several editions. No licence has been inferred from a match.
+- **Other devotional material.** The Scripture edition is identified. Confirm applicable permissions for the separate translated hymns, devotional readings and Acts listed in the [source review](sources.md).
 - **Deployment.** The editorial and usability scores below do not establish distribution rights, ecclesiastical approval or accessibility certification. Review the outstanding decisions before any release.
 
 ## Independent reviews
@@ -65,7 +65,7 @@ Each pathway now describes its purpose before the reader begins. St Joseph has i
 | Returning pilgrim | 4 / 4 | 9 / 9 | Restored position and leap-day renewal with an archive |
 | Mobile experience | 6 / 5 | 9 / 9 | Narrow portrait and landscape layouts |
 | Accessibility | 6 / 5 | 9 / 9 | Keyboard selection, date removal and 200% reader text |
-| PWA reliability | 5 / 5 | 9 / 9 | 168 cached entries, all 132 days and source notes offline |
+| PWA reliability | 5 / 5 | 9 / 9 | 168 cached entries at the time of review, all 132 days and source notes offline |
 | Architecture | 5 / 5 | 9 / 9 | Storage denial, migration, isolated journeys and stale tabs |
 
 After individual reviews, the interface was refined to retain the selected feast on the scheduled screen, place the preparation instruction above the Act and ensure Undo appears and receives focus only after completion.
@@ -80,6 +80,6 @@ TZ=Europe/London node tests/dates.mjs
 python tests/browser.py
 ```
 
-Chromium viewports cover 320×568, 360×800, 390×844, 412×915, 430×932, 768×1024, 1366×768 and 1920×1080. At 412 and 1366 the suite renders each day of every pathway after the server stops. It also tests date selection, voluntary records, printing controls, anniversary and removal. The corpus validator checks 132 days, 410 sections, 110 Scripture comparisons and ten shared prayers.
+Chromium viewports cover 320×568, 360×800, 390×844, 412×915, 430×932, 768×1024, 1366×768 and 1920×1080. At 412 and 1366 the suite renders each day of every pathway after the server stops. It also tests date selection, voluntary records, printing controls, anniversary and removal. The corpus validator checks 132 days, 410 sections, 110 Scripture readings and ten shared prayers.
 
-Physical installation, TalkBack, VoiceOver, Safari, native browser zoom and OS notification delivery remain unverified. Reminders require the app to remain open and the browser to run timers. Logos is opt-in and requires connectivity. Old date-only history cannot identify out-of-order readings or distinguish a summary from a completed reading. Migration maps dates relative to the saved start and retains the original list.
+Physical installation, TalkBack, VoiceOver, Safari, native browser zoom and OS notification delivery remain unverified. Reminders require the app to remain open and the browser to run timers. Optional Bible lookups work offline. Old date-only history cannot identify out-of-order readings or distinguish a summary from a completed reading. Migration maps dates relative to the saved start and retains the original list.

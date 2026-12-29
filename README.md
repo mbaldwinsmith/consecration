@@ -4,7 +4,7 @@
 
 A guided 33-day prayer companion with Marian and St Joseph pathways. Built with vanilla JavaScript modules and no build step.
 
-Read the [Fiat Edition review](review/README.md), [calendar notes](review/calendar.md), [Scripture comparison register](review/scripture.md) and [devotional sources](review/sources.md). Publication and distribution permissions are under review.
+Read the [Fiat Edition review](review/README.md), [calendar notes](review/calendar.md), [Douay–Rheims reading register](review/scripture.md) and [devotional sources](review/sources.md). All 110 daily Scripture readings use the public-domain [Douay–Rheims American Edition (1899)](https://ebible.org/details.php?id=engDRA), courtesy of eBible.org. Other devotional sources remain under review.
 
 ## Features
 
@@ -13,7 +13,7 @@ Read the [Fiat Edition review](review/README.md), [calendar notes](review/calend
 - **Journey** — previous reflections, saved reading positions, optional counts and separate records for each pathway. Summary reading is distinct from completing a day.
 - **Consecration** — the Traditional Act follows 33 days of preparation. The other pathways include the Act on Day 33. Print the Act with optional signature lines and choose whether to save its date on this device.
 - **Offline library** — wait for the ready message in Menu before disconnecting. Install through the browser or the in-app option where supported. Clearing browser data may remove saved journeys and offline content.
-- **Optional extras** — daily reminders require an open app, notification permission and running browser timers. Bible tooltips load an external Logos script when enabled.
+- **Optional extras** — daily reminders require an open app, notification permission and running browser timers. Enable Bible references in Settings to open the cited passages offline.
 
 ---
 
@@ -28,7 +28,7 @@ Read the [Fiat Edition review](review/README.md), [calendar notes](review/calend
 | Offline | Service Worker (Cache API) |
 | Notifications | In-page timer and service worker notifications |
 | Speech | Web Speech API (`SpeechSynthesis`) |
-| Bible refs | Logos Reftagger (external script, graceful offline fallback) |
+| Bible refs | Local Douay–Rheims passages in data/inline.json |
 | Icons | Static PNG (192 × 192, 512 × 512, maskable 512 × 512) |
 
 ---

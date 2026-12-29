@@ -1,5 +1,5 @@
 // Bump for every published change, including prayer and icon updates.
-const VERSION = 'consecration-fiat-3';
+const VERSION = 'consecration-fiat-4';
 const paths = [
   '/',
   '/index.html',
@@ -12,6 +12,7 @@ const paths = [
   '/data/liturgical-calendar.json',
   '/data/england-wales.json',
   '/data/scripture.json',
+  '/data/inline.json',
   '/data/sources.json',
   '/js/plugins/consecration.js',
   '/js/app.js',

@@ -61,11 +61,7 @@ function render() {
     lines,
     el('p', mode().label, 'sample'),
     toggle('Show streak and counts in Journey', 'consecration.tracking'),
-    toggle(
-      'Bible tooltips · external Logos script (reload to fully disable)',
-      'consecration.refs',
-      () => location.reload(),
-    ),
+    toggle('Open Bible references in the offline Douay–Rheims reader', 'consecration.refs'),
   );
   root.append(panel);
   const paths = el('section', null, 'panel');

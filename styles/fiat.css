@@ -829,3 +829,28 @@ article .invitation {
     font-size: 1.15em;
   }
 }
+.verse-link {
+  padding: 0 0.15em;
+  min-height: 1.5em;
+  border: none;
+  background: transparent;
+  color: var(--blue);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+.verse-card {
+  max-height: 85dvh;
+  overflow-y: auto;
+}
+@media print {
+  .verse-card {
+    display: none !important;
+  }
+  article .verse-link {
+    display: inline !important;
+    text-decoration: none;
+    padding: 0;
+    color: black;
+  }
+}

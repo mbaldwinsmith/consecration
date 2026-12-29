@@ -198,7 +198,7 @@ function section(s, i, attribution) {
   }
   if (attribution)
     block.append(
-      details(s.type === 'scripture' ? 'Text comparison' : 'Source note', el('p', attribution)),
+      details(s.type === 'scripture' ? 'Douay–Rheims · 1899' : 'Source note', el('p', attribution)),
     );
   if (s.items) {
     const list = el('ul');
@@ -233,10 +233,8 @@ function attribution(s, n, sources, scripture) {
   const path = mode().name.split(':')[1] + '/' + n;
   if (s.type === 'scripture')
     return (
-      (scripture[path] || 'Translation unconfirmed. See the cited passage for context.')
-        .replace(/\bRSVCE\b/g, 'Revised Standard Version Catholic Edition')
-        .replace(/\bESV\b/g, 'English Standard Version') +
-      ' A comparison does not identify the original edition.'
+      scripture[path] ||
+      'Douay–Rheims American Edition (1899). Public domain, courtesy of eBible.org.'
     );
   const key = s.sharedKey ? 'shared/' + s.sharedKey : path + '/' + s.id;
   return sources[key] || (s.type === 'meditation' ? 'Editorial reflection for this journey.' : '');

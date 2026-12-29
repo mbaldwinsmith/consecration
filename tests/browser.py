@@ -75,6 +75,7 @@ def checks(browser,w,h):
     page.reload()
     page.wait_for_selector('.days a')
     paths=['traditional','contemporary','lite','joseph'] if w in [412,1366] else ['traditional']
+    page.evaluate("localStorage.setItem('consecration.refs','true')")
     for mode in paths:
         page.evaluate("""m=>{localStorage.setItem('consecration.mode',JSON.stringify('mode:'+m));
           localStorage.setItem('consecration.trips.mode:'+m,localStorage.getItem('consecration.trips.mode:traditional'))}""",mode)
@@ -84,6 +85,17 @@ def checks(browser,w,h):
             page.wait_for_function('title=>document.querySelector("article h1")?.textContent===title',arg=data["title"])
             assert page.locator('article section').count()==len(data["sections"])+len(data.get("dailyPrayers",[]))
             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(mode,n,w)
+            for section in data["sections"]:
+                if section["type"]=="scripture":
+                    assert page.locator('article blockquote').all_text_contents()==section["text"].split('\n\n')
+                    assert 'Douay–Rheims' in page.locator('.scripture summary').inner_text()
+            if mode=='contemporary' and n==2:
+                verse=page.get_by_role('button',name='Lk 1:34',exact=True)
+                verse.click()
+                assert 'How shall this be done' in page.locator('dialog').inner_text()
+                page.keyboard.press('Escape')
+                page.locator('dialog').wait_for(state='detached')
+                assert verse.evaluate('el=>document.activeElement===el')
             if n==33:
                 page.locator('article header button.shortcut').click()
                 assert page.locator('.act h2').evaluate('h=>h===document.activeElement')
