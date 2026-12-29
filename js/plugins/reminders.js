@@ -14,7 +14,7 @@ async function check() {
     await reg.showNotification('Consecration', {
       body: 'Your daily reading is waiting.',
       tag: 'consecration',
-      icon: '/icons/icon-192.png',
+      icon: '/icons/marian-192.png',
     });
     set('consecration.notified', today());
   } catch {

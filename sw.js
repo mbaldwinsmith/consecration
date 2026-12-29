@@ -1,14 +1,18 @@
 // Bump for every published change, including prayer and icon updates.
-const VERSION = 'consecration-fiat-4';
+const VERSION = 'consecration-fiat-5';
 const paths = [
   '/',
   '/index.html',
   '/manifest.json',
   '/styles/fiat.css',
   '/icons/fiat.svg',
-  '/icons/icon-192.png',
-  '/icons/icon-512.png',
-  '/icons/maskable-512.png',
+  '/icons/favicon.svg',
+  '/icons/favicon-16.png',
+  '/icons/favicon-32.png',
+  '/icons/apple-touch-icon.png',
+  '/icons/marian-192.png',
+  '/icons/marian-512.png',
+  '/icons/marian-maskable.png',
   '/data/liturgical-calendar.json',
   '/data/england-wales.json',
   '/data/scripture.json',

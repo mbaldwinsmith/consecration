@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Consecration</title>
+  <rect width="32" height="32" rx="7" fill="#102e62"/>
+  <path fill="#ffd276" d="M14 2H18V6H23V9H18V14L16 17 14 14V9H9V6H14Z"/>
+  <path fill="#fffae6" d="M4 12H10L16 22 22 12H28V28H24V16L17 28H15L8 16V28H4Z"/>
+</svg>
