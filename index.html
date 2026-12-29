@@ -1,10 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#1a1a2e" />
-    <meta name="description" content="A guided 33-day Marian consecration app for daily prayer and reflection." />
+    <meta name="theme-color" content="#102744" />
+    <meta
+      name="description"
+      content="A guided 33-day Marian consecration app for daily prayer and reflection."
+    />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Consecration" />
@@ -12,43 +15,31 @@
     <title>Consecration</title>
     <link rel="manifest" href="manifest.json" />
     <link rel="apple-touch-icon" href="icons/icon-192.png" />
-    <link rel="stylesheet" href="styles/base.css" />
-    <link rel="stylesheet" href="styles/theme.css" />
-    <link rel="stylesheet" href="styles/animations.css" />
-    <link rel="stylesheet" href="styles/layout.css" />
-    <link rel="stylesheet" href="styles/components.css" />
-    <link rel="modulepreload" href="js/app.js" />
-    <link rel="modulepreload" href="js/core/state.js" />
-    <link rel="modulepreload" href="js/core/events.js" />
-    <link rel="modulepreload" href="js/core/plugin.js" />
-    <link rel="modulepreload" href="js/core/router.js" />
-    <link rel="modulepreload" href="js/plugins/reader.js" />
-    <link rel="modulepreload" href="js/plugins/theme.js" />
+    <link rel="icon" href="icons/fiat.svg" />
+    <link rel="stylesheet" href="styles/fiat.css" />
   </head>
   <body>
-    <header>
-      <div class="header-inner">
-        <span class="header-title">Consecration</span>
-        <div class="header-actions" role="toolbar" aria-label="App controls"></div>
-      </div>
-      <div class="progress-bar">
-        <div class="progress-bar__fill"></div>
-      </div>
+    <header id="mast">
+      <a class="brand" href="#/"
+        ><img src="icons/fiat.svg" alt="" width="36" height="36" />Consecration</a
+      >
+      <div id="tools" hidden><button id="quiet">Quiet</button></div>
+      <details id="menu">
+        <summary>Menu</summary>
+        <div class="header-actions">
+          <a href="#/">Today</a>
+          <a href="#/journey">Journey</a>
+          <a href="#/settings">Settings</a>
+          <div id="install"></div>
+          <span id="offline" role="status"></span>
+        </div>
+      </details>
     </header>
-
-    <main id="root" role="main" aria-live="polite"></main>
-
+    <button id="exit" aria-label="Exit quiet reading">Exit</button>
+    <p id="storage" role="alert" hidden>Storage unavailable · Session only</p>
+    <main id="root"></main>
     <nav aria-label="Day navigation" class="nav-day"></nav>
-
-    <footer>
-      <p>Made with devotion</p>
-    </footer>
-
-    <script>
-      if ('serviceWorker' in navigator) {
-        navigator.serviceWorker.register('/sw.js');
-      }
-    </script>
+    <footer>Made with devotion</footer>
     <script type="module" src="js/app.js"></script>
   </body>
 </html>

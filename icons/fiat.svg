@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <radialGradient id="sky" cy=".3" r=".8"><stop stop-color="#29557b"/><stop offset="1" stop-color="#102744"/></radialGradient>
+ <path id="s" d="M0-13 3-3 12 0 3 3 0 13-3 3-12 0-3-3Z"/>
+ <g id="arc"><use href="#s" y="-171"/><use href="#s" y="-171" transform="rotate(30)"/><use href="#s" y="-171" transform="rotate(60)"/></g>
+</defs>
+<rect width="512" height="512" fill="url(#sky)"/>
+<g transform="translate(256 256)" fill="#f6d598">
+<circle r="195" fill="none" stroke="#c9a86a" stroke-width="3"/>
+<use href="#arc"/><use href="#arc" transform="rotate(90)"/><use href="#arc" transform="rotate(180)"/><use href="#arc" transform="rotate(270)"/>
+<path d="M0-137 7-103 34-96 7-89 0-53-7-89-34-96-7-103Z"/>
+<path fill="#fff3d6" d="M-120-76H-64L0 51 61-76H116V-69Q91-69 92-48L97 58Q98 78 122 78V85H39V78Q68 78 66 56L61-42-5 91H-11L-78-40-82 53Q-83 78-55 78V85H-124V78Q-98 78-97 53L-92-49Q-92-69-120-69Z"/>
+<path d="M-95 94Q0 153 95 94Q0 190-95 94Z"/>
+</g></svg>

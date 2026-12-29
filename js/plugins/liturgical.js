@@ -1,84 +1,57 @@
+import { today, offset, pretty } from '../core/journey.js';
+import { details, el } from '../core/ui.js';
 export const name = 'plugin:liturgical';
-
 let calendar = [];
-let eventsRef = null;
-
-export function getSuggestedStartDates(windowDays = 60) {
-  const now = new Date();
-  now.setHours(0, 0, 0, 0);
-  const windowEnd = new Date(now);
-  windowEnd.setDate(windowEnd.getDate() + windowDays);
-
-  const suggestions = [];
-
-  for (const feast of calendar) {
-    // Check current year and next to cover rolling windows that span year boundaries
-    for (let yearOffset = 0; yearOffset <= 1; yearOffset++) {
-      const year = now.getFullYear() + yearOffset;
-      const feastDate = new Date(year, feast.month - 1, feast.day);
-      const startDate = new Date(feastDate);
-      startDate.setDate(startDate.getDate() - 33);
-
-      if (startDate >= now && startDate <= windowEnd) {
-        const fmt = (d) =>
-          `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-        suggestions.push({
-          feastName: feast.feast,
-          feastDate: fmt(feastDate),
-          startDate: fmt(startDate),
-        });
+export function planner(start, modeSelect) {
+  const list = el('select');
+  list.setAttribute('aria-label', 'Fixed dates');
+  function populate() {
+    list.replaceChildren(new Option('Choose a date…', ''));
+    const now = today();
+    const year = Number(now.slice(0, 4));
+    const options = [];
+    for (const f of calendar) {
+      if (f.feast.includes('Joseph') !== (modeSelect.value === 'mode:joseph')) continue;
+      for (const y of [year, year + 1, year + 2]) {
+        const feast = today(new Date(y, f.month - 1, f.day));
+        const date = offset(feast, -33);
+        if (date >= now && date <= offset(now, 365))
+          options.push([date, f.feast + ' · ' + pretty(feast)]);
       }
     }
+    for (const [date, title] of options.sort()) list.add(new Option(title, date));
   }
-
-  return suggestions.sort((a, b) => a.startDate.localeCompare(b.startDate));
-}
-
-function renderSuggestedDates(container) {
-  const section = document.createElement('section');
-  section.className = 'card';
-
-  const h2 = document.createElement('h2');
-  h2.textContent = 'Suggested Start Dates';
-  section.appendChild(h2);
-
-  const suggestions = getSuggestedStartDates(60);
-
-  if (suggestions.length === 0) {
-    const p = document.createElement('p');
-    p.className = 'prose';
-    p.textContent = 'No feast days in the next 60 days.';
-    section.appendChild(p);
-  } else {
-    for (const { feastName, feastDate, startDate } of suggestions) {
-      const row = document.createElement('p');
-      row.className = 'prose';
-      const start = new Date(`${startDate}T00:00:00`);
-      const feast = new Date(`${feastDate}T00:00:00`);
-      row.textContent =
-        `Start ${start.toLocaleDateString('en-US', { month: 'long', day: 'numeric' })} ` +
-        `to finish on ${feastName}, ${feast.toLocaleDateString('en-US', { month: 'long', day: 'numeric' })}`;
-      section.appendChild(row);
-    }
+  const result = el('output');
+  function show() {
+    result.textContent = list.value ? 'Starting Day · ' + pretty(list.value) : '';
   }
-
-  container.appendChild(section);
-}
-
-export async function init(state, events) {
-  eventsRef = events;
-
-  try {
-    const res = await fetch('data/liturgical-calendar.json');
-    if (res.ok) calendar = await res.json();
-  } catch {
-    // Offline or file absent — suggestions will be empty
-  }
-
-  // Contribute the Suggested Start Dates section whenever the settings view is rendered
-  events.on('route:settings', ({ container }) => {
-    renderSuggestedDates(container);
+  list.onchange = () => {
+    if (list.value) start.value = list.value;
+    show();
+  };
+  modeSelect.addEventListener('change', () => {
+    populate();
+    show();
   });
+  start.addEventListener('input', () => {
+    list.value = '';
+    show();
+  });
+  populate();
+  const group = details(
+    'Suggested Start Dates',
+    el('p', 'Fixed dates · 33 days before · Check local transfers', 'hint'),
+    list,
+    result,
+  );
+  group.hidden = !calendar.length;
+  return group;
 }
-
-export function destroy() {}
+export async function init() {
+  try {
+    const response = await fetch('data/liturgical-calendar.json', {
+      signal: AbortSignal.timeout(3500),
+    });
+    if (response.ok) calendar = await response.json();
+  } catch {}
+}

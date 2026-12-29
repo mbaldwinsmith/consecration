@@ -1,57 +1,55 @@
-import { KEYS } from '../core/state.js';
-
+import { KEYS, get, set } from '../core/state.js';
+import { today } from '../core/journey.js';
+import { el, button } from '../core/ui.js';
 export const name = 'plugin:reminders';
 
-let button = null;
-
-function messageServiceWorker(data) {
-  if (!navigator.serviceWorker) return;
-  navigator.serviceWorker.ready
-    .then(reg => reg.active?.postMessage(data))
-    .catch(() => {});
+async function check() {
+  if (!get(KEYS.REMINDERS) || Notification.permission !== 'granted') return;
+  const now = new Date();
+  const time = get(KEYS.REMINDER_TIME) || '08:00';
+  if (now.toTimeString().slice(0, 5) !== time || get('consecration.notified') === today()) return;
+  const reg = await navigator.serviceWorker.getRegistration();
+  if (!reg?.active) return;
+  try {
+    await reg.showNotification('Consecration', {
+      body: 'Your daily reading is waiting.',
+      tag: 'consecration',
+      icon: '/icons/icon-192.png',
+    });
+    set('consecration.notified', today());
+  } catch {
+    set(KEYS.REMINDERS, false);
+  }
 }
-
-function updateButton(enabled) {
-  if (!button) return;
-  button.textContent = enabled ? '🔔' : '🔕';
-  button.setAttribute('aria-label', enabled ? 'Disable daily reminders' : 'Enable daily reminders');
-}
-
-export async function init(state, events) {
-  if (!('Notification' in window) || Notification.permission === 'denied') return;
-
-  const enabled = state.get(KEYS.REMINDERS) || false;
-
-  button = document.createElement('button');
-  button.className = 'btn--icon';
-  updateButton(enabled);
-
-  button.addEventListener('click', async () => {
-    const currentlyEnabled = state.get(KEYS.REMINDERS) || false;
-
-    if (!currentlyEnabled) {
-      const permission = await Notification.requestPermission();
-      if (permission === 'granted') {
-        const reminderTime = state.get(KEYS.REMINDER_TIME) || '08:00';
-        state.set(KEYS.REMINDERS, true);
-        state.set(KEYS.REMINDER_TIME, reminderTime);
-        messageServiceWorker({ type: 'SCHEDULE_REMINDER', time: reminderTime });
-        updateButton(true);
-      } else if (permission === 'denied') {
-        button.remove();
-        button = null;
-      }
-    } else {
-      state.set(KEYS.REMINDERS, false);
-      messageServiceWorker({ type: 'CANCEL_REMINDER' });
-      updateButton(false);
-    }
+export function reminder() {
+  const group = el('div');
+  const label = el('label', 'Daily Reminder · While app is open');
+  const time = el('input');
+  time.type = 'time';
+  time.value = get(KEYS.REMINDER_TIME) || '08:00';
+  time.onchange = () => {
+    if (time.value) set(KEYS.REMINDER_TIME, time.value);
+  };
+  label.append(time);
+  const btn = button('', async () => {
+    if (get(KEYS.REMINDERS)) set(KEYS.REMINDERS, false);
+    else set(KEYS.REMINDERS, (await Notification.requestPermission()) === 'granted');
+    refresh();
   });
-
-  document.querySelector('.header-actions')?.appendChild(button);
+  function refresh() {
+    btn.disabled =
+      !('Notification' in window && 'serviceWorker' in navigator) ||
+      Notification.permission === 'denied';
+    btn.textContent = btn.disabled
+      ? 'Notifications unavailable'
+      : get(KEYS.REMINDERS)
+        ? 'Disable daily reminders'
+        : 'Enable daily reminders';
+  }
+  refresh();
+  group.append(label, btn);
+  return group;
 }
-
-export function destroy() {
-  button?.remove();
-  button = null;
+export async function init() {
+  if ('Notification' in window && 'serviceWorker' in navigator) setInterval(check, 30000);
 }

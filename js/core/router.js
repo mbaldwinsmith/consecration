@@ -6,7 +6,10 @@ export function on(pattern, handler) {
 }
 
 export function navigate(hash) {
-  window.location.hash = hash;
+  if (window.location.hash !== hash) {
+    window.location.hash = hash;
+    return;
+  }
   // hashchange will fire and call resolve; call directly for same-hash navigations
   resolve(window.location.hash);
 }
@@ -24,6 +27,7 @@ function parseParts(path) {
 }
 
 function resolve(hash) {
+  window.dispatchEvent(new Event('routechange'));
   const path = hash.replace(/^#\/?/, '');
   const pathParts = parseParts(path);
 
@@ -37,6 +41,7 @@ function resolve(hash) {
       return;
     }
   }
+  navigate('#/');
 }
 
 function matchRoute(routeParts, pathParts) {

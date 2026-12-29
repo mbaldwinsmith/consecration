@@ -16,7 +16,7 @@ export async function init(state, events) {
     if (!button) {
       button = document.createElement('button');
       button.className = 'btn--icon';
-      button.textContent = '⬇️';
+      button.textContent = 'Install app';
       button.setAttribute('aria-label', 'Install app');
 
       button.addEventListener('click', async () => {
@@ -27,7 +27,7 @@ export async function init(state, events) {
         removeButton();
       });
 
-      document.querySelector('.header-actions')?.appendChild(button);
+      document.querySelector('#install')?.appendChild(button);
     }
   });
 

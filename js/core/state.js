@@ -1,4 +1,5 @@
 const PREFIX = 'consecration.';
+const memory = new Map();
 const subscribers = new Map();
 
 export const KEYS = {
@@ -12,6 +13,7 @@ export const KEYS = {
 };
 
 export function get(key) {
+  if (memory.has(key)) return memory.get(key);
   try {
     const raw = localStorage.getItem(key);
     return raw === null ? null : JSON.parse(raw);
@@ -23,10 +25,12 @@ export function get(key) {
 export function set(key, value) {
   try {
     localStorage.setItem(key, JSON.stringify(value));
+    memory.delete(key);
   } catch {
-    // Storage unavailable (Safari Private Mode, quota exceeded) — state is in-memory only for this session
+    memory.set(key, value);
+    document.getElementById('storage').hidden = false;
   }
-  subscribers.get(key)?.forEach(cb => cb(value));
+  subscribers.get(key)?.forEach((cb) => cb(value));
 }
 
 export function subscribe(key, callback) {
@@ -40,7 +44,12 @@ export function unsubscribe(key, callback) {
 }
 
 export function reset() {
-  for (const key of Object.keys(localStorage)) {
-    if (key.startsWith(PREFIX)) localStorage.removeItem(key);
+  memory.clear();
+  try {
+    for (const key of Object.keys(localStorage)) {
+      if (key.startsWith(PREFIX)) localStorage.removeItem(key);
+    }
+  } catch {
+    document.getElementById('storage').hidden = false;
   }
 }

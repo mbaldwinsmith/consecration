@@ -10,18 +10,20 @@ function applyTheme(theme) {
   document.documentElement.dataset.theme = theme;
   if (!button) return;
   const isDark = theme === 'dark';
-  button.textContent = isDark ? '🌛' : '🌞';
+  button.textContent = isDark ? 'Light mode' : 'Dark mode';
   button.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
 }
 
 export async function init(state, events) {
   const stored = state.get(KEYS.THEME);
-  const isDark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+  const isDark = stored
+    ? stored === 'dark'
+    : window.matchMedia('(prefers-color-scheme: dark)').matches;
   document.documentElement.dataset.theme = isDark ? 'dark' : 'light';
 
   button = document.createElement('button');
   button.className = 'btn--icon';
-  button.textContent = isDark ? '🌛' : '🌞';
+  button.textContent = isDark ? 'Light mode' : 'Dark mode';
   button.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
 
   button.addEventListener('click', () => {
