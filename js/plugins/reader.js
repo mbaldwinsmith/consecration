@@ -3,6 +3,7 @@ import * as router from '../core/router.js';
 import * as registry from '../modes/registry.js';
 import {
   active,
+  actDate,
   begin,
   current,
   mode,
@@ -26,10 +27,26 @@ import {
   confirmAction,
   details,
 } from '../core/ui.js';
+import { printOptions, occasion, celebration } from './consecration.js';
 import { planner } from './liturgical.js';
 
 export const name = 'plugin:reader';
 const cache = new Map();
+const descriptions = {
+  traditional:
+    'Follow the four stages of St Louis de Montfort’s preparation, with readings, hymns and litanies.',
+  contemporary:
+    'Pray with Scripture and explore Mary’s place in the life of Christ through reflection and journalling.',
+  lite: 'A short prayer, a few lines of Scripture and a moment to reflect.',
+  joseph: 'Explore the life of St Joseph through Scripture, meditation and prayer.',
+};
+const names = {
+  marian:
+    'Over thirty-three days, prepare to give yourself to Jesus through Mary. Choose a path and a starting date, or return to the day you have reached.',
+  joseph:
+    'Spend thirty-three days in the company of St Joseph, reflecting on his life and preparing to entrust yourself to his care.',
+};
+
 async function json(path) {
   if (cache.has(path)) return cache.get(path);
   const response = await fetch(path);
@@ -45,7 +62,10 @@ export async function load(n, path = mode()) {
   ]);
   return {
     ...data,
-    sections: [...data.sections, ...(data.dailyPrayers || []).map((id) => shared[id])],
+    sections: [
+      ...data.sections,
+      ...(data.dailyPrayers || []).map((id) => ({ ...shared[id], sharedKey: id })),
+    ],
   };
 }
 const wordCount = (data) =>
@@ -59,14 +79,7 @@ function startScreen() {
   const emblem = el('img');
   emblem.src = 'icons/fiat.svg';
   emblem.alt = '';
-  intro.append(
-    emblem,
-    el('h1', 'Begin Your Consecration'),
-    el(
-      'p',
-      'Start your 33-day journey of consecration. Choose your preferred mode and begin today.',
-    ),
-  );
+  intro.append(emblem, el('h1', 'Begin Your Consecration'), el('p', names.marian));
   const form = el('form');
   const choices = el('fieldset', null, 'choices');
   choices.append(el('legend', 'Consecration Mode'));
@@ -97,7 +110,9 @@ function startScreen() {
         ? 'Start Today'
         : 'Schedule';
     document.body.dataset.mode = selected.value.split(':')[1];
-    preview.replaceChildren();
+    const pathName = document.body.dataset.mode;
+    intro.querySelector('p').textContent = pathName === 'joseph' ? names.joseph : names.marian;
+    preview.replaceChildren(el('p', descriptions[pathName]));
     if (started)
       preview.append(
         button(
@@ -145,7 +160,7 @@ function startScreen() {
     day.value = '1';
     update();
   };
-  plan.querySelector('select').addEventListener('change', () => {
+  plan.querySelector('#occasion').addEventListener('change', () => {
     day.value = '1';
     update();
   });
@@ -154,7 +169,11 @@ function startScreen() {
     const n = clamp(day.value);
     function go() {
       set(KEYS.MODE, selected.value);
-      begin(offset(date.value, 1 - n), n);
+      begin(
+        offset(date.value, 1 - n),
+        n,
+        plan.querySelector('#occasion').selectedOptions[0]?.dataset.feast,
+      );
       router.navigate('#/');
     }
     if (get('consecration.trips.' + selected.value)?.length)
@@ -168,7 +187,7 @@ function startScreen() {
   ready();
 }
 
-function section(s, i) {
+function section(s, i, attribution) {
   const block = el('section', null, s.type);
   block.id = 'section-' + i;
   if (s.audioKey) block.dataset.audioKey = s.audioKey;
@@ -176,18 +195,11 @@ function section(s, i) {
   block.append(title);
   if (s.id?.includes('consecration')) {
     block.classList.add('act');
-    block.append(
-      button(
-        'Print',
-        () => {
-          document.body.classList.add('printing');
-          window.print();
-          document.body.classList.remove('printing');
-        },
-        'print',
-      ),
-    );
   }
+  if (attribution)
+    block.append(
+      details(s.type === 'scripture' ? 'Text comparison' : 'Source note', el('p', attribution)),
+    );
   if (s.items) {
     const list = el('ul');
     for (const item of s.items) {
@@ -214,11 +226,29 @@ function section(s, i) {
     }
   }
   if (s.note) block.append(el('p', s.note, 'note'));
-  const print = block.querySelector('.print');
-  if (print) block.append(print);
+  if (block.classList.contains('act')) printOptions(block);
   return block;
 }
-function render(data, events) {
+function attribution(s, n, sources, scripture) {
+  const path = mode().name.split(':')[1] + '/' + n;
+  if (s.type === 'scripture')
+    return (
+      (scripture[path] || 'Translation unconfirmed. See the cited passage for context.')
+        .replace(/\bRSVCE\b/g, 'Revised Standard Version Catholic Edition')
+        .replace(/\bESV\b/g, 'English Standard Version') +
+      ' A comparison does not identify the original edition.'
+    );
+  const key = s.sharedKey ? 'shared/' + s.sharedKey : path + '/' + s.id;
+  return sources[key] || (s.type === 'meditation' ? 'Editorial reflection for this journey.' : '');
+}
+
+function render(data, events, sources, scripture, separate) {
+  if (separate) {
+    const act = data.sections.find((s) => s.id === 'act-of-consecration');
+    celebration(section(act, 0, attribution(act, 33, sources, scripture)));
+    events.emit('reader:rendered', { day: 33 });
+    return;
+  }
   const n = data.day;
   const article = el('article');
   const heading = el('header');
@@ -230,7 +260,7 @@ function render(data, events) {
   article.append(heading);
   const index = details('In this reading');
   for (const [i, s] of data.sections.entries()) {
-    const block = section(s, i);
+    const block = section(s, i, attribution(s, n, sources, scripture));
     const jump = button(s.title || s.reference, () => {
       index.open = false;
       const h = block.querySelector('h2');
@@ -240,7 +270,15 @@ function render(data, events) {
     });
     index.append(jump);
     article.append(block);
-    if (block.classList.contains('act')) heading.append(button(s.title, jump.onclick, 'shortcut'));
+    if (block.classList.contains('act')) {
+      heading.append(button(s.title, jump.onclick, 'shortcut'));
+      if (data.instruction) {
+        block.querySelector('h2').after(el('p', data.instruction, 'invitation preparation'));
+        article.append(
+          link('Consecration Day · ' + pretty(actDate(active())), '#/consecration', 'shortcut'),
+        );
+      } else article.append(occasion());
+    }
   }
   heading.append(index);
   const undo = button(
@@ -263,6 +301,7 @@ function render(data, events) {
       delete trip.summaries[n];
       save(trip);
       refresh();
+      undo.focus();
       status.textContent = '✓ Day Complete';
     },
     'primary complete-day-btn',
@@ -272,7 +311,7 @@ function render(data, events) {
   function refresh() {
     complete.disabled = !!active().done[n];
     undo.hidden = !complete.disabled;
-    complete.textContent = complete.disabled ? '✓ Day Complete' : 'Complete Day';
+    complete.textContent = complete.disabled ? '✓ Day Complete' : 'Conclude today’s prayer';
   }
   refresh();
   article.append(
@@ -293,7 +332,8 @@ function render(data, events) {
       link('Journey', '#/journey', 'shortcut'),
       link('New journey', '#/start', 'shortcut'),
     );
-  if (missed(active()).length) article.append(link('Catch up', '#/catchup', 'shortcut'));
+  if (missed(active()).length)
+    article.append(link('Previous reflections', '#/catchup', 'shortcut'));
   root.append(article);
   const nav = document.querySelector('.nav-day');
   nav.append(
@@ -318,24 +358,31 @@ export function error(n) {
 }
 export async function init(state, events) {
   migrate();
-  const open = async ({ n }) => {
+  const open = async ({ n, ceremony = false }) => {
     const trip = active();
     if (!trip) return startScreen();
     if (!n && trip.start > today()) {
       root.append(
         el('h1', mode().label),
-        el('p', 'Start date · ' + pretty(trip.start)),
+        el('p', 'Start date · ' + pretty(trip.start), 'centre'),
+        el('p', (trip.feast || 'Act of Consecration') + ' · ' + pretty(actDate(trip)), 'centre'),
         link('Journey', '#/journey', 'primary'),
         link('Settings', '#/settings', 'shortcut'),
       );
       ready();
       return;
     }
-    const day = n ? clamp(n) : current(trip);
+    const separate =
+      mode().name === 'mode:traditional' && (ceremony || (!n && today() >= actDate(trip)));
+    const day = separate ? 33 : n ? clamp(n) : current(trip);
     const token = revision;
     try {
-      const data = await load(day);
-      if (token === revision) render(data, events);
+      const [data, sources, scripture] = await Promise.all([
+        load(day),
+        json('data/sources.json'),
+        json('data/scripture.json'),
+      ]);
+      if (token === revision) render(data, events, sources, scripture, separate);
     } catch (e) {
       if (token === revision) {
         console.error(e);
@@ -346,4 +393,5 @@ export async function init(state, events) {
   router.on('/', open);
   router.on('/day/:n', open);
   router.on('/start', startScreen);
+  router.on('/consecration', () => open({ n: 33, ceremony: true }));
 }

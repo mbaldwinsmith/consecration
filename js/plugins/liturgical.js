@@ -1,57 +1,107 @@
-import { today, offset, pretty } from '../core/journey.js';
-import { details, el } from '../core/ui.js';
+import { today, offset, pretty, actDelay } from '../core/journey.js';
+import { details, el, select, link } from '../core/ui.js';
 export const name = 'plugin:liturgical';
-let calendar = [];
+let calendar = [],
+  regional = [];
+
 export function planner(start, modeSelect) {
+  const [label, region] = select(
+    'Calendar',
+    [
+      ['fixed', 'Fixed anniversaries'],
+      ['ew', 'England and Wales · 2027'],
+    ],
+    'fixed',
+  );
+  region.id = 'calendar';
+  const feastLabel = el('label', 'Occasion');
   const list = el('select');
-  list.setAttribute('aria-label', 'Fixed dates');
+  list.id = 'occasion';
+  feastLabel.append(list);
+  const result = el('output');
+  result.setAttribute('aria-live', 'polite');
+  const hint = el('p', '', 'hint');
   function populate() {
-    list.replaceChildren(new Option('Choose a date…', ''));
+    const local = region.value === 'ew';
     const now = today();
     const year = Number(now.slice(0, 4));
-    const options = [];
-    for (const f of calendar) {
-      if (f.feast.includes('Joseph') !== (modeSelect.value === 'mode:joseph')) continue;
-      for (const y of [year, year + 1, year + 2]) {
-        const feast = today(new Date(y, f.month - 1, f.day));
-        const date = offset(feast, -33);
-        if (date >= now && date <= offset(now, 365))
-          options.push([date, f.feast + ' · ' + pretty(feast)]);
-      }
+    const delay = actDelay(modeSelect.value);
+    const dates = local
+      ? regional
+      : calendar.flatMap((f) =>
+          [year, year + 1, year + 2, year + 3].map((y) => ({
+            feast: f.feast,
+            date: today(new Date(y, f.month - 1, f.day)),
+          })),
+        );
+    const options = dates
+      .filter((f) => f.feast.includes('Joseph') === (modeSelect.value === 'mode:joseph'))
+      .sort((a, b) => a.date.localeCompare(b.date));
+    list.replaceChildren(new Option('Choose a date…', ''));
+    for (const item of options) {
+      const date = offset(item.date, -delay);
+      if (date < now || date > start.max) continue;
+      const option = new Option(item.feast + ' · ' + pretty(item.date), date);
+      option.dataset.feast = item.feast;
+      if (item.source) option.dataset.source = item.source;
+      list.add(option);
     }
-    for (const [date, title] of options.sort()) list.add(new Option(title, date));
-  }
-  const result = el('output');
-  function show() {
-    result.textContent = list.value ? 'Starting Day · ' + pretty(list.value) : '';
+    list.disabled = list.length === 1;
+    hint.textContent =
+      (local
+        ? 'Verified observances for 2027 only.'
+        : 'Fixed dates do not include local transfers.') +
+      ' ' +
+      (list.disabled
+        ? 'No available dates. Enter a custom start date above.'
+        : delay === 33
+          ? 'The Act follows Day 33.'
+          : 'The Act falls on Day 33.');
+    result.replaceChildren();
   }
   list.onchange = () => {
-    if (list.value) start.value = list.value;
-    show();
+    start.value = list.value || today();
+    result.replaceChildren();
+    if (!list.value) return;
+    result.append(
+      el(
+        'p',
+        'Start · ' +
+          pretty(list.value) +
+          '   /   Act · ' +
+          pretty(offset(list.value, actDelay(modeSelect.value))),
+      ),
+    );
+    const url = list.selectedOptions[0].dataset.source;
+    if (url && /^https:\/\/(www\.)?liturgyoffice.org.uk\//.test(url)) {
+      const source = link('Liturgy Office calendar ↗', url);
+      source.target = '_blank';
+      source.rel = 'noopener noreferrer';
+      result.append(source);
+    }
   };
-  modeSelect.addEventListener('change', () => {
+  region.onchange = () => {
+    if (list.value) {
+      start.value = today();
+      start.dispatchEvent(new Event('change'));
+    }
     populate();
-    show();
-  });
+  };
+  modeSelect.addEventListener('change', populate);
   start.addEventListener('input', () => {
     list.value = '';
-    show();
+    result.replaceChildren();
   });
   populate();
-  const group = details(
-    'Suggested Start Dates',
-    el('p', 'Fixed dates · 33 days before · Check local transfers', 'hint'),
-    list,
-    result,
-  );
-  group.hidden = !calendar.length;
-  return group;
+  return details('Suggested Start Dates', label, hint, feastLabel, result);
 }
 export async function init() {
-  try {
-    const response = await fetch('data/liturgical-calendar.json', {
-      signal: AbortSignal.timeout(3500),
-    });
-    if (response.ok) calendar = await response.json();
-  } catch {}
+  const read = async (path) => {
+    try {
+      const res = await fetch('data/' + path + '.json', { signal: AbortSignal.timeout(3500) });
+      if (res.ok) return await res.json();
+    } catch {}
+    return [];
+  };
+  [calendar, regional] = await Promise.all(['liturgical-calendar', 'england-wales'].map(read));
 }

@@ -7,6 +7,7 @@
   "required": ["day", "title", "theme", "sections", "catchupSummary"],
   "additionalProperties": false,
   "properties": {
+    "instruction": {"type":"string","minLength":1},
     "phase": {"enum":["preparation","week1","week2","week3"]},
     "dailyPrayers": {"type":"array","items":{"type":"string","minLength":1},"uniqueItems":true},
     "day": {

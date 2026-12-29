@@ -2,23 +2,18 @@
 
 **[consecration.live](https://consecration.live)**
 
-A guided 33-day Marian consecration progressive web app (PWA) for daily prayer and reflection. Built with vanilla JavaScript ES modules, zero build tools, and zero dependencies.
+A guided 33-day prayer companion with Marian and St Joseph pathways. Built with vanilla JavaScript modules and no build step.
 
----
+Read the [Fiat Edition review](review/README.md), [calendar notes](review/calendar.md), [Scripture comparison register](review/scripture.md) and [devotional sources](review/sources.md). Publication and distribution permissions are under review.
 
 ## Features
 
-- **Four consecration modes** — Traditional (St. Louis de Montfort), Contemporary, Lite, and St. Joseph
-- **Daily prayer reader** — scripture passages, meditations, prayers, and litanies rendered from modular JSON files
-- **Catch-up system** — summarised readings for missed days so you can stay on track
-- **Streak tracker** — a discreet counter and optional calendar view of completed days
-- **Liturgical calendar** — suggested start dates calculated to finish on major Marian feast days
-- **Light / dark theme** — respects system preference, overridable with the 🌞/🌛 button
-- **Daily reminders** — optional browser push notifications via the 🔔/🔕 button
-- **PWA install** — installable on desktop and mobile via the ⬇️ button
-- **Offline-capable** — service worker caches all shell assets and prayer content
-- **Accessible** — WCAG AA contrast, full keyboard navigation, screen-reader labels throughout
-- **Bible reference tooltips** — Logos Reftagger integration for inline scripture hover cards
+- **Four pathways** — Traditional, Contemporary, Lite and St Joseph. The planner offers custom dates, fixed anniversaries and verified England and Wales observances for 2027.
+- **Daily reader** — adjustable text and spacing, dark theme, quiet reading, source notes and a section index.
+- **Journey** — previous reflections, saved reading positions, optional counts and separate records for each pathway. Summary reading is distinct from completing a day.
+- **Consecration** — the Traditional Act follows 33 days of preparation. The other pathways include the Act on Day 33. Print the Act with optional signature lines and choose whether to save its date on this device.
+- **Offline library** — wait for the ready message in Menu before disconnecting. Install through the browser or the in-app option where supported. Clearing browser data may remove saved journeys and offline content.
+- **Optional extras** — daily reminders require an open app, notification permission and running browser timers. Bible tooltips load an external Logos script when enabled.
 
 ---
 
@@ -31,7 +26,7 @@ A guided 33-day Marian consecration progressive web app (PWA) for daily prayer a
 | State | `localStorage` with a namespaced state module |
 | Routing | Hash-based client-side router |
 | Offline | Service Worker (Cache API) |
-| Notifications | Web Notifications API + Service Worker messaging |
+| Notifications | In-page timer and service worker notifications |
 | Speech | Web Speech API (`SpeechSynthesis`) |
 | Bible refs | Logos Reftagger (external script, graceful offline fallback) |
 | Icons | Static PNG (192 × 192, 512 × 512, maskable 512 × 512) |
@@ -76,4 +71,4 @@ See `prayers/schema.json` for the full JSON Schema (draft-07).
 
 ## Deployment
 
-The app is a static site with no server-side logic. Deploy to any static host (Netlify, GitHub Pages, Cloudflare Pages, etc.). All hosts listed serve `index.html` for the root path by default, which is all that is required.
+The app is a static site with no server-side logic. Serve at the origin root over HTTPS. Version the service worker with each release, then verify the library in a fresh offline tab. See the [review](review/) for tests and outstanding permissions.

@@ -1,10 +1,16 @@
 {
   "day": 33,
-  "title": "The Act of Consecration — Day of Completion",
+  "title": "The final day of preparation",
   "theme": "Third Week — Knowledge of Jesus Christ",
   "phase": "week3",
-  "dailyPrayers": ["litany-holy-ghost", "ave-maris-stella", "litany-holy-name", "prayer-to-mary", "o-jesus-living-in-mary"],
-  "catchupSummary": "The thirty-three days of preparation are complete. From the Imitation of Christ: approach the altar with humility and burning desire. From True Devotion: this is the moment of total consecration — give yourself entirely to Jesus through Mary. Tomorrow, on a Marian feast day, recite the Act of Consecration.",
+  "dailyPrayers": [
+    "litany-holy-ghost",
+    "ave-maris-stella",
+    "litany-holy-name",
+    "prayer-to-mary",
+    "o-jesus-living-in-mary"
+  ],
+  "catchupSummary": "The thirty-three days of preparation are complete. Approach the altar with humility and burning desire. Tomorrow, pray the Act of Consecration to Jesus through Mary. If you wish, sign and date a copy to keep.",
   "sections": [
     {
       "id": "reading-imitation",
@@ -15,14 +21,15 @@
     {
       "id": "reading-true-devotion",
       "type": "meditation",
-      "title": "True Devotion to the Blessed Virgin Mary, Nos. 261–265: The Hour of Consecration",
-      "text": "After having employed twelve days in emptying oneself of the spirit of the world, and twelve days in filling oneself with the spirit of Jesus through the most holy Virgin, we shall consecrate ourselves on the thirty-third day.\n\nWe shall give ourselves entirely to the most holy Virgin, as an instrument in her hands for the greater glory of God. We shall give her our body with all its senses and members; our soul with all its powers; our exterior goods of fortune, whether present or to come; our interior and spiritual goods — the value of our good actions, past, present, and to come.\n\nThis devotion is the surest, easiest, shortest, and most perfect way to go to Jesus and to be united to Him. It is the most perfect renewal of the vows and promises of Holy Baptism. It is the most efficacious means of ensuring the sanctification of our souls and of receiving the fullness of grace.\n\nAfter making this consecration we must have a special devotion for each day — to renew it often, particularly in moments of temptation, and to never perform any voluntary action contrary to the spirit of this consecration: that is, to act at all times as a true child of Mary, in total dependence upon her, for the greater glory of Jesus Christ.\n\nGo, then, to Mary with confidence. Give yourself to her without reserve. Tell her: 'O Mary, I am all thine, and all I have is thine.' And she will give you to Jesus, and Jesus will give you to the Father, and you will be lost in God — which is the one thing necessary."
+      "title": "Meditation on the hour of consecration",
+      "text": "We have spent twelve days turning away from the spirit of the world, and three weeks seeking to know ourselves, Mary and Jesus Christ. Tomorrow we shall offer ourselves to Jesus through Mary, renewing the promises of our baptism.\n\nWe shall give ourselves entirely to the most holy Virgin, as an instrument in her hands for the greater glory of God. We shall give her our body with all its senses and members; our soul with all its powers; our exterior goods of fortune, whether present or to come; our interior and spiritual goods — the value of our good actions, past, present, and to come.\n\nThis devotion is the surest, easiest, shortest, and most perfect way to go to Jesus and to be united to Him. It is the most perfect renewal of the vows and promises of Holy Baptism. It is the most efficacious means of ensuring the sanctification of our souls and of receiving the fullness of grace.\n\nAfter making this consecration we must have a special devotion for each day — to renew it often, particularly in moments of temptation, and to never perform any voluntary action contrary to the spirit of this consecration: that is, to act at all times as a true child of Mary, in total dependence upon her, for the greater glory of Jesus Christ.\n\nGo, then, to Mary with confidence. Give yourself to her without reserve. Tell her: 'O Mary, I am all thine, and all I have is thine.' And she will give you to Jesus, and Jesus will give you to the Father, and you will be lost in God — which is the one thing necessary."
     },
     {
       "id": "act-of-consecration",
       "type": "meditation",
       "title": "Act of Consecration to Jesus Through Mary",
-      "text": "O Eternal and Incarnate Wisdom, O sweetest and most adorable Jesus, true God and true Man — I adore You in the depths of Your love for us, and I adore You dwelling in the womb of Mary. I give You thanks for having lowered Yourself, taking on human flesh in order to set us free.\n\nI acknowledge my unworthiness before Your holy majesty. I have too long offended You by my sins; too long I have followed the spirit of this world. This day I renounce the world entirely, with all its empty allurements, and I consecrate myself completely to You through Your holy Mother.\n\nI choose You this day, O Mary, in the presence of the whole court of heaven, as my Mother, my Queen, and my Advocate. I give and consecrate to you, as your child and servant, my body and soul, my goods both interior and exterior, and the value of all my prayers and good works, past, present, and to come. I leave you the full and complete right to dispose of me and all that belongs to me, without exception, for the greater glory of God, in time and in eternity.\n\nReceive, O gracious Virgin, this little offering of my servitude, in honor of and in union with that subjection which the Eternal Wisdom was pleased to have to you. Present me to your dear Son as His servant, now and at the hour of my death. O Mother, obtain for me from your Son a sincere love of God above all things; a love of neighbor as you yourself love us; the spirit of true humility, recollection, and prayer; and the grace of final perseverance.\n\nAmen.\n\n---\n\nNote: Tomorrow — on a feast day of Our Lady — recite this Act of Consecration aloud, before an image of Our Lady if possible, as the solemn conclusion of your thirty-three days of preparation."
+      "text": "O Eternal and Incarnate Wisdom, O sweetest and most adorable Jesus, true God and true Man — I adore You in the depths of Your love for us, and I adore You dwelling in the womb of Mary. I give You thanks for having lowered Yourself, taking on human flesh in order to set us free.\n\nI acknowledge my unworthiness before Your holy majesty. I have too long offended You by my sins; too long I have followed the spirit of this world. This day I renounce the world entirely, with all its empty allurements, and I consecrate myself completely to You through Your holy Mother.\n\nI choose You this day, O Mary, in the presence of the whole court of heaven, as my Mother, my Queen, and my Advocate. I give and consecrate to you, as your child and servant, my body and soul, my goods both interior and exterior, and the value of all my prayers and good works, past, present, and to come. I leave you the full and complete right to dispose of me and all that belongs to me, without exception, for the greater glory of God, in time and in eternity.\n\nReceive, O gracious Virgin, this little offering of my servitude, in honor of and in union with that subjection which the Eternal Wisdom was pleased to have to you. Present me to your dear Son as His servant, now and at the hour of my death. O Mother, obtain for me from your Son a sincere love of God above all things; a love of neighbor as you yourself love us; the spirit of true humility, recollection, and prayer; and the grace of final perseverance.\n\nAmen."
     }
-  ]
+  ],
+  "instruction": "Tomorrow, pray the Act of Consecration to Jesus through Mary. If you wish, sign and date a copy to keep."
 }

@@ -30,3 +30,22 @@ assert used==shared.keys()
 for key,value in shared.items():
     validator.validate(dict(day=1,title=key,theme=key,catchupSummary=key,sections=[dict(value,id=key)]))
 print(f"132 days, {sections} sections, {readings} Scripture passages, {len(shared)} shared prayers")
+
+refs=read('data/scripture.json')
+notes=read('data/sources.json')
+expected=set()
+for filename in Path('prayers').glob('*/day-*.json'):
+    row=read(filename)
+    path=f"{filename.parent.name}/{row['day']}"
+    for part in row['sections']:
+        if part['type']=='scripture':
+            expected.add(path)
+            assert isinstance(refs[path],str) and refs[path].strip()
+        elif filename.parent.name=='traditional' or 'consecration' in part['id']:
+            assert notes[path+'/'+part['id']]
+assert expected==refs.keys()
+assert all(notes['shared/'+key] for key in shared)
+regional=read('data/england-wales.json')
+assert len(regional)==len(set(f['feast'] for f in regional))==9
+assert next(f['date'] for f in regional if f['feast']=='Annunciation')=='2027-04-05'
+print('Source notes and regional calendar passed')

@@ -1,6 +1,8 @@
 import { get } from '../core/state.js';
 import {
   active,
+  actDate,
+  anniversary,
   current,
   mode,
   offset,
@@ -21,17 +23,41 @@ async function journey() {
   const token = revision;
   const count = Object.keys(trip.done).length;
   root.append(el('h1', 'Journey'), el('p', mode().label, 'centre'));
+  const traditional = mode().name === 'mode:traditional';
+  const date = actDate(trip);
   const links = el('div', null, 'links');
   links.append(
     link(
-      trip.start > today() ? 'Start date · ' + pretty(trip.start) : 'Today · Day ' + current(trip),
+      trip.start > today()
+        ? 'Start date · ' + pretty(trip.start)
+        : traditional && today() >= date
+          ? 'Consecration Day'
+          : 'Today · Day ' + current(trip),
       '#/',
       'primary',
     ),
   );
-  if (missed(trip).length) links.append(link('Catch up', '#/catchup'));
+  if (missed(trip).length) links.append(link('Previous reflections', '#/catchup'));
   links.append(link('New journey', '#/start'));
   root.append(links);
+  root.append(
+    link(
+      (trip.feast || 'Act of Consecration') + ' · ' + pretty(date),
+      traditional ? '#/consecration' : '#/day/33',
+      'shortcut',
+    ),
+  );
+  if (trip.consecrated)
+    root.append(
+      el(
+        'p',
+        'Recorded · ' +
+          pretty(trip.consecrated) +
+          ' · First anniversary · ' +
+          pretty(anniversary(trip.consecrated)),
+        'centre',
+      ),
+    );
   if (get('consecration.tracking'))
     root.append(el('p', count + ' of 33 completed · Streak ' + streak(trip), 'centre'));
   const list = el('div', null, 'days');
@@ -58,7 +84,14 @@ async function journey() {
         ...trips()
           .slice(1)
           .map((t) =>
-            el('p', pretty(t.start) + ' · ' + Object.keys(t.done).length + ' of 33 completed'),
+            el(
+              'p',
+              pretty(t.start) +
+                ' · ' +
+                Object.keys(t.done).length +
+                ' of 33 completed' +
+                (t.consecrated ? ' · Consecrated ' + pretty(t.consecrated) : ''),
+            ),
           ),
       ),
     );

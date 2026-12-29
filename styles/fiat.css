@@ -12,23 +12,23 @@
   --size: 1.25rem;
   --line: 1.75;
 }
-[data-mode="contemporary"] {
+[data-mode='contemporary'] {
   --blue: #285586;
   --button: #285586;
   --wash: #e4effa;
 }
-[data-mode="joseph"] {
+[data-mode='joseph'] {
   --blue: #205546;
   --button: #205546;
   --wash: #e4efe9;
 }
-[data-mode="lite"] {
+[data-mode='lite'] {
   --paper: #f6f9fb;
   --surface: white;
   --blue: #365b78;
   --button: #365b78;
 }
-[data-theme="dark"] body {
+[data-theme='dark'] body {
   color-scheme: dark;
   --paper: #101c2b;
   --surface: #17283c;
@@ -41,7 +41,7 @@
   --button: #c5ddfa;
   --on: #102744;
 }
-[data-theme="dark"] [data-mode="joseph"] {
+[data-theme='dark'] [data-mode='joseph'] {
   --blue: #afe6c9;
   --button: #afe6c9;
   --wash: #203d35;
@@ -58,7 +58,9 @@ body {
     sans-serif;
   overflow-wrap: anywhere;
 }
-[hidden],
+[hidden] {
+  display: none !important;
+}
 .nav-day:empty,
 #exit,
 .quiet :is(#mast, .nav-day, footer, .print, .shortcut, article header details) {
@@ -194,7 +196,7 @@ button:disabled {
   gap: 0.5em;
 }
 #menu summary:before {
-  content: "";
+  content: '';
   width: 1em;
   height: 0.38em;
   border-block: 1.5px solid;
@@ -263,7 +265,7 @@ main:has(.welcome) {
 }
 h1,
 h2 {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Georgia, 'Times New Roman', serif;
   font-weight: 400;
   color: var(--blue);
   text-wrap: balance;
@@ -355,7 +357,7 @@ legend {
   background: var(--wash);
 }
 .choices label:has(:checked) span:before {
-  content: "✓ ";
+  content: '✓ ';
   font-weight: bold;
 }
 .choices small {
@@ -416,14 +418,14 @@ article section,
 .sample {
   font:
     var(--size)/var(--line) Georgia,
-    "Times New Roman",
+    'Times New Roman',
     serif;
   letter-spacing: 0.003em;
 }
 article section:before,
 .intro h1:after {
   display: block;
-  content: "✦";
+  content: '✦';
   color: var(--gold);
   text-align: center;
   font:
@@ -431,10 +433,8 @@ article section:before,
     serif;
   margin: 2.4rem auto;
   background:
-    linear-gradient(var(--linecolor), var(--linecolor)) left center/38% 1px
-      no-repeat,
-    linear-gradient(var(--linecolor), var(--linecolor)) right center/38% 1px
-      no-repeat;
+    linear-gradient(var(--linecolor), var(--linecolor)) left center/38% 1px no-repeat,
+    linear-gradient(var(--linecolor), var(--linecolor)) right center/38% 1px no-repeat;
   width: 9rem;
 }
 .intro h1:after {
@@ -721,5 +721,111 @@ html {
   }
   .primary {
     border: 1px solid ButtonText;
+  }
+}
+.preview p:first-child {
+  font-size: 1.04rem;
+  line-height: 1.45;
+  margin-bottom: 0.55rem;
+}
+article section details {
+  font:
+    0.91rem/1.55 system-ui,
+    sans-serif;
+  color: var(--muted);
+  margin-top: 0;
+  border: 0;
+}
+article section details summary {
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+article section details p {
+  border-left: 2px solid var(--gold);
+  padding-left: 0.8rem;
+}
+.invitation {
+  color: var(--blue);
+  font:
+    italic var(--size)/1.55 Georgia,
+    serif;
+  text-align: center;
+  padding: 1.1rem 0.4rem;
+}
+article .invitation {
+  margin-inline: auto;
+  max-width: 30em;
+}
+.print-controls {
+  font:
+    1rem/1.5 system-ui,
+    sans-serif;
+}
+.print-controls label {
+  justify-content: center;
+}
+.quiet :is(.print-controls, .occasion, article section details, .complete-day-btn),
+.signatures {
+  display: none;
+}
+.celebration .act {
+  margin-top: 2rem;
+}
+.celebration h1:before {
+  content: '';
+  display: block;
+  margin: 0 auto 1.2rem;
+  width: 5.75rem;
+  height: 5.75rem;
+  background: url(/icons/fiat.svg) center/cover;
+  border-radius: 50%;
+}
+@media print {
+  .print-controls,
+  .occasion,
+  .invitation,
+  #storage {
+    display: none !important;
+  }
+  .signatures.include {
+    display: flex;
+    gap: 2rem;
+    break-inside: avoid;
+    margin-top: 3rem;
+  }
+  .signatures div {
+    flex: 1;
+    border-top: 1px solid #222;
+    padding-top: 0.3rem;
+    font-size: 11pt;
+  }
+  body .act :is(h2, em) {
+    color: black;
+  }
+  .act:before {
+    display: none;
+  }
+  .act {
+    padding: 0;
+  }
+  .act p,
+  .act li {
+    font-size: 11pt;
+    line-height: 1.4;
+    orphans: 3;
+    widows: 3;
+  }
+}
+@media (max-width: 350px) {
+  .celebration h1:before {
+    width: 3.75rem;
+    height: 3.75rem;
+    margin-bottom: 0.5rem;
+  }
+  .celebration .act {
+    margin-top: 1rem;
+  }
+  .celebration .act h2 {
+    font-size: 1.15em;
   }
 }

@@ -34,8 +34,9 @@ export function identity() {
   return [key(), trip?.id, trip?.start].join('/');
 }
 
-export function begin(start, first = 1) {
+export function begin(start, first = 1, feast = '') {
   const trip = { id: crypto.randomUUID(), start, first, done: {}, summaries: {}, positions: {} };
+  if (feast) trip.feast = feast;
   set(key(), [trip, ...trips()]);
   return trip;
 }
@@ -72,4 +73,12 @@ export function streak(trip) {
     d = offset(d, -1);
   }
   return count;
+}
+
+// The preparation is 33 days in every path. Only Traditional adds a separate day.
+export const actDelay = (path) => (path === 'mode:traditional' ? 33 : 32);
+export const actDate = (trip, path = mode().name) => offset(trip.start, actDelay(path));
+export function anniversary(date) {
+  const next = Number(date.slice(0, 4)) + 1 + date.slice(4);
+  return offset(next, 0) === next ? next : next.slice(0, 5) + '02-28';
 }

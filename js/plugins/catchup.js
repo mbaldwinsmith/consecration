@@ -7,8 +7,8 @@ async function render() {
   if (!active()) return router.navigate('#/');
   const token = revision;
   const remaining = missed(active());
-  root.append(el('h1', 'Catch Up'), link('← Back', '#/', 'shortcut'));
-  if (!remaining.length) root.append(el('p', "You're all caught up! Keep going."));
+  root.append(el('h1', 'Previous reflections'), link('← Back', '#/', 'shortcut'));
+  if (!remaining.length) root.append(el('p', 'There are no unread summaries.'));
   ready();
   for (const n of remaining) {
     try {

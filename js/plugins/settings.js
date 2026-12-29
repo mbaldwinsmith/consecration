@@ -86,7 +86,9 @@ function render() {
     const update = button('Update Day', () => {
       const n = Number(day.value);
       const latest = active();
-      latest.start = offset(today(), 1 - n);
+      const newStart = offset(today(), 1 - n);
+      if (latest.start !== newStart) delete latest.feast;
+      latest.start = newStart;
       latest.first = n;
       save(latest);
       router.navigate('#/');
