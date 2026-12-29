@@ -5,8 +5,8 @@ The [reader notes](../data/sources.json) cover all 35 non-Scripture sections in 
 
 ## Publication decisions
 
-1. **Resolve Traditional Days 15 and 16 before release.** Day 15 matches a continuous passage in the Montfort Missionaries’ English edition of *True Devotion*. Day 16 closely follows the same translation. The [publisher’s notice](https://www.montfort.org.uk/Writings/MontWork.php) reserves these texts for private study and requires permission to publish. Please establish permission for digital and offline distribution, identify an independently authorised source or approve replacement readings separately. Attribution alone does not settle this.
-2. **Identify the English texts.** The [33-day preparation booklet](https://www.montfortian.info/resources/pluginAppObj/pluginAppObj_362_01/True-Consecration-33-Day.pdf) contains close or exact parallels, including for the two days above. Its availability online does not establish permission for reuse. The translators of the app's other English selections and hymns remain unconfirmed. Record any edition details and permissions held by the editor.
+1. **Traditional Days 15 and 16 revised.** The original guide included passages closely matching the Montfort Missionaries’ English translation. Both have been replaced with new reflections on the same themes. See the [edition notice](https://www.montfort.org.uk/Writings/MontWork.php) for the background to this change. The separate reading from Thomas à Kempis on Day 16 remains unchanged.
+2. **Identify the English texts.** The [33-day preparation booklet](https://www.montfortian.info/resources/pluginAppObj/pluginAppObj_362_01/True-Consecration-33-Day.pdf) contains close or exact parallels, including the two superseded readings. Its availability online does not establish permission for reuse. The translators of the app's other English selections and hymns remain unconfirmed. Record any edition details and permissions held by the editor.
 3. **Preserve distinct devotional forms.** The guide uses an older form of the Litany of Loreto. Restoring newer invocations would be a separate devotional change. Confirm authorship or rights for all four Acts, in particular the local Walsingham prayer. No substitute prayer is supplied in this audit.
 
 ## How the comparisons were made
@@ -20,8 +20,8 @@ The comparison texts are the Montfort Missionaries’ [True Devotion](https://mo
 | Day | Source | Reading status |
 |---|---|---|
 | 1, 13 | TD §§227–228 | The guides match the booklet. The Montfort references explain the purpose of the phases. |
-| 15 | TD §§81–82 | Continuous excerpt in both the booklet and the Missionaries’ text. It stops during §82. |
-| 16 | TD §228 | Closely corresponding excerpt with changes. |
+| 15 | TD §§81–82 | Original meditation on repentance, daily surrender and the fruits of Marian devotion. |
+| 16 | TD §228 | Original meditation on humility, mortality, contrition and the daily prayers for self-knowledge. |
 | 17 | TD §228 | Editorial reflection. The detailed treatment of death and the advice about confession go beyond §228. |
 | 20, 27 | TD §§229–230 | Editorial introductions to the second and third weeks. |
 | 21 | SM §23 and TD §§152, 225 | Composite meditation combining approach to Christ through Mary with the image of an echo. |
@@ -56,7 +56,7 @@ The comparison texts are the Montfort Missionaries’ [True Devotion](https://mo
 | 32 | II.7 | Love of Christ. |
 | 33 | IV.11 | Scripture and the Eucharist. |
 
-Days 4–12 match continuous passages in the booklet after normalisation. Days 14 and 16 are close variants. Later readings vary in wording or selection. The notes therefore distinguish excerpts from adaptations.
+Days 4–12 match continuous passages in the booklet after normalisation. The Imitation readings on Days 14 and 16 are close variants. Later readings vary in wording or selection. The notes therefore distinguish excerpts from adaptations.
 
 ## Shared prayers
 

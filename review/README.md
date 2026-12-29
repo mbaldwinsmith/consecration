@@ -42,11 +42,13 @@ The [devotional review](sources.md) covers the Traditional readings, all ten sha
 
 Each pathway now describes its purpose before the reader begins. St Joseph has its own introduction. Previous reflections are optional. Reading a summary and concluding a day’s prayer have separate controls and records. The invitation at the end of the Act asks what small act of love might give expression to the reader’s consecration today.
 
+## Follow-up revisions
+
+[Traditional Day 15](../prayers/traditional/day-15.json) and [Day 16](../prayers/traditional/day-16.json) now use original meditations with new summaries. The notes identify the themes drawn from *True Devotion*. The Scripture reading, the separate Thomas à Kempis reading and the shared prayers remain unchanged. [St Joseph Day 30](../prayers/joseph/day-30.json) now places the Act on Day 33. The scores below describe the earlier review, before these follow-up revisions.
+
 ## Decisions before publication
 
-- **Traditional Days 15–16.** The existing English passages match or closely follow a translation whose [publisher requires permission](https://www.montfort.org.uk/Writings/MontWork.php). Retain them pending evidence of reuse permission or separately approve original meditations. No replacement has been applied.
 - **Translations and other devotional material.** Confirm the edition and applicable permissions for downloadable Scripture, translated hymns, readings and Acts. The [register](scripture.md) identifies the evidence for each comparison. Short matches can occur in several editions. No licence has been inferred from a match.
-- **St Joseph Day 30.** The meditation says “tomorrow” although the Act is scheduled for Day 33. Proposed correction, pending approval, is “when you make your Act of Consecration on Day 33”. The app’s planner and Days 32–33 follow the Day 33 timetable.
 - **Deployment.** The editorial and usability scores below do not establish distribution rights, ecclesiastical approval or accessibility certification. Review the outstanding decisions before any release.
 
 ## Independent reviews

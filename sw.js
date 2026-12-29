@@ -1,5 +1,5 @@
 // Bump for every published change, including prayer and icon updates.
-const VERSION = 'consecration-fiat-2';
+const VERSION = 'consecration-fiat-3';
 const paths = [
   '/',
   '/index.html',
